@@ -1,0 +1,3 @@
+// made by CMake, from the project's version: see fizznib.rc
+#define VERSION_NUMBERS @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+#define VERSION_TEXT "@PROJECT_VERSION@"

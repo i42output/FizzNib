@@ -1,0 +1,1600 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xneol xmlns="https://neogfx.org/xneol" version="1.0"
+	srcLang="en-GB" trgLang="de">
+	<text>
+		<source>Files</source>
+		<target>Dateien</target>
+	</text>
+	<text>
+		<source>Search</source>
+		<target>Suche</target>
+	</text>
+	<text>
+		<source>Tags</source>
+		<target>Schlagwörter</target>
+	</text>
+	<text>
+		<source>Contents</source>
+		<target>Inhalt</target>
+	</text>
+	<text>
+		<source>Links</source>
+		<target>Verknüpfungen</target>
+	</text>
+	<text>
+		<source>References</source>
+		<target>Literatur</target>
+	</text>
+	<text>
+		<source>&amp;File</source>
+		<target>&amp;Datei</target>
+	</text>
+	<text>
+		<source>&amp;New Note</source>
+		<target>&amp;Neue Notiz</target>
+	</text>
+	<text>
+		<source>&amp;Open File...</source>
+		<target>Datei ö&amp;ffnen...</target>
+	</text>
+	<text>
+		<source>New Note from Tem&amp;plate...</source>
+		<target>Neue Notiz aus &amp;Vorlage...</target>
+	</text>
+	<text>
+		<source>Open &amp;Recent...</source>
+		<target>Zuletzt &amp;geöffnet...</target>
+	</text>
+	<text>
+		<source>Open &amp;Workspace...</source>
+		<target>&amp;Arbeitsbereich öffnen...</target>
+	</text>
+	<text>
+		<source>Open Workspace</source>
+		<target>Arbeitsbereich öffnen</target>
+	</text>
+	<text>
+		<source>Close Wor&amp;kspace</source>
+		<target>A&amp;rbeitsbereich schließen</target>
+	</text>
+	<text>
+		<source>&amp;Save</source>
+		<target>&amp;Speichern</target>
+	</text>
+	<text>
+		<source>Save A&amp;ll</source>
+		<target>A&amp;lle speichern</target>
+	</text>
+	<text>
+		<source>&amp;Close Tab</source>
+		<target>Tab s&amp;chließen</target>
+	</text>
+	<text>
+		<source>&amp;Export</source>
+		<target>&amp;Exportieren</target>
+	</text>
+	<text>
+		<source>With Profile...</source>
+		<target>Mit Profil...</target>
+	</text>
+	<text>
+		<source>&amp;Import...</source>
+		<target>&amp;Importieren...</target>
+	</text>
+	<text>
+		<source>Import Te&amp;xtbundle...</source>
+		<target>Te&amp;xtbundle importieren...</target>
+	</text>
+	<text>
+		<source>&amp;Print...</source>
+		<target>&amp;Drucken...</target>
+	</text>
+	<text>
+		<source>Open &amp;Bibliography...</source>
+		<target>&amp;Bibliografie öffnen...</target>
+	</text>
+	<text>
+		<source>Rena&amp;me...</source>
+		<target>&amp;Umbenennen...</target>
+	</text>
+	<text>
+		<source>Mo&amp;ve to Folder...</source>
+		<target>In &amp;Ordner verschieben...</target>
+	</text>
+	<text>
+		<source>D&amp;uplicate</source>
+		<target>Dupli&amp;zieren</target>
+	</text>
+	<text>
+		<source>Move to T&amp;rash</source>
+		<target>In den Pa&amp;pierkorb verschieben</target>
+	</text>
+	<text>
+		<source>New &amp;Folder...</source>
+		<target>Neuer Ord&amp;ner...</target>
+	</text>
+	<text>
+		<source>Pro&amp;ject</source>
+		<target>Pro&amp;jekt</target>
+	</text>
+	<text>
+		<source>Edit Project...</source>
+		<target>Projekt bearbeiten...</target>
+	</text>
+	<text>
+		<source>Export Project...</source>
+		<target>Projekt exportieren...</target>
+	</text>
+	<text>
+		<source>Ne&amp;w Window</source>
+		<target>Neues &amp;Fenster</target>
+	</text>
+	<text>
+		<source>Close W&amp;indow</source>
+		<target>Fenster sch&amp;ließen</target>
+	</text>
+	<text>
+		<source>E&amp;xit</source>
+		<target>&amp;Beenden</target>
+	</text>
+	<text>
+		<source>&amp;Go</source>
+		<target>&amp;Gehe zu</target>
+	</text>
+	<text>
+		<source>&amp;Find in Document</source>
+		<target>Im Dokument &amp;suchen</target>
+	</text>
+	<text>
+		<source>Find &amp;Next</source>
+		<target>&amp;Weitersuchen</target>
+	</text>
+	<text>
+		<source>Find &amp;Previous</source>
+		<target>&amp;Vorheriges suchen</target>
+	</text>
+	<text>
+		<source>Search &amp;Workspace</source>
+		<target>&amp;Arbeitsbereich durchsuchen</target>
+	</text>
+	<text>
+		<source>Search This &amp;Folder</source>
+		<target>Diesen &amp;Ordner durchsuchen</target>
+	</text>
+	<text>
+		<source>&amp;Replace in Results...</source>
+		<target>In den Ergebnissen &amp;ersetzen...</target>
+	</text>
+	<text>
+		<source>F&amp;ilter Files</source>
+		<target>Dateien f&amp;iltern</target>
+	</text>
+	<text>
+		<source>&amp;Links between Documents...</source>
+		<target>Ver&amp;knüpfungen zwischen Dokumenten...</target>
+	</text>
+	<text>
+		<source>&amp;Command...</source>
+		<target>&amp;Befehl...</target>
+	</text>
+	<text>
+		<source>Next Tab</source>
+		<target>Nächster Tab</target>
+	</text>
+	<text>
+		<source>Previous Tab</source>
+		<target>Vorheriger Tab</target>
+	</text>
+	<text>
+		<source>F&amp;ormat</source>
+		<target>F&amp;ormat</target>
+	</text>
+	<text>
+		<source>&amp;Bold</source>
+		<target>&amp;Fett</target>
+	</text>
+	<text>
+		<source>&amp;Italic</source>
+		<target>&amp;Kursiv</target>
+	</text>
+	<text>
+		<source>&amp;Code</source>
+		<target>&amp;Code</target>
+	</text>
+	<text>
+		<source>&amp;Highlight</source>
+		<target>&amp;Hervorheben</target>
+	</text>
+	<text>
+		<source>&amp;Strikethrough</source>
+		<target>&amp;Durchgestrichen</target>
+	</text>
+	<text>
+		<source>H&amp;eading</source>
+		<target>&amp;Überschrift</target>
+	</text>
+	<text>
+		<source>None</source>
+		<target>Keine</target>
+	</text>
+	<text>
+		<source>Heading 1</source>
+		<target>Überschrift 1</target>
+	</text>
+	<text>
+		<source>Heading 2</source>
+		<target>Überschrift 2</target>
+	</text>
+	<text>
+		<source>Heading 3</source>
+		<target>Überschrift 3</target>
+	</text>
+	<text>
+		<source>Heading 4</source>
+		<target>Überschrift 4</target>
+	</text>
+	<text>
+		<source>Heading 5</source>
+		<target>Überschrift 5</target>
+	</text>
+	<text>
+		<source>Heading 6</source>
+		<target>Überschrift 6</target>
+	</text>
+	<text>
+		<source>Bulleted &amp;List</source>
+		<target>Aufzählungs&amp;liste</target>
+	</text>
+	<text>
+		<source>&amp;Task List</source>
+		<target>&amp;Aufgabenliste</target>
+	</text>
+	<text>
+		<source>Block &amp;Quote</source>
+		<target>&amp;Zitat</target>
+	</text>
+	<text>
+		<source>Lin&amp;k</source>
+		<target>&amp;Link</target>
+	</text>
+	<text>
+		<source>Ima&amp;ge...</source>
+		<target>&amp;Bild...</target>
+	</text>
+	<text>
+		<source>Foot&amp;note</source>
+		<target>Fuß&amp;note</target>
+	</text>
+	<text>
+		<source>Insert I&amp;D</source>
+		<target>&amp;ID einfügen</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Up</source>
+		<target>Abschnitt nach &amp;oben</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Down</source>
+		<target>Abschnitt nach &amp;unten</target>
+	</text>
+	<text>
+		<source>&amp;Table</source>
+		<target>&amp;Tabelle</target>
+	</text>
+	<text>
+		<source>&amp;Insert Table</source>
+		<target>Tabelle &amp;einfügen</target>
+	</text>
+	<text>
+		<source>&amp;Tidy</source>
+		<target>&amp;Aufräumen</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Above</source>
+		<target>Zeile &amp;darüber einfügen</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Below</source>
+		<target>Zeile da&amp;runter einfügen</target>
+	</text>
+	<text>
+		<source>&amp;Delete Row</source>
+		<target>Zeile &amp;löschen</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Left</source>
+		<target>Spalte &amp;links einfügen</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Right</source>
+		<target>Spalte &amp;rechts einfügen</target>
+	</text>
+	<text>
+		<source>Delete &amp;Column</source>
+		<target>&amp;Spalte löschen</target>
+	</text>
+	<text>
+		<source>Align Left</source>
+		<target>Links ausrichten</target>
+	</text>
+	<text>
+		<source>Align Centre</source>
+		<target>Zentrieren</target>
+	</text>
+	<text>
+		<source>Align Right</source>
+		<target>Rechts ausrichten</target>
+	</text>
+	<text>
+		<source>T&amp;ools</source>
+		<target>&amp;Extras</target>
+	</text>
+	<text>
+		<source>&amp;Transform</source>
+		<target>&amp;Umwandeln</target>
+	</text>
+	<text>
+		<source>Title Case</source>
+		<target>Titelschreibweise</target>
+	</text>
+	<text>
+		<source>Sentence case</source>
+		<target>Satzschreibweise</target>
+	</text>
+	<text>
+		<source>Remove Line Breaks</source>
+		<target>Zeilenumbrüche entfernen</target>
+	</text>
+	<text>
+		<source>Remove Repeated Spaces</source>
+		<target>Mehrfache Leerzeichen entfernen</target>
+	</text>
+	<text>
+		<source>Straighten Quotes</source>
+		<target>Gerade Anführungszeichen</target>
+	</text>
+	<text>
+		<source>Curl Quotes</source>
+		<target>Typografische Anführungszeichen</target>
+	</text>
+	<text>
+		<source>Double to Single Quotes</source>
+		<target>Doppelte zu einfachen Anführungszeichen</target>
+	</text>
+	<text>
+		<source>Single to Double Quotes</source>
+		<target>Einfache zu doppelten Anführungszeichen</target>
+	</text>
+	<text>
+		<source>Quotes to Italics</source>
+		<target>Anführungszeichen zu Kursiv</target>
+	</text>
+	<text>
+		<source>Italics to Quotes</source>
+		<target>Kursiv zu Anführungszeichen</target>
+	</text>
+	<text>
+		<source>Add Spaces Around Em Dashes</source>
+		<target>Leerzeichen um Geviertstriche einfügen</target>
+	</text>
+	<text>
+		<source>Remove Spaces Around Em Dashes</source>
+		<target>Leerzeichen um Geviertstriche entfernen</target>
+	</text>
+	<text>
+		<source>Remove Invisible Characters</source>
+		<target>Unsichtbare Zeichen entfernen</target>
+	</text>
+	<text>
+		<source>Pre&amp;ferences...</source>
+		<target>Einste&amp;llungen...</target>
+	</text>
+	<text>
+		<source>Preferences</source>
+		<target>Einstellungen</target>
+	</text>
+	<text>
+		<source>Shortc&amp;uts...</source>
+		<target>&amp;Tastenkürzel...</target>
+	</text>
+	<text>
+		<source>Te&amp;mplates, Snippets, Profiles and Commands...</source>
+		<target>&amp;Vorlagen, Textbausteine, Profile und Befehle...</target>
+	</text>
+	<text>
+		<source>R&amp;un a Command on This Document...</source>
+		<target>&amp;Befehl auf dieses Dokument anwenden...</target>
+	</text>
+	<text>
+		<source>Formatted &amp;References</source>
+		<target>&amp;Formatiertes Literaturverzeichnis</target>
+	</text>
+	<text>
+		<source>&amp;Complete</source>
+		<target>Ver&amp;vollständigen</target>
+	</text>
+	<text>
+		<source>Rename Ta&amp;g...</source>
+		<target>Schla&amp;gwort umbenennen...</target>
+	</text>
+	<text>
+		<source>Open &amp;Dictionary...</source>
+		<target>&amp;Wörterbuch öffnen...</target>
+	</text>
+	<text>
+		<source>Check &amp;Spelling On/Off</source>
+		<target>Recht&amp;schreibprüfung ein/aus</target>
+	</text>
+	<text>
+		<source>&amp;Add Word to Dictionary</source>
+		<target>Wort zum Wörterbuch hin&amp;zufügen</target>
+	</text>
+	<text>
+		<source>&amp;Look for Problems...</source>
+		<target>Nach &amp;Problemen suchen...</target>
+	</text>
+	<text>
+		<source>Check Gramma&amp;r...</source>
+		<target>G&amp;rammatik prüfen...</target>
+	</text>
+	<text>
+		<source>Show &amp;Problems On/Off</source>
+		<target>Pro&amp;bleme anzeigen ein/aus</target>
+	</text>
+	<text>
+		<source>Readabilit&amp;y On/Off</source>
+		<target>&amp;Lesbarkeit ein/aus</target>
+	</text>
+	<text>
+		<source>Auto&amp;correct On/Off</source>
+		<target>Auto&amp;korrektur ein/aus</target>
+	</text>
+	<text>
+		<source>Writing Tar&amp;get...</source>
+		<target>Schreib&amp;ziel...</target>
+	</text>
+	<text>
+		<source>S&amp;tatistics</source>
+		<target>S&amp;tatistik</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Start/Stop</source>
+		<target>Pomo&amp;doro starten/anhalten</target>
+	</text>
+	<text>
+		<source>&amp;View</source>
+		<target>&amp;Ansicht</target>
+	</text>
+	<text>
+		<source>&amp;Rendered View</source>
+		<target>&amp;Leseansicht</target>
+	</text>
+	<text>
+		<source>Rendered View St&amp;yle...</source>
+		<target>&amp;Stil der Leseansicht...</target>
+	</text>
+	<text>
+		<source>&amp;Split</source>
+		<target>&amp;Teilen</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane on the &amp;Right</source>
+		<target>Tab in neuen Bereich &amp;rechts</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane &amp;Below</source>
+		<target>Tab in neuen Bereich &amp;unten</target>
+	</text>
+	<text>
+		<source>Move Tab to Ne&amp;xt Pane</source>
+		<target>Tab in &amp;nächsten Bereich</target>
+	</text>
+	<text>
+		<source>Move Tab to New &amp;Window</source>
+		<target>Tab in neues &amp;Fenster</target>
+	</text>
+	<text>
+		<source>Fold &amp;Section</source>
+		<target>Abschnitt &amp;einklappen</target>
+	</text>
+	<text>
+		<source>U&amp;nfold Section</source>
+		<target>Abschnitt &amp;ausklappen</target>
+	</text>
+	<text>
+		<source>Fold &amp;All Sections</source>
+		<target>Alle Abschnitte e&amp;inklappen</target>
+	</text>
+	<text>
+		<source>Unfold All Sec&amp;tions</source>
+		<target>Alle Abschnitte a&amp;usklappen</target>
+	</text>
+	<text>
+		<source>&amp;Zoom In</source>
+		<target>&amp;Vergrößern</target>
+	</text>
+	<text>
+		<source>Zoom &amp;Out</source>
+		<target>Ver&amp;kleinern</target>
+	</text>
+	<text>
+		<source>Act&amp;ual Size</source>
+		<target>&amp;Originalgröße</target>
+	</text>
+	<text>
+		<source>&amp;Dark Mode</source>
+		<target>&amp;Dunkler Modus</target>
+	</text>
+	<text>
+		<source>&amp;Line Numbers</source>
+		<target>Zeilennu&amp;mmern</target>
+	</text>
+	<text>
+		<source>Fo&amp;cus on Paragraph</source>
+		<target>Auf &amp;Absatz konzentrieren</target>
+	</text>
+	<text>
+		<source>T&amp;ypewriter Mode</source>
+		<target>Sc&amp;hreibmaschinenmodus</target>
+	</text>
+	<text>
+		<source>Spaces and Ta&amp;bs</source>
+		<target>Leer&amp;zeichen und Tabs</target>
+	</text>
+	<text>
+		<source>Previe&amp;ws in the Text</source>
+		<target>Vorsc&amp;hau im Text</target>
+	</text>
+	<text>
+		<source>Formatting Toolbar for Selections</source>
+		<target>Formatleiste für die Auswahl</target>
+	</text>
+	<text>
+		<source>Tool&amp;bar</source>
+		<target>Symbol&amp;leiste</target>
+	</text>
+	<text>
+		<source>Distraction-&amp;Free</source>
+		<target>A&amp;blenkungsfrei</target>
+	</text>
+	<text>
+		<source>&amp;Files Panel</source>
+		<target>Da&amp;teibereich</target>
+	</text>
+	<text>
+		<source>&amp;Document Panel</source>
+		<target>&amp;Dokumentbereich</target>
+	</text>
+	<text>
+		<source>&amp;Autosave On/Off</source>
+		<target>&amp;Automatisch speichern ein/aus</target>
+	</text>
+	<text>
+		<source>&amp;Help</source>
+		<target>&amp;Hilfe</target>
+	</text>
+	<text>
+		<source>&amp;Welcome...</source>
+		<target>&amp;Willkommen...</target>
+	</text>
+	<text>
+		<source>Look for a &amp;New Version...</source>
+		<target>Nach &amp;neuer Version suchen...</target>
+	</text>
+	<text>
+		<source>La&amp;nguage...</source>
+		<target>S&amp;prache...</target>
+	</text>
+	<text>
+		<source>Language</source>
+		<target>Sprache</target>
+	</text>
+	<text>
+		<source>&amp;Log...</source>
+		<target>&amp;Protokoll...</target>
+	</text>
+	<text>
+		<source>Log</source>
+		<target>Protokoll</target>
+	</text>
+	<text>
+		<source>&amp;About FizzNib</source>
+		<target>Ü&amp;ber FizzNib</target>
+	</text>
+	<text>
+		<source>About FizzNib</source>
+		<target>Über FizzNib</target>
+	</text>
+	<text>
+		<source>Save</source>
+		<target>Speichern</target>
+	</text>
+	<text>
+		<source>Replace the other program's changes with yours?</source>
+		<target>Die Änderungen des anderen Programms durch Ihre ersetzen?</target>
+	</text>
+	<text>
+		<source>Folder for the New Note</source>
+		<target>Ordner für die neue Notiz</target>
+	</text>
+	<text>
+		<source>New Note</source>
+		<target>Neue Notiz</target>
+	</text>
+	<text>
+		<source>An export is still running</source>
+		<target>Ein Export läuft noch</target>
+	</text>
+	<text>
+		<source>A document can't be exported over itself.</source>
+		<target>Ein Dokument kann nicht über sich selbst exportiert werden.</target>
+	</text>
+	<text>
+		<source>Exporting...</source>
+		<target>Wird exportiert...</target>
+	</text>
+	<text>
+		<source>Nothing to complete</source>
+		<target>Nichts zu vervollständigen</target>
+	</text>
+	<text>
+		<source>Rename</source>
+		<target>Umbenennen</target>
+	</text>
+	<text>
+		<source>New name</source>
+		<target>Neuer Name</target>
+	</text>
+	<text>
+		<source>Move to Folder</source>
+		<target>In Ordner verschieben</target>
+	</text>
+	<text>
+		<source>Move to Trash</source>
+		<target>In den Papierkorb verschieben</target>
+	</text>
+	<text>
+		<source>New Folder</source>
+		<target>Neuer Ordner</target>
+	</text>
+	<text>
+		<source>Name</source>
+		<target>Name</target>
+	</text>
+	<text>
+		<source>Rename Tag</source>
+		<target>Schlagwort umbenennen</target>
+	</text>
+	<text>
+		<source>Tag to rename</source>
+		<target>Umzubenennendes Schlagwort</target>
+	</text>
+	<text>
+		<source>A tag can't have spaces, commas, quotes or brackets in it.</source>
+		<target>Ein Schlagwort darf keine Leerzeichen, Kommas, Anführungszeichen oder Klammern enthalten.</target>
+	</text>
+	<text>
+		<source>No document has that tag</source>
+		<target>Kein Dokument hat dieses Schlagwort</target>
+	</text>
+	<text>
+		<source>This document isn't in a project.</source>
+		<target>Dieses Dokument gehört zu keinem Projekt.</target>
+	</text>
+	<text>
+		<source>A project can't be exported over one of its documents.</source>
+		<target>Ein Projekt kann nicht über eines seiner Dokumente exportiert werden.</target>
+	</text>
+	<text>
+		<source>Writing Target</source>
+		<target>Schreibziel</target>
+	</text>
+	<text>
+		<source>Words (0: none)</source>
+		<target>Wörter (0: keines)</target>
+	</text>
+	<text>
+		<source>That isn't a number of words.</source>
+		<target>Das ist keine Anzahl von Wörtern.</target>
+	</text>
+	<text>
+		<source>Statistics</source>
+		<target>Statistik</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the imported files to go in.</source>
+		<target>Öffnen Sie zuerst einen Arbeitsbereich für die importierten Dateien.</target>
+	</text>
+	<text>
+		<source>An export or import is still running</source>
+		<target>Ein Export oder Import läuft noch</target>
+	</text>
+	<text>
+		<source>Rendered View Style</source>
+		<target>Stil der Leseansicht</target>
+	</text>
+	<text>
+		<source>Nothing like that</source>
+		<target>Nichts dergleichen</target>
+	</text>
+	<text>
+		<source>Commands</source>
+		<target>Befehle</target>
+	</text>
+	<text>
+		<source>Shortcuts</source>
+		<target>Tastenkürzel</target>
+	</text>
+	<text>
+		<source>Shortcut</source>
+		<target>Tastenkürzel</target>
+	</text>
+	<text>
+		<source>Choose a command to change its shortcut</source>
+		<target>Wählen Sie einen Befehl, um sein Tastenkürzel zu ändern</target>
+	</text>
+	<text>
+		<source>No documents have been opened yet</source>
+		<target>Es wurden noch keine Dokumente geöffnet</target>
+	</text>
+	<text>
+		<source>Recent Documents</source>
+		<target>Zuletzt geöffnete Dokumente</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the note to go in.</source>
+		<target>Öffnen Sie zuerst einen Arbeitsbereich für die Notiz.</target>
+	</text>
+	<text>
+		<source>Templates</source>
+		<target>Vorlagen</target>
+	</text>
+	<text>
+		<source>There are no templates yet. Make one?</source>
+		<target>Es gibt noch keine Vorlagen. Eine anlegen?</target>
+	</text>
+	<text>
+		<source>New Note from Template</source>
+		<target>Neue Notiz aus Vorlage</target>
+	</text>
+	<text>
+		<source>Templates, Snippets, Profiles and Commands</source>
+		<target>Vorlagen, Textbausteine, Profile und Befehle</target>
+	</text>
+	<text>
+		<source>New...</source>
+		<target>Neu...</target>
+	</text>
+	<text>
+		<source>Delete</source>
+		<target>Löschen</target>
+	</text>
+	<text>
+		<source>New</source>
+		<target>Neu</target>
+	</text>
+	<text>
+		<source>Paste Image</source>
+		<target>Bild einfügen</target>
+	</text>
+	<text>
+		<source>What is the picture called?</source>
+		<target>Wie soll das Bild heißen?</target>
+	</text>
+	<text>
+		<source>Icon</source>
+		<target>Symbol</target>
+	</text>
+	<text>
+		<source>Sort by</source>
+		<target>Sortieren nach</target>
+	</text>
+	<text>
+		<source>Colour</source>
+		<target>Farbe</target>
+	</text>
+	<text>
+		<source>Search for what to replace first</source>
+		<target>Suchen Sie zuerst nach dem, was ersetzt werden soll</target>
+	</text>
+	<text>
+		<source>Replace in Results</source>
+		<target>In den Ergebnissen ersetzen</target>
+	</text>
+	<text>
+		<source>Nothing to replace</source>
+		<target>Nichts zu ersetzen</target>
+	</text>
+	<text>
+		<source>This can't be undone.</source>
+		<target>Das kann nicht rückgängig gemacht werden.</target>
+	</text>
+	<text>
+		<source>There are no documents to show</source>
+		<target>Es gibt keine Dokumente anzuzeigen</target>
+	</text>
+	<text>
+		<source>Links between Documents</source>
+		<target>Verknüpfungen zwischen Dokumenten</target>
+	</text>
+	<text>
+		<source>Click a document to open it. Drag to move, and use the wheel to zoom.</source>
+		<target>Klicken Sie auf ein Dokument, um es zu öffnen. Ziehen verschiebt, das Mausrad zoomt.</target>
+	</text>
+	<text>
+		<source>No mistakes found in the Markdown</source>
+		<target>Keine Fehler im Markdown gefunden</target>
+	</text>
+	<text>
+		<source>Problems</source>
+		<target>Probleme</target>
+	</text>
+	<text>
+		<source>A command is still running</source>
+		<target>Ein Befehl läuft noch</target>
+	</text>
+	<text>
+		<source>There are no commands of yours yet. Make one?</source>
+		<target>Sie haben noch keine eigenen Befehle. Einen anlegen?</target>
+	</text>
+	<text>
+		<source>Run a Command on This Document</source>
+		<target>Befehl auf dieses Dokument anwenden</target>
+	</text>
+	<text>
+		<source>There's nothing in that command.</source>
+		<target>Dieser Befehl ist leer.</target>
+	</text>
+	<text>
+		<source>Export Profiles</source>
+		<target>Exportprofile</target>
+	</text>
+	<text>
+		<source>There are no export profiles yet. Make one?</source>
+		<target>Es gibt noch keine Exportprofile. Eines anlegen?</target>
+	</text>
+	<text>
+		<source>Export with Profile</source>
+		<target>Mit Profil exportieren</target>
+	</text>
+	<text>
+		<source>Import</source>
+		<target>Importieren</target>
+	</text>
+	<text>
+		<source>Import a Textbundle</source>
+		<target>Textbundle importieren</target>
+	</text>
+	<text>
+		<source>This document cites nothing</source>
+		<target>Dieses Dokument zitiert nichts</target>
+	</text>
+	<text>
+		<source>Choose a bibliography first: File &gt; Open Bibliography.</source>
+		<target>Wählen Sie zuerst eine Bibliografie: Datei &gt; Bibliografie öffnen.</target>
+	</text>
+	<text>
+		<source>None of this document's citations are in the bibliography</source>
+		<target>Keines der Zitate dieses Dokuments steht in der Bibliografie</target>
+	</text>
+	<text>
+		<source>Open</source>
+		<target>Öffnen</target>
+	</text>
+	<text>
+		<source>Open in New Window</source>
+		<target>In neuem Fenster öffnen</target>
+	</text>
+	<text>
+		<source>Rename...</source>
+		<target>Umbenennen...</target>
+	</text>
+	<text>
+		<source>Move to Folder...</source>
+		<target>In Ordner verschieben...</target>
+	</text>
+	<text>
+		<source>Duplicate</source>
+		<target>Duplizieren</target>
+	</text>
+	<text>
+		<source>Copy Link</source>
+		<target>Link kopieren</target>
+	</text>
+	<text>
+		<source>Show in File Manager</source>
+		<target>Im Dateimanager zeigen</target>
+	</text>
+	<text>
+		<source>New Note Here</source>
+		<target>Neue Notiz hier</target>
+	</text>
+	<text>
+		<source>New Folder Here...</source>
+		<target>Neuer Ordner hier...</target>
+	</text>
+	<text>
+		<source>Search in This Folder</source>
+		<target>In diesem Ordner suchen</target>
+	</text>
+	<text>
+		<source>Icon...</source>
+		<target>Symbol...</target>
+	</text>
+	<text>
+		<source>Colour...</source>
+		<target>Farbe...</target>
+	</text>
+	<text>
+		<source>Sort by...</source>
+		<target>Sortieren nach...</target>
+	</text>
+	<text>
+		<source>Close Workspace</source>
+		<target>Arbeitsbereich schließen</target>
+	</text>
+	<text>
+		<source>Find Documents</source>
+		<target>Dokumente finden</target>
+	</text>
+	<text>
+		<source>Snippets</source>
+		<target>Textbausteine</target>
+	</text>
+	<text>
+		<source>As the other folders are</source>
+		<target>Wie die anderen Ordner</target>
+	</text>
+	<text>
+		<source>File name</source>
+		<target>Dateiname</target>
+	</text>
+	<text>
+		<source>Title</source>
+		<target>Titel</target>
+	</text>
+	<text>
+		<source>Newest first</source>
+		<target>Neueste zuerst</target>
+	</text>
+	<text>
+		<source>Oldest first</source>
+		<target>Älteste zuerst</target>
+	</text>
+	<text>
+		<source>Choose a colour...</source>
+		<target>Farbe wählen...</target>
+	</text>
+	<text>
+		<source>No colour</source>
+		<target>Keine Farbe</target>
+	</text>
+	<text>
+		<source>A .textpack file...</source>
+		<target>Eine .textpack-Datei...</target>
+	</text>
+	<text>
+		<source>A .textbundle folder...</source>
+		<target>Ein .textbundle-Ordner...</target>
+	</text>
+	<text>
+		<source>Welcome to FizzNib</source>
+		<target>Willkommen bei FizzNib</target>
+	</text>
+	<text>
+		<source>FizzNib works on folders of Markdown files. Open one that you have, or start with an example that shows you around.</source>
+		<target>FizzNib arbeitet mit Ordnern voller Markdown-Dateien. Öffnen Sie einen eigenen oder beginnen Sie mit einem Beispiel, das Sie herumführt.</target>
+	</text>
+	<text>
+		<source>Open a Folder...</source>
+		<target>Ordner öffnen...</target>
+	</text>
+	<text>
+		<source>Make an Example Folder</source>
+		<target>Beispielordner anlegen</target>
+	</text>
+	<text>
+		<source>Dark mode</source>
+		<target>Dunkler Modus</target>
+	</text>
+	<text>
+		<source>Save changes automatically</source>
+		<target>Änderungen automatisch speichern</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read</source>
+		<target>Bilder, Formeln und Links im Text so zeigen, wie sie gelesen werden</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what I select</source>
+		<target>Formatleiste neben der Auswahl zeigen</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub)</source>
+		<target>Einmal täglich nach neuen Versionen suchen (fragt bei GitHub an)</target>
+	</text>
+	<text>
+		<source>All of these, and a lot more, are in Tools &gt; Preferences. This is in the Help menu.</source>
+		<target>All das und vieles mehr steht unter Extras &gt; Einstellungen. Dieses Fenster finden Sie im Hilfemenü.</target>
+	</text>
+	<text>
+		<source>Looking for a new version...</source>
+		<target>Neue Version wird gesucht...</target>
+	</text>
+	<text>
+		<source>New Version</source>
+		<target>Neue Version</target>
+	</text>
+	<text>
+		<source>Open its page?</source>
+		<target>Ihre Seite öffnen?</target>
+	</text>
+	<text>
+		<source>This is the latest version.</source>
+		<target>Dies ist die neueste Version.</target>
+	</text>
+	<text>
+		<source>No version has been released yet.</source>
+		<target>Es wurde noch keine Version veröffentlicht.</target>
+	</text>
+	<text>
+		<source>The grammar is still being checked</source>
+		<target>Die Grammatik wird noch geprüft</target>
+	</text>
+	<text>
+		<source>Check Grammar</source>
+		<target>Grammatik prüfen</target>
+	</text>
+	<text>
+		<source>FizzNib's grammar checking is done by a LanguageTool server. It's sent the whole document.</source>
+		<target>Die Grammatikprüfung übernimmt ein LanguageTool-Server. Ihm wird das ganze Dokument geschickt.</target>
+	</text>
+	<text>
+		<source>The server's address</source>
+		<target>Die Adresse des Servers</target>
+	</text>
+	<text>
+		<source>Checking the grammar...</source>
+		<target>Grammatik wird geprüft...</target>
+	</text>
+	<text>
+		<source>The document has changed since: check its grammar again</source>
+		<target>Das Dokument wurde inzwischen geändert: Prüfen Sie es erneut</target>
+	</text>
+	<text>
+		<source>LanguageTool found nothing wrong</source>
+		<target>LanguageTool hat keine Fehler gefunden</target>
+	</text>
+	<text>
+		<source>Grammar</source>
+		<target>Grammatik</target>
+	</text>
+	<text>
+		<source>Choose one to go to it and see what's suggested</source>
+		<target>Wählen Sie einen Eintrag, um dorthin zu springen und Vorschläge zu sehen</target>
+	</text>
+	<text>
+		<source>(Leave it as it is)</source>
+		<target>(So lassen)</target>
+	</text>
+	<text>
+		<source>Open a document in the folder first.</source>
+		<target>Öffnen Sie zuerst ein Dokument im Ordner.</target>
+	</text>
+	<text>
+		<source>Project</source>
+		<target>Projekt</target>
+	</text>
+	<text>
+		<source>Its documents, in the order that they're put together:</source>
+		<target>Seine Dokumente in der Reihenfolge, in der sie zusammengefügt werden:</target>
+	</text>
+	<text>
+		<source>Up</source>
+		<target>Nach oben</target>
+	</text>
+	<text>
+		<source>Down</source>
+		<target>Nach unten</target>
+	</text>
+	<text>
+		<source>Add...</source>
+		<target>Hinzufügen...</target>
+	</text>
+	<text>
+		<source>Leave Out</source>
+		<target>Weglassen</target>
+	</text>
+	<text>
+		<source>(missing)</source>
+		<target>(fehlt)</target>
+	</text>
+	<text>
+		<source>(none)</source>
+		<target>(keine)</target>
+	</text>
+	<text>
+		<source>All of the folder's documents are in the project.</source>
+		<target>Alle Dokumente des Ordners gehören zum Projekt.</target>
+	</text>
+	<text>
+		<source>Export Project</source>
+		<target>Projekt exportieren</target>
+	</text>
+	<text>
+		<source>Export Project As</source>
+		<target>Projekt exportieren als</target>
+	</text>
+	<text>
+		<source>Not a Project</source>
+		<target>Kein Projekt mehr</target>
+	</text>
+	<text>
+		<source>It's no longer a project. Its documents are as they were.</source>
+		<target>Es ist kein Projekt mehr. Die Dokumente sind unverändert.</target>
+	</text>
+	<text>
+		<source>Open FizzNib</source>
+		<target>FizzNib öffnen</target>
+	</text>
+	<text>
+		<source>Exit</source>
+		<target>Beenden</target>
+	</text>
+	<text>
+		<source>Use LanguageTool's public server: what you check is sent to languagetool.org</source>
+		<target>Öffentlichen LanguageTool-Server verwenden: Ihr Text wird an languagetool.org geschickt</target>
+	</text>
+	<text>
+		<source>Use a server on this computer: http://localhost:8081</source>
+		<target>Server auf diesem Computer verwenden: http://localhost:8081</target>
+	</text>
+	<text>
+		<source>Use another server...</source>
+		<target>Anderen Server verwenden...</target>
+	</text>
+	<text>
+		<source>This is the pane's only document</source>
+		<target>Dies ist das einzige Dokument des Bereichs</target>
+	</text>
+	<text>
+		<source>Find</source>
+		<target>Suchen</target>
+	</text>
+	<text>
+		<source>Next</source>
+		<target>Nächstes</target>
+	</text>
+	<text>
+		<source>Previous</source>
+		<target>Vorheriges</target>
+	</text>
+	<text>
+		<source>All</source>
+		<target>Alle</target>
+	</text>
+	<text>
+		<source>Match case</source>
+		<target>Groß-/Kleinschreibung</target>
+	</text>
+	<text>
+		<source>Regexp</source>
+		<target>Regulärer Ausdruck</target>
+	</text>
+	<text>
+		<source>By word</source>
+		<target>Ganze Wörter</target>
+	</text>
+	<text>
+		<source>Replace</source>
+		<target>Ersetzen</target>
+	</text>
+	<text>
+		<source>Replace All</source>
+		<target>Alle ersetzen</target>
+	</text>
+	<text>
+		<source>General</source>
+		<target>Allgemein</target>
+	</text>
+	<text>
+		<source>Appearance</source>
+		<target>Aussehen</target>
+	</text>
+	<text>
+		<source>New Versions</source>
+		<target>Neue Versionen</target>
+	</text>
+	<text>
+		<source>Editor</source>
+		<target>Editor</target>
+	</text>
+	<text>
+		<source>Text</source>
+		<target>Text</target>
+	</text>
+	<text>
+		<source>Writing</source>
+		<target>Schreiben</target>
+	</text>
+	<text>
+		<source>Colours</source>
+		<target>Farben</target>
+	</text>
+	<text>
+		<source>Dark Mode</source>
+		<target>Dunkler Modus</target>
+	</text>
+	<text>
+		<source>Light Mode</source>
+		<target>Heller Modus</target>
+	</text>
+	<text>
+		<source>Export</source>
+		<target>Export</target>
+	</text>
+	<text>
+		<source>Documents</source>
+		<target>Dokumente</target>
+	</text>
+	<text>
+		<source>Pandoc and References</source>
+		<target>Pandoc und Literatur</target>
+	</text>
+	<text>
+		<source>Dark mode: %?%</source>
+		<target>Dunkler Modus: %?%</target>
+	</text>
+	<text>
+		<source>Change to and from dark mode: %?%</source>
+		<target>Dunklen Modus umschalten: %?%</target>
+	</text>
+	<text>
+		<source>Dark from: %?nnnnnnn%  until: %general.appearance.dark_until:?nnnnnnn%</source>
+		<target>Dunkel von: %?nnnnnnn%  bis: %general.appearance.dark_until:?nnnnnnn%</target>
+	</text>
+	<text>
+		<source>Theme (choosing one changes all of the colours): %?%</source>
+		<target>Farbschema (ändert alle Farben): %?%</target>
+	</text>
+	<text>
+		<source>Toolbar: %?%</source>
+		<target>Symbolleiste: %?%</target>
+	</text>
+	<text>
+		<source>Toolbar buttons to leave out (such as: footnote, table):</source>
+		<target>Wegzulassende Schaltflächen (z. B.: footnote, table):</target>
+	</text>
+	<text>
+		<source>Line numbers: %?%</source>
+		<target>Zeilennummern: %?%</target>
+	</text>
+	<text>
+		<source>Save changes automatically: %?% after %general.files.autosave_delay:?% seconds without an edit</source>
+		<target>Automatisch speichern: %?% nach %general.files.autosave_delay:?% Sekunden ohne Änderung</target>
+	</text>
+	<text>
+		<source>Sort files by: %?%   folders among them: %general.files.mix_folders:?%</source>
+		<target>Dateien sortieren nach: %?%   Ordner dazwischen: %general.files.mix_folders:?%</target>
+	</text>
+	<text>
+		<source>Show documents' titles rather than their file names: %?%</source>
+		<target>Titel statt Dateinamen zeigen: %?%</target>
+	</text>
+	<text>
+		<source>Folder for pasted images (empty: the document's own):</source>
+		<target>Ordner für eingefügte Bilder (leer: der des Dokuments):</target>
+	</text>
+	<text>
+		<source>New files' names (%%id %%title %%Y %%M %%D %%h %%m %%s):</source>
+		<target>Namen neuer Dateien (%%id %%title %%Y %%M %%D %%h %%m %%s):</target>
+	</text>
+	<text>
+		<source>Open .md files with FizzNib: %?%</source>
+		<target>.md-Dateien mit FizzNib öffnen: %?%</target>
+	</text>
+	<text>
+		<source>Keep running, with an icon in the notification area, when the last window is closed: %?%</source>
+		<target>Mit Symbol im Infobereich weiterlaufen, wenn das letzte Fenster geschlossen wird: %?%</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub): %?%</source>
+		<target>Einmal täglich nach neuen Versionen suchen (fragt bei GitHub an): %?%</target>
+	</text>
+	<text>
+		<source>Font: %?%</source>
+		<target>Schrift: %?%</target>
+	</text>
+	<text>
+		<source>Show spaces and tabs: %?%</source>
+		<target>Leerzeichen und Tabs zeigen: %?%</target>
+	</text>
+	<text>
+		<source>Keep the line that you're typing on in the middle: %?%</source>
+		<target>Aktuelle Zeile in der Mitte halten: %?%</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read, except where you're typing: %?%</source>
+		<target>Bilder, Formeln und Links im Text so zeigen, wie sie gelesen werden, außer an der Schreibstelle: %?%</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what you select with the mouse: %?%</source>
+		<target>Formatleiste neben der Mausauswahl zeigen: %?%</target>
+	</text>
+	<text>
+		<source>Keys: %?%</source>
+		<target>Tastenbelegung: %?%</target>
+	</text>
+	<text>
+		<source>Close brackets and quotes as you type them: %?%</source>
+		<target>Klammern und Anführungszeichen beim Tippen schließen: %?%</target>
+	</text>
+	<text>
+		<source>Look for mistakes in the Markdown and front matter: %?%</source>
+		<target>Nach Fehlern in Markdown und Metadaten suchen: %?%</target>
+	</text>
+	<text>
+		<source>Show how hard each sentence is to read: %?%  by %editor.writing.readability_formula:?%</source>
+		<target>Lesbarkeit jedes Satzes zeigen: %?%  nach %editor.writing.readability_formula:?%</target>
+	</text>
+	<text>
+		<source>Correct arrows, dashes and ellipses as you type: %?%</source>
+		<target>Pfeile, Striche und Auslassungspunkte beim Tippen korrigieren: %?%</target>
+	</text>
+	<text>
+		<source>Quotation marks (four: double, then single; empty: straight): %?nnnnnnnn%</source>
+		<target>Anführungszeichen (vier: doppelte, dann einfache; leer: gerade): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Dictionary (a Hunspell .dic file):</source>
+		<target>Wörterbuch (eine Hunspell-Datei .dic):</target>
+	</text>
+	<text>
+		<source>LanguageTool server, which is sent what you check the grammar of:</source>
+		<target>LanguageTool-Server, an den der zu prüfende Text geschickt wird:</target>
+	</text>
+	<text>
+		<source>Its language (auto, en-GB, de-DE...): %?nnnnnnnn%</source>
+		<target>Dessen Sprache (auto, en-GB, de-DE...): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Leave tags out: %?%</source>
+		<target>Schlagwörter weglassen: %?%</target>
+	</text>
+	<text>
+		<source>Turn [[links]] into plain text: %?%</source>
+		<target>[[Verknüpfungen]] in einfachen Text umwandeln: %?%</target>
+	</text>
+	<text>
+		<source>Open files once they are exported: %?%</source>
+		<target>Dateien nach dem Export öffnen: %?%</target>
+	</text>
+	<text>
+		<source>Bibliography (.bib or CSL .json):</source>
+		<target>Bibliografie (.bib oder CSL .json):</target>
+	</text>
+	<text>
+		<source>Citation style (.csl):</source>
+		<target>Zitierstil (.csl):</target>
+	</text>
+	<text>
+		<source>Headings</source>
+		<target>Überschriften</target>
+	</text>
+	<text>
+		<source>List markers</source>
+		<target>Listenzeichen</target>
+	</text>
+	<text>
+		<source>Markup and comments</source>
+		<target>Auszeichnung und Kommentare</target>
+	</text>
+	<text>
+		<source>Citations, footnotes and math</source>
+		<target>Zitate, Fußnoten und Formeln</target>
+	</text>
+	<text>
+		<source>Inline code</source>
+		<target>Code im Text</target>
+	</text>
+	<text>
+		<source>Quotes</source>
+		<target>Zitate</target>
+	</text>
+	<text>
+		<source>Highlight (behind the text)</source>
+		<target>Hervorhebung (hinter dem Text)</target>
+	</text>
+	<text>
+		<source>Code (behind the text)</source>
+		<target>Code (hinter dem Text)</target>
+	</text>
+	<text>
+		<source>Standard Colours</source>
+		<target>Standardfarben</target>
+	</text>
+	<text>
+		<source>&amp;Edit</source>
+		<target>&amp;Bearbeiten</target>
+	</text>
+	<text>
+		<source>&amp;Undo</source>
+		<target>&amp;Rückgängig</target>
+	</text>
+	<text>
+		<source>&amp;Redo</source>
+		<target>&amp;Wiederholen</target>
+	</text>
+	<text>
+		<source>Cu&amp;t</source>
+		<target>&amp;Ausschneiden</target>
+	</text>
+	<text>
+		<source>&amp;Copy</source>
+		<target>&amp;Kopieren</target>
+	</text>
+	<text>
+		<source>&amp;Paste</source>
+		<target>&amp;Einfügen</target>
+	</text>
+	<text>
+		<source>&amp;Delete</source>
+		<target>&amp;Löschen</target>
+	</text>
+	<text>
+		<source>Select &amp;All</source>
+		<target>&amp;Alles auswählen</target>
+	</text>
+	<text>
+		<source>OK</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Ok</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Cancel</source>
+		<target>Abbrechen</target>
+	</text>
+	<text>
+		<source>Close</source>
+		<target>Schließen</target>
+	</text>
+	<text>
+		<source>&amp;Close</source>
+		<target>S&amp;chließen</target>
+	</text>
+	<text>
+		<source>Yes</source>
+		<target>Ja</target>
+	</text>
+	<text>
+		<source>No</source>
+		<target>Nein</target>
+	</text>
+	<text>
+		<source>&amp;Yes</source>
+		<target>&amp;Ja</target>
+	</text>
+	<text>
+		<source>&amp;No</source>
+		<target>&amp;Nein</target>
+	</text>
+	<text>
+		<source>Apply</source>
+		<target>Übernehmen</target>
+	</text>
+	<text>
+		<source>Browse...</source>
+		<target>Durchsuchen...</target>
+	</text>
+	<text>
+		<source>Restore Defaults</source>
+		<target>Standardwerte</target>
+	</text>
+	<text>
+		<source>Restore Default</source>
+		<target>Standardwert</target>
+	</text>
+	<text>
+		<source>Undo</source>
+		<target>Rückgängig</target>
+	</text>
+	<text>
+		<source>Redo</source>
+		<target>Wiederholen</target>
+	</text>
+	<text>
+		<source>Cut</source>
+		<target>Ausschneiden</target>
+	</text>
+	<text>
+		<source>Copy</source>
+		<target>Kopieren</target>
+	</text>
+	<text>
+		<source>Paste</source>
+		<target>Einfügen</target>
+	</text>
+	<text>
+		<source>Paste As</source>
+		<target>Einfügen als</target>
+	</text>
+	<text>
+		<source>Plain Text</source>
+		<target>Einfacher Text</target>
+	</text>
+	<text>
+		<source>Select All</source>
+		<target>Alles auswählen</target>
+	</text>
+	<text>
+		<source>Discard</source>
+		<target>Verwerfen</target>
+	</text>
+	<text>
+		<source>Reset</source>
+		<target>Zurücksetzen</target>
+	</text>
+	<text>
+		<source>Select Font</source>
+		<target>Schriftart wählen</target>
+	</text>
+	<text>
+		<source>Select Color</source>
+		<target>Farbe wählen</target>
+	</text>
+	<text>
+		<source>Family:</source>
+		<target>Familie:</target>
+	</text>
+	<text>
+		<source>Style:</source>
+		<target>Stil:</target>
+	</text>
+	<text>
+		<source>Size:</source>
+		<target>Größe:</target>
+	</text>
+	<text>
+		<source>Choose the language of the user interface:</source>
+		<target>Wählen Sie die Sprache der Benutzeroberfläche:</target>
+	</text>
+	<text>
+		<source>Ln</source>
+		<target>Z</target>
+	</text>
+	<text>
+		<source>Col</source>
+		<target>S</target>
+	</text>
+	<text>
+		<source>selected of</source>
+		<target>ausgewählt von</target>
+	</text>
+	<text>
+		<source>words</source>
+		<target>Wörter</target>
+	</text>
+	<text>
+		<source>characters</source>
+		<target>Zeichen</target>
+	</text>
+	<text>
+		<source>Preferences will be in this language once FizzNib is started again</source>
+		<target>Die Einstellungen erscheinen in dieser Sprache, sobald FizzNib neu gestartet wird</target>
+	</text>
+	<text>
+		<source>Open PDFs with an external viewer: %?%</source>
+		<target>PDFs mit einem externen Programm öffnen: %?%</target>
+	</text>
+	<text>
+		<source>Fit Width</source>
+		<target>Seitenbreite</target>
+	</text>
+	<text>
+		<source>This PDF has a password</source>
+		<target>Dieses PDF hat ein Passwort</target>
+	</text>
+</xneol>

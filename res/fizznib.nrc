@@ -1,0 +1,14 @@
+{
+    namespace: fizznib
+
+    resource: {
+        files: [
+            fizznib-icon.svg
+            fizznib-logo.svg
+            fizznib-logo-dark.svg
+            translations/FizzNib.de.xneol
+            translations/FizzNib.es.xneol
+            translations/FizzNib.fr.xneol
+        ]
+    }
+}
