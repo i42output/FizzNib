@@ -1950,8 +1950,8 @@
 		<target>Вільне програмне забезпечення: GNU GPL версії 3 або новішої.</target>
 	</text>
 	<text>
-		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
-		<target>FizzNib — окремий проєкт, який не створюють і не підтримують автори Zettlr.</target>
+		<source>FizzNib is not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib не створюють і не підтримують автори Zettlr.</target>
 	</text>
 	<text>
 		<source>Couldn't find out whether there's a new version.</source>

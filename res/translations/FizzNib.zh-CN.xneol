@@ -1950,8 +1950,8 @@
 		<target>自由软件：GNU GPL 第 3 版或更高版本。</target>
 	</text>
 	<text>
-		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
-		<target>FizzNib 是独立项目，并非由 Zettlr 的作者开发或认可。</target>
+		<source>FizzNib is not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib 并非由 Zettlr 的作者开发或认可。</target>
 	</text>
 	<text>
 		<source>Couldn't find out whether there's a new version.</source>

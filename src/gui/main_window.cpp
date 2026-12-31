@@ -1771,7 +1771,7 @@ namespace fizznib
                 for (auto const& d : w->iDocuments) d->renderPending = true;
             try { write_file(file, aStyle); } catch (std::exception const& e) { error(e.what()); }
         };
-        ng::dialog dialog{ top(), tr("Rendered View Style"), ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), tr("Rendered View Style"), ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 12.0_dip });
         dialog.set_minimum_size(ng::size{ 640.0_dip, 460.0_dip });
@@ -1800,7 +1800,7 @@ namespace fizznib
 
     void main_window::show_image(fs::path const& aPath)
     {
-        ng::dialog dialog{ top(), ng::size{ 800.0_dip, 600.0_dip }, ng::string{ path_to_utf8(aPath.filename()) }, ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), ng::size{ 800.0_dip, 600.0_dip }, ng::string{ path_to_utf8(aPath.filename()) }, ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         ng::vertical_layout layout{ dialog.client_layout() };
         try

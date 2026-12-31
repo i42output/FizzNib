@@ -84,7 +84,7 @@ namespace fizznib
     {
         if (aItems.empty()) return {};
         std::optional<std::size_t> chosen;
-        ng::dialog dialog{ top(), tr(aTitle), ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), tr(aTitle), ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 12.0_dip });
         dialog.set_minimum_size(ng::size{ 560.0_dip, 380.0_dip });
@@ -129,7 +129,7 @@ namespace fizznib
 
     void main_window::show_text(std::string const& aTitle, std::string const& aText)
     {
-        ng::dialog dialog{ top(), tr(aTitle), ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), tr(aTitle), ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 12.0_dip });
         dialog.set_minimum_size(ng::size{ 640.0_dip, 420.0_dip });
@@ -314,7 +314,7 @@ namespace fizznib
         if (!which) return;
         auto const& kind = Kinds[*which];
         auto const folder = settings_folder() / kind.folder;
-        ng::dialog dialog{ top(), ng::string{ kind.title }, ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), ng::string{ kind.title }, ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 12.0_dip });
         dialog.set_minimum_size(ng::size{ 760.0_dip, 480.0_dip });
@@ -609,7 +609,7 @@ namespace fizznib
             ng::scoped_mouse_cursor const waiting{ *this, ng::mouse_system_cursor::Wait };
             lay_out(graph, graph.nodes.size() > 2000 ? 40 : 150);
         }
-        ng::dialog dialog{ top(), tr("Links between Documents"), ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), tr("Links between Documents"), ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 12.0_dip });
         dialog.set_minimum_size(ng::size{ 900.0_dip, 620.0_dip });

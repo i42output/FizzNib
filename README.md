@@ -34,7 +34,7 @@ With [NSIS](https://nsis.sourceforge.io) installed, on Windows:
     cd ../fizznib-build
     cpack -C Release
 
-makes `FizzNib-1.0.1-setup.exe`, with the program, `emoji.zip`, and the DLLs from the Vulkan SDK that it needs (`shaderc_shared.dll` and
+makes `FizzNib-1.0.2-setup.exe`, with the program, `emoji.zip`, and the DLLs from the Vulkan SDK that it needs (`shaderc_shared.dll` and
 `spirv-cross-c-shared.dll`).
 
 ## Layout

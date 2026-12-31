@@ -53,7 +53,7 @@ namespace fizznib
     void main_window::welcome()
     {
         iSettings.set("welcomed", "true");
-        ng::dialog dialog{ top(), tr("Welcome to FizzNib"), ng::window_style::DefaultDialog };
+        ng::dialog dialog{ top(), tr("Welcome to FizzNib"), ng::window_style::DefaultDialog | ng::window_style::Modal };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 16.0_dip });
         dialog.set_minimum_size(ng::size{ 640.0_dip, 380.0_dip });
@@ -110,11 +110,11 @@ namespace fizznib
         ng::image_widget picture{ layout, logo(width) };
         picture.set_fixed_size(ng::size{ width, std::ceil(width * 256.0 / 1016.0) });
         auto const text = [&](ng::label& aLabel) { aLabel.text_widget().set_alignment(ng::alignment::Centre); };
-        ng::label version{ layout, ng::string{ say("Version {1}", { FIZZNIB_VERSION }) } }, what{ layout, tr("A Markdown workbench, inspired by Zettlr (zettlr.com).") },
-            who{ layout, ng::string{ "Copyright (C) 2026 Leigh Johnston (i42 Software)\n" + say("Free software: GNU GPL version 3 or later.") } },
-            separate{ layout, tr("FizzNib is a separate project, not made or endorsed by Zettlr's authors.") };
+        ng::label version{ layout, ng::string{ say("Version {1}", { FIZZNIB_VERSION }) } },
+            what{ layout, ng::string{ say("A Markdown workbench, inspired by Zettlr (zettlr.com).") + "\n" + say("FizzNib is not made or endorsed by Zettlr's authors.") } },
+            who{ layout, ng::string{ "Copyright (C) 2026 Leigh Johnston (i42 Software)\n" + say("Free software: GNU GPL version 3 or later.") } };
         version.text_widget().set_font(font().with_style(ng::font_style::Bold));
-        for (auto* l : { &version, &what, &who, &separate }) text(*l);
+        for (auto* l : { &version, &what, &who }) text(*l);
         dialog.button_box().add_button(ng::standard_button::Ok);
         dialog.center_on_parent();
         dialog.set_ready_to_render(true);
@@ -277,7 +277,7 @@ namespace fizznib
         if (!existing) p.files = all;
         if (p.formats.empty()) p.formats.push_back(export_formats().front().name);
 
-        ng::dialog dialog{ top(), tr("Project"), ng::window_style::DefaultDialog | ng::window_style::Resize };
+        ng::dialog dialog{ top(), tr("Project"), ng::window_style::DefaultDialog | ng::window_style::Modal | ng::window_style::Resize };
         open_dialog const opened{ *this, dialog };
         dialog.set_standard_layout(ng::size{ 8.0_dip, 8.0_dip }, ng::padding{ 12.0_dip });
         dialog.set_minimum_size(ng::size{ 620.0_dip, 460.0_dip });

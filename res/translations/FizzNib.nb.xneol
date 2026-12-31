@@ -1950,8 +1950,8 @@
 		<target>Fri programvare: GNU GPL versjon 3 eller nyere.</target>
 	</text>
 	<text>
-		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
-		<target>FizzNib er et selvstendig prosjekt som verken er laget eller godkjent av Zettlrs forfattere.</target>
+		<source>FizzNib is not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib er verken laget eller godkjent av Zettlrs forfattere.</target>
 	</text>
 	<text>
 		<source>Couldn't find out whether there's a new version.</source>

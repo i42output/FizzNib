@@ -1950,8 +1950,8 @@
 		<target>Vapaa ohjelmisto: GNU GPL versio 3 tai uudempi.</target>
 	</text>
 	<text>
-		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
-		<target>FizzNib on erillinen projekti, jota Zettlrin tekijät eivät ole tehneet tai hyväksyneet.</target>
+		<source>FizzNib is not made or endorsed by Zettlr's authors.</source>
+		<target>Zettlrin tekijät eivät ole tehneet tai hyväksyneet FizzNibiä.</target>
 	</text>
 	<text>
 		<source>Couldn't find out whether there's a new version.</source>
