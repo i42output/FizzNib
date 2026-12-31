@@ -69,6 +69,7 @@ namespace fizznib
         void fold(bool aFold); // the section that the caret is in
         void fold_all(bool aFold);
         void apply(edit const& aEdit);
+        bool reload(); // what another program (or replacing in many documents) has made of it: undoable too
         void replace_all_text(std::u32string const& aText); // undoable
         // these throw std::runtime_error if what's to be found is an expression that can't be understood
         bool find_next(find_query const& aQuery, bool aForward);
@@ -113,6 +114,7 @@ namespace fizznib
         bool mouse_wheel_scrolled(ng::mouse_wheel aWheel, ng::point const& aPosition, ng::delta aDelta, ng::key_modifier aKeyModifier) override;
         bool text_input(ng::i_string const& aText) override;
         bool key_pressed(ng::scan_code_e aScanCode, ng::key_code_e aKeyCode, ng::key_modifier aKeyModifier) override;
+        void mouse_button_double_clicked(ng::mouse_button aButton, ng::point const& aPosition, ng::key_modifier aKeyModifier) override;
         void mouse_button_clicked(ng::mouse_button aButton, ng::point const& aPosition, ng::key_modifier aKeyModifier) override;
         void mouse_button_released(ng::mouse_button aButton, ng::point const& aPosition) override;
         void mouse_moved(ng::point const& aPosition, ng::key_modifier aKeyModifier) override;

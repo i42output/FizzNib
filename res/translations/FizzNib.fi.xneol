@@ -1,0 +1,2076 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xneol xmlns="https://neogfx.org/xneol" version="1.0"
+	srcLang="en-GB" trgLang="fi">
+	<text>
+		<source>Files</source>
+		<target>Tiedostot</target>
+	</text>
+	<text>
+		<source>Search</source>
+		<target>Haku</target>
+	</text>
+	<text>
+		<source>Tags</source>
+		<target>Tunnisteet</target>
+	</text>
+	<text>
+		<source>Contents</source>
+		<target>Sisältö</target>
+	</text>
+	<text>
+		<source>Links</source>
+		<target>Linkit</target>
+	</text>
+	<text>
+		<source>References</source>
+		<target>Viitteet</target>
+	</text>
+	<text>
+		<source>&amp;File</source>
+		<target>&amp;Tiedosto</target>
+	</text>
+	<text>
+		<source>&amp;New Note</source>
+		<target>Uus&amp;i muistiinpano</target>
+	</text>
+	<text>
+		<source>&amp;Open File...</source>
+		<target>Avaa tie&amp;dosto...</target>
+	</text>
+	<text>
+		<source>New Note from Tem&amp;plate...</source>
+		<target>Uusi &amp;muistiinpano mallista...</target>
+	</text>
+	<text>
+		<source>Open &amp;Recent...</source>
+		<target>&amp;Avaa viimeaikainen...</target>
+	</text>
+	<text>
+		<source>Open &amp;Workspace...</source>
+		<target>Avaa t&amp;yötila...</target>
+	</text>
+	<text>
+		<source>Open Workspace</source>
+		<target>Avaa työtila</target>
+	</text>
+	<text>
+		<source>Close Wor&amp;kspace</source>
+		<target>Sulje ty&amp;ötila</target>
+	</text>
+	<text>
+		<source>&amp;Save</source>
+		<target>Tall&amp;enna</target>
+	</text>
+	<text>
+		<source>Save A&amp;ll</source>
+		<target>Tallenna &amp;kaikki</target>
+	</text>
+	<text>
+		<source>&amp;Close Tab</source>
+		<target>Sul&amp;je välilehti</target>
+	</text>
+	<text>
+		<source>&amp;Export</source>
+		<target>&amp;Vie</target>
+	</text>
+	<text>
+		<source>With Profile...</source>
+		<target>Profiililla...</target>
+	</text>
+	<text>
+		<source>&amp;Import...</source>
+		<target>&amp;Tuo...</target>
+	</text>
+	<text>
+		<source>Import Te&amp;xtbundle...</source>
+		<target>Tuo Te&amp;xtbundle...</target>
+	</text>
+	<text>
+		<source>&amp;Print...</source>
+		<target>Tu&amp;losta...</target>
+	</text>
+	<text>
+		<source>Open &amp;Bibliography...</source>
+		<target>Avaa lä&amp;hdeluettelo...</target>
+	</text>
+	<text>
+		<source>Rena&amp;me...</source>
+		<target>&amp;Nimeä uudelleen...</target>
+	</text>
+	<text>
+		<source>Mo&amp;ve to Folder...</source>
+		<target>Sii&amp;rrä kansioon...</target>
+	</text>
+	<text>
+		<source>D&amp;uplicate</source>
+		<target>M&amp;onista</target>
+	</text>
+	<text>
+		<source>Move to T&amp;rash</source>
+		<target>Siirr&amp;ä roskakoriin</target>
+	</text>
+	<text>
+		<source>New &amp;Folder...</source>
+		<target>Uu&amp;si kansio...</target>
+	</text>
+	<text>
+		<source>Pro&amp;ject</source>
+		<target>&amp;Projekti</target>
+	</text>
+	<text>
+		<source>Edit Project...</source>
+		<target>Muokkaa projektia...</target>
+	</text>
+	<text>
+		<source>Export Project...</source>
+		<target>Vie projekti...</target>
+	</text>
+	<text>
+		<source>Ne&amp;w Window</source>
+		<target>&amp;Uusi ikkuna</target>
+	</text>
+	<text>
+		<source>Close W&amp;indow</source>
+		<target>&amp;Sulje ikkuna</target>
+	</text>
+	<text>
+		<source>E&amp;xit</source>
+		<target>&amp;Lopeta</target>
+	</text>
+	<text>
+		<source>&amp;Go</source>
+		<target>&amp;Siirry</target>
+	</text>
+	<text>
+		<source>&amp;Find in Document</source>
+		<target>&amp;Etsi asiakirjasta</target>
+	</text>
+	<text>
+		<source>Find &amp;Next</source>
+		<target>Etsi &amp;seuraava</target>
+	</text>
+	<text>
+		<source>Find &amp;Previous</source>
+		<target>E&amp;tsi edellinen</target>
+	</text>
+	<text>
+		<source>Search &amp;Workspace</source>
+		<target>&amp;Hae työtilasta</target>
+	</text>
+	<text>
+		<source>Search This &amp;Folder</source>
+		<target>Hae tästä &amp;kansiosta</target>
+	</text>
+	<text>
+		<source>&amp;Replace in Results...</source>
+		<target>K&amp;orvaa tuloksissa...</target>
+	</text>
+	<text>
+		<source>F&amp;ilter Files</source>
+		<target>S&amp;uodata tiedostoja</target>
+	</text>
+	<text>
+		<source>&amp;Links between Documents...</source>
+		<target>&amp;Asiakirjojen väliset linkit...</target>
+	</text>
+	<text>
+		<source>&amp;Command...</source>
+		<target>Ko&amp;mento...</target>
+	</text>
+	<text>
+		<source>Next Tab</source>
+		<target>Seuraava välilehti</target>
+	</text>
+	<text>
+		<source>Previous Tab</source>
+		<target>Edellinen välilehti</target>
+	</text>
+	<text>
+		<source>F&amp;ormat</source>
+		<target>&amp;Muotoilu</target>
+	</text>
+	<text>
+		<source>&amp;Bold</source>
+		<target>Li&amp;havointi</target>
+	</text>
+	<text>
+		<source>&amp;Italic</source>
+		<target>&amp;Kursivointi</target>
+	</text>
+	<text>
+		<source>&amp;Code</source>
+		<target>K&amp;oodi</target>
+	</text>
+	<text>
+		<source>&amp;Highlight</source>
+		<target>Ko&amp;rostus</target>
+	</text>
+	<text>
+		<source>&amp;Strikethrough</source>
+		<target>&amp;Yliviivaus</target>
+	</text>
+	<text>
+		<source>H&amp;eading</source>
+		<target>O&amp;tsikko</target>
+	</text>
+	<text>
+		<source>None</source>
+		<target>Ei mitään</target>
+	</text>
+	<text>
+		<source>Heading 1</source>
+		<target>Otsikko 1</target>
+	</text>
+	<text>
+		<source>Heading 2</source>
+		<target>Otsikko 2</target>
+	</text>
+	<text>
+		<source>Heading 3</source>
+		<target>Otsikko 3</target>
+	</text>
+	<text>
+		<source>Heading 4</source>
+		<target>Otsikko 4</target>
+	</text>
+	<text>
+		<source>Heading 5</source>
+		<target>Otsikko 5</target>
+	</text>
+	<text>
+		<source>Heading 6</source>
+		<target>Otsikko 6</target>
+	</text>
+	<text>
+		<source>Bulleted &amp;List</source>
+		<target>L&amp;uettelo</target>
+	</text>
+	<text>
+		<source>&amp;Task List</source>
+		<target>T&amp;ehtävälista</target>
+	</text>
+	<text>
+		<source>Block &amp;Quote</source>
+		<target>Lai&amp;nauskappale</target>
+	</text>
+	<text>
+		<source>Lin&amp;k</source>
+		<target>L&amp;inkki</target>
+	</text>
+	<text>
+		<source>Ima&amp;ge...</source>
+		<target>Ku&amp;va...</target>
+	</text>
+	<text>
+		<source>Foot&amp;note</source>
+		<target>&amp;Alaviite</target>
+	</text>
+	<text>
+		<source>Insert I&amp;D</source>
+		<target>&amp;Lisää tunnus</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Up</source>
+		<target>Siirr&amp;ä osio ylös</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Down</source>
+		<target>&amp;Siirrä osio alas</target>
+	</text>
+	<text>
+		<source>&amp;Table</source>
+		<target>T&amp;aulukko</target>
+	</text>
+	<text>
+		<source>&amp;Insert Table</source>
+		<target>&amp;Lisää taulukko</target>
+	</text>
+	<text>
+		<source>&amp;Tidy</source>
+		<target>&amp;Siisti</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Above</source>
+		<target>Lisää &amp;rivi yläpuolelle</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Below</source>
+		<target>Lisää rivi &amp;alapuolelle</target>
+	</text>
+	<text>
+		<source>&amp;Delete Row</source>
+		<target>&amp;Poista rivi</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Left</source>
+		<target>Lisää sarake &amp;vasemmalle</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Right</source>
+		<target>Lisää sarake &amp;oikealle</target>
+	</text>
+	<text>
+		<source>Delete &amp;Column</source>
+		<target>Po&amp;ista sarake</target>
+	</text>
+	<text>
+		<source>Align Left</source>
+		<target>Tasaa vasemmalle</target>
+	</text>
+	<text>
+		<source>Align Centre</source>
+		<target>Keskitä</target>
+	</text>
+	<text>
+		<source>Align Right</source>
+		<target>Tasaa oikealle</target>
+	</text>
+	<text>
+		<source>T&amp;ools</source>
+		<target>T&amp;yökalut</target>
+	</text>
+	<text>
+		<source>&amp;Transform</source>
+		<target>&amp;Muunna</target>
+	</text>
+	<text>
+		<source>Title Case</source>
+		<target>Sanat Isolla Alkukirjaimella</target>
+	</text>
+	<text>
+		<source>Sentence case</source>
+		<target>Kuten virkkeessä</target>
+	</text>
+	<text>
+		<source>Remove Line Breaks</source>
+		<target>Poista rivinvaihdot</target>
+	</text>
+	<text>
+		<source>Remove Repeated Spaces</source>
+		<target>Poista toistuvat välilyönnit</target>
+	</text>
+	<text>
+		<source>Straighten Quotes</source>
+		<target>Suorista lainausmerkit</target>
+	</text>
+	<text>
+		<source>Curl Quotes</source>
+		<target>Kaareuta lainausmerkit</target>
+	</text>
+	<text>
+		<source>Double to Single Quotes</source>
+		<target>Kaksinkertaiset lainausmerkit yksinkertaisiksi</target>
+	</text>
+	<text>
+		<source>Single to Double Quotes</source>
+		<target>Yksinkertaiset lainausmerkit kaksinkertaisiksi</target>
+	</text>
+	<text>
+		<source>Quotes to Italics</source>
+		<target>Lainausmerkit kursiiviksi</target>
+	</text>
+	<text>
+		<source>Italics to Quotes</source>
+		<target>Kursiivi lainausmerkeiksi</target>
+	</text>
+	<text>
+		<source>Add Spaces Around Em Dashes</source>
+		<target>Lisää välilyönnit pitkien ajatusviivojen ympärille</target>
+	</text>
+	<text>
+		<source>Remove Spaces Around Em Dashes</source>
+		<target>Poista välilyönnit pitkien ajatusviivojen ympäriltä</target>
+	</text>
+	<text>
+		<source>Remove Invisible Characters</source>
+		<target>Poista näkymättömät merkit</target>
+	</text>
+	<text>
+		<source>Pre&amp;ferences...</source>
+		<target>&amp;Asetukset...</target>
+	</text>
+	<text>
+		<source>Preferences</source>
+		<target>Asetukset</target>
+	</text>
+	<text>
+		<source>Shortc&amp;uts...</source>
+		<target>&amp;Pikanäppäimet...</target>
+	</text>
+	<text>
+		<source>Te&amp;mplates, Snippets, Profiles and Commands...</source>
+		<target>Mallit, tekstinpätkät, pro&amp;fiilit ja komennot...</target>
+	</text>
+	<text>
+		<source>R&amp;un a Command on This Document...</source>
+		<target>&amp;Suorita komento tälle asiakirjalle...</target>
+	</text>
+	<text>
+		<source>Formatted &amp;References</source>
+		<target>Muotoillut &amp;viitteet</target>
+	</text>
+	<text>
+		<source>&amp;Complete</source>
+		<target>T&amp;äydennä</target>
+	</text>
+	<text>
+		<source>Rename Ta&amp;g...</source>
+		<target>&amp;Nimeä tunniste uudelleen...</target>
+	</text>
+	<text>
+		<source>Open &amp;Dictionary...</source>
+		<target>Avaa sanast&amp;o...</target>
+	</text>
+	<text>
+		<source>Check &amp;Spelling On/Off</source>
+		<target>O&amp;ikoluku päälle/pois</target>
+	</text>
+	<text>
+		<source>&amp;Add Word to Dictionary</source>
+		<target>&amp;Lisää sana sanastoon</target>
+	</text>
+	<text>
+		<source>&amp;Look for Problems...</source>
+		<target>&amp;Etsi ongelmia...</target>
+	</text>
+	<text>
+		<source>Check Gramma&amp;r...</source>
+		<target>Tarkista &amp;kielioppi...</target>
+	</text>
+	<text>
+		<source>Show &amp;Problems On/Off</source>
+		<target>Nä&amp;ytä ongelmat päälle/pois</target>
+	</text>
+	<text>
+		<source>Readabilit&amp;y On/Off</source>
+		<target>L&amp;uettavuus päälle/pois</target>
+	</text>
+	<text>
+		<source>Auto&amp;correct On/Off</source>
+		<target>Automaattinen ko&amp;rjaus päälle/pois</target>
+	</text>
+	<text>
+		<source>Writing Tar&amp;get...</source>
+		<target>Kir&amp;joitustavoite...</target>
+	</text>
+	<text>
+		<source>S&amp;tatistics</source>
+		<target>&amp;Tilastot</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Start/Stop</source>
+		<target>Pomo&amp;doro käynnistä/pysäytä</target>
+	</text>
+	<text>
+		<source>&amp;View</source>
+		<target>&amp;Näytä</target>
+	</text>
+	<text>
+		<source>&amp;Rendered View</source>
+		<target>&amp;Valmis näkymä</target>
+	</text>
+	<text>
+		<source>Rendered View St&amp;yle...</source>
+		<target>Valmiin &amp;näkymän tyyli...</target>
+	</text>
+	<text>
+		<source>&amp;Split</source>
+		<target>&amp;Jaa</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane on the &amp;Right</source>
+		<target>&amp;Siirrä välilehti uuteen ruutuun oikealle</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane &amp;Below</source>
+		<target>Siirrä välilehti &amp;uuteen ruutuun alapuolelle</target>
+	</text>
+	<text>
+		<source>Move Tab to Ne&amp;xt Pane</source>
+		<target>Siirrä välile&amp;hti seuraavaan ruutuun</target>
+	</text>
+	<text>
+		<source>Move Tab to New &amp;Window</source>
+		<target>Siirrä välilehti uuteen &amp;ikkunaan</target>
+	</text>
+	<text>
+		<source>Fold &amp;Section</source>
+		<target>Supista &amp;osio</target>
+	</text>
+	<text>
+		<source>U&amp;nfold Section</source>
+		<target>&amp;Laajenna osio</target>
+	</text>
+	<text>
+		<source>Fold &amp;All Sections</source>
+		<target>Su&amp;pista kaikki osiot</target>
+	</text>
+	<text>
+		<source>Unfold All Sec&amp;tions</source>
+		<target>L&amp;aajenna kaikki osiot</target>
+	</text>
+	<text>
+		<source>&amp;Zoom In</source>
+		<target>L&amp;ähennä</target>
+	</text>
+	<text>
+		<source>Zoom &amp;Out</source>
+		<target>Loi&amp;tonna</target>
+	</text>
+	<text>
+		<source>Act&amp;ual Size</source>
+		<target>To&amp;dellinen koko</target>
+	</text>
+	<text>
+		<source>&amp;Dark Mode</source>
+		<target>Tu&amp;mma tila</target>
+	</text>
+	<text>
+		<source>&amp;Line Numbers</source>
+		<target>&amp;Rivinumerot</target>
+	</text>
+	<text>
+		<source>Fo&amp;cus on Paragraph</source>
+		<target>Keskit&amp;y kappaleeseen</target>
+	</text>
+	<text>
+		<source>T&amp;ypewriter Mode</source>
+		<target>&amp;Kirjoituskonetila</target>
+	</text>
+	<text>
+		<source>Spaces and Ta&amp;bs</source>
+		<target>Välily&amp;önnit ja sarkaimet</target>
+	</text>
+	<text>
+		<source>Previe&amp;ws in the Text</source>
+		<target>&amp;Esikatselu tekstissä</target>
+	</text>
+	<text>
+		<source>Formatting Toolbar for Selections</source>
+		<target>Muotoilupalkki valinnoille</target>
+	</text>
+	<text>
+		<source>Tool&amp;bar</source>
+		<target>&amp;Työkalupalkki</target>
+	</text>
+	<text>
+		<source>Distraction-&amp;Free</source>
+		<target>&amp;Ilman häiriöitä</target>
+	</text>
+	<text>
+		<source>&amp;Files Panel</source>
+		<target>&amp;Tiedostopaneeli</target>
+	</text>
+	<text>
+		<source>&amp;Document Panel</source>
+		<target>&amp;Asiakirjapaneeli</target>
+	</text>
+	<text>
+		<source>&amp;Autosave On/Off</source>
+		<target>&amp;Automaattinen tallennus päälle/pois</target>
+	</text>
+	<text>
+		<source>&amp;Help</source>
+		<target>&amp;Ohje</target>
+	</text>
+	<text>
+		<source>&amp;Welcome...</source>
+		<target>&amp;Tervetuloa...</target>
+	</text>
+	<text>
+		<source>Look for a &amp;New Version...</source>
+		<target>&amp;Etsi uutta versiota...</target>
+	</text>
+	<text>
+		<source>La&amp;nguage...</source>
+		<target>&amp;Kieli...</target>
+	</text>
+	<text>
+		<source>Language</source>
+		<target>Kieli</target>
+	</text>
+	<text>
+		<source>&amp;Log...</source>
+		<target>&amp;Loki...</target>
+	</text>
+	<text>
+		<source>Log</source>
+		<target>Loki</target>
+	</text>
+	<text>
+		<source>&amp;About FizzNib</source>
+		<target>Tietoja: &amp;FizzNib</target>
+	</text>
+	<text>
+		<source>About FizzNib</source>
+		<target>Tietoja: FizzNib</target>
+	</text>
+	<text>
+		<source>Save</source>
+		<target>Tallenna</target>
+	</text>
+	<text>
+		<source>Replace the other program's changes with yours?</source>
+		<target>Korvataanko toisen ohjelman muutokset omillasi?</target>
+	</text>
+	<text>
+		<source>Folder for the New Note</source>
+		<target>Uuden muistiinpanon kansio</target>
+	</text>
+	<text>
+		<source>New Note</source>
+		<target>Uusi muistiinpano</target>
+	</text>
+	<text>
+		<source>An export is still running</source>
+		<target>Vienti on vielä kesken</target>
+	</text>
+	<text>
+		<source>A document can't be exported over itself.</source>
+		<target>Asiakirjaa ei voi viedä itsensä päälle.</target>
+	</text>
+	<text>
+		<source>Exporting...</source>
+		<target>Viedään...</target>
+	</text>
+	<text>
+		<source>Nothing to complete</source>
+		<target>Ei mitään täydennettävää</target>
+	</text>
+	<text>
+		<source>Rename</source>
+		<target>Nimeä uudelleen</target>
+	</text>
+	<text>
+		<source>New name</source>
+		<target>Uusi nimi</target>
+	</text>
+	<text>
+		<source>Move to Folder</source>
+		<target>Siirrä kansioon</target>
+	</text>
+	<text>
+		<source>Move to Trash</source>
+		<target>Siirrä roskakoriin</target>
+	</text>
+	<text>
+		<source>New Folder</source>
+		<target>Uusi kansio</target>
+	</text>
+	<text>
+		<source>Name</source>
+		<target>Nimi</target>
+	</text>
+	<text>
+		<source>Rename Tag</source>
+		<target>Nimeä tunniste uudelleen</target>
+	</text>
+	<text>
+		<source>Tag to rename</source>
+		<target>Uudelleen nimettävä tunniste</target>
+	</text>
+	<text>
+		<source>A tag can't have spaces, commas, quotes or brackets in it.</source>
+		<target>Tunnisteessa ei voi olla välilyöntejä, pilkkuja, lainausmerkkejä eikä sulkeita.</target>
+	</text>
+	<text>
+		<source>No document has that tag</source>
+		<target>Missään asiakirjassa ei ole tätä tunnistetta</target>
+	</text>
+	<text>
+		<source>This document isn't in a project.</source>
+		<target>Tämä asiakirja ei kuulu projektiin.</target>
+	</text>
+	<text>
+		<source>A project can't be exported over one of its documents.</source>
+		<target>Projektia ei voi viedä oman asiakirjansa päälle.</target>
+	</text>
+	<text>
+		<source>Writing Target</source>
+		<target>Kirjoitustavoite</target>
+	</text>
+	<text>
+		<source>Words (0: none)</source>
+		<target>Sanoja (0: ei tavoitetta)</target>
+	</text>
+	<text>
+		<source>That isn't a number of words.</source>
+		<target>Se ei ole sanamäärä.</target>
+	</text>
+	<text>
+		<source>Statistics</source>
+		<target>Tilastot</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the imported files to go in.</source>
+		<target>Avaa ensin työtila, johon tuodut tiedostot voidaan panna.</target>
+	</text>
+	<text>
+		<source>An export or import is still running</source>
+		<target>Vienti tai tuonti on vielä kesken</target>
+	</text>
+	<text>
+		<source>Rendered View Style</source>
+		<target>Valmiin näkymän tyyli</target>
+	</text>
+	<text>
+		<source>Nothing like that</source>
+		<target>Ei mitään vastaavaa</target>
+	</text>
+	<text>
+		<source>Commands</source>
+		<target>Komennot</target>
+	</text>
+	<text>
+		<source>Shortcuts</source>
+		<target>Pikanäppäimet</target>
+	</text>
+	<text>
+		<source>Shortcut</source>
+		<target>Pikanäppäin</target>
+	</text>
+	<text>
+		<source>Choose a command to change its shortcut</source>
+		<target>Valitse komento, jonka pikanäppäintä haluat muuttaa</target>
+	</text>
+	<text>
+		<source>No documents have been opened yet</source>
+		<target>Asiakirjoja ei ole vielä avattu</target>
+	</text>
+	<text>
+		<source>Recent Documents</source>
+		<target>Viimeaikaiset asiakirjat</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the note to go in.</source>
+		<target>Avaa ensin työtila, johon muistiinpano voidaan panna.</target>
+	</text>
+	<text>
+		<source>Templates</source>
+		<target>Mallit</target>
+	</text>
+	<text>
+		<source>There are no templates yet. Make one?</source>
+		<target>Malleja ei ole vielä. Luodaanko sellainen?</target>
+	</text>
+	<text>
+		<source>New Note from Template</source>
+		<target>Uusi muistiinpano mallista</target>
+	</text>
+	<text>
+		<source>Templates, Snippets, Profiles and Commands</source>
+		<target>Mallit, tekstinpätkät, profiilit ja komennot</target>
+	</text>
+	<text>
+		<source>New...</source>
+		<target>Uusi...</target>
+	</text>
+	<text>
+		<source>Delete</source>
+		<target>Poista</target>
+	</text>
+	<text>
+		<source>New</source>
+		<target>Uusi</target>
+	</text>
+	<text>
+		<source>Paste Image</source>
+		<target>Liitä kuva</target>
+	</text>
+	<text>
+		<source>What is the picture called?</source>
+		<target>Mikä kuvan nimi on?</target>
+	</text>
+	<text>
+		<source>Icon</source>
+		<target>Kuvake</target>
+	</text>
+	<text>
+		<source>Sort by</source>
+		<target>Järjestä</target>
+	</text>
+	<text>
+		<source>Colour</source>
+		<target>Väri</target>
+	</text>
+	<text>
+		<source>Search for what to replace first</source>
+		<target>Hae ensin sitä, mikä korvataan</target>
+	</text>
+	<text>
+		<source>Replace in Results</source>
+		<target>Korvaa tuloksissa</target>
+	</text>
+	<text>
+		<source>Nothing to replace</source>
+		<target>Ei mitään korvattavaa</target>
+	</text>
+	<text>
+		<source>There are no documents to show</source>
+		<target>Ei näytettäviä asiakirjoja</target>
+	</text>
+	<text>
+		<source>Links between Documents</source>
+		<target>Asiakirjojen väliset linkit</target>
+	</text>
+	<text>
+		<source>Click a document to open it. Drag to move, and use the wheel to zoom.</source>
+		<target>Avaa asiakirja napsauttamalla sitä. Siirrä vetämällä ja zoomaa rullalla.</target>
+	</text>
+	<text>
+		<source>No mistakes found in the Markdown</source>
+		<target>Markdownista ei löytynyt virheitä</target>
+	</text>
+	<text>
+		<source>Problems</source>
+		<target>Ongelmat</target>
+	</text>
+	<text>
+		<source>A command is still running</source>
+		<target>Komento on vielä käynnissä</target>
+	</text>
+	<text>
+		<source>There are no commands of yours yet. Make one?</source>
+		<target>Sinulla ei ole vielä komentoja. Luodaanko sellainen?</target>
+	</text>
+	<text>
+		<source>Run a Command on This Document</source>
+		<target>Suorita komento tälle asiakirjalle</target>
+	</text>
+	<text>
+		<source>There's nothing in that command.</source>
+		<target>Komento on tyhjä.</target>
+	</text>
+	<text>
+		<source>Export Profiles</source>
+		<target>Vientiprofiilit</target>
+	</text>
+	<text>
+		<source>There are no export profiles yet. Make one?</source>
+		<target>Vientiprofiileja ei ole vielä. Luodaanko sellainen?</target>
+	</text>
+	<text>
+		<source>Export with Profile</source>
+		<target>Vie profiililla</target>
+	</text>
+	<text>
+		<source>Import</source>
+		<target>Tuo</target>
+	</text>
+	<text>
+		<source>Import a Textbundle</source>
+		<target>Tuo Textbundle</target>
+	</text>
+	<text>
+		<source>This document cites nothing</source>
+		<target>Tässä asiakirjassa ei ole lähdeviittauksia</target>
+	</text>
+	<text>
+		<source>Choose a bibliography first: File &gt; Open Bibliography.</source>
+		<target>Valitse ensin lähdeluettelo: Tiedosto &gt; Avaa lähdeluettelo.</target>
+	</text>
+	<text>
+		<source>None of this document's citations are in the bibliography</source>
+		<target>Mikään asiakirjan viittauksista ei ole lähdeluettelossa</target>
+	</text>
+	<text>
+		<source>Open</source>
+		<target>Avaa</target>
+	</text>
+	<text>
+		<source>Open in New Window</source>
+		<target>Avaa uudessa ikkunassa</target>
+	</text>
+	<text>
+		<source>Rename...</source>
+		<target>Nimeä uudelleen...</target>
+	</text>
+	<text>
+		<source>Move to Folder...</source>
+		<target>Siirrä kansioon...</target>
+	</text>
+	<text>
+		<source>Duplicate</source>
+		<target>Monista</target>
+	</text>
+	<text>
+		<source>Copy Link</source>
+		<target>Kopioi linkki</target>
+	</text>
+	<text>
+		<source>Show in File Manager</source>
+		<target>Näytä tiedostonhallinnassa</target>
+	</text>
+	<text>
+		<source>New Note Here</source>
+		<target>Uusi muistiinpano tänne</target>
+	</text>
+	<text>
+		<source>New Folder Here...</source>
+		<target>Uusi kansio tänne...</target>
+	</text>
+	<text>
+		<source>Search in This Folder</source>
+		<target>Hae tästä kansiosta</target>
+	</text>
+	<text>
+		<source>Icon...</source>
+		<target>Kuvake...</target>
+	</text>
+	<text>
+		<source>Colour...</source>
+		<target>Väri...</target>
+	</text>
+	<text>
+		<source>Sort by...</source>
+		<target>Järjestä...</target>
+	</text>
+	<text>
+		<source>Close Workspace</source>
+		<target>Sulje työtila</target>
+	</text>
+	<text>
+		<source>Find Documents</source>
+		<target>Etsi asiakirjoja</target>
+	</text>
+	<text>
+		<source>Snippets</source>
+		<target>Tekstinpätkät</target>
+	</text>
+	<text>
+		<source>As the other folders are</source>
+		<target>Kuten muut kansiot</target>
+	</text>
+	<text>
+		<source>File name</source>
+		<target>Tiedostonimi</target>
+	</text>
+	<text>
+		<source>Title</source>
+		<target>Otsikko</target>
+	</text>
+	<text>
+		<source>Newest first</source>
+		<target>Uusin ensin</target>
+	</text>
+	<text>
+		<source>Oldest first</source>
+		<target>Vanhin ensin</target>
+	</text>
+	<text>
+		<source>Choose a colour...</source>
+		<target>Valitse väri...</target>
+	</text>
+	<text>
+		<source>No colour</source>
+		<target>Ei väriä</target>
+	</text>
+	<text>
+		<source>A .textpack file...</source>
+		<target>.textpack-tiedosto...</target>
+	</text>
+	<text>
+		<source>A .textbundle folder...</source>
+		<target>.textbundle-kansio...</target>
+	</text>
+	<text>
+		<source>Welcome to FizzNib</source>
+		<target>Tervetuloa FizzNibiin</target>
+	</text>
+	<text>
+		<source>FizzNib works on folders of Markdown files. Open one that you have, or start with an example that shows you around.</source>
+		<target>FizzNib käsittelee Markdown-tiedostojen kansioita. Avaa oma kansiosi tai aloita esimerkistä, joka opastaa sinut alkuun.</target>
+	</text>
+	<text>
+		<source>Open a Folder...</source>
+		<target>Avaa kansio...</target>
+	</text>
+	<text>
+		<source>Make an Example Folder</source>
+		<target>Luo esimerkkikansio</target>
+	</text>
+	<text>
+		<source>Dark mode</source>
+		<target>Tumma tila</target>
+	</text>
+	<text>
+		<source>Save changes automatically</source>
+		<target>Tallenna muutokset automaattisesti</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read</source>
+		<target>Näytä kuvat, matematiikka ja linkit tekstissä sellaisina kuin ne luetaan</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what I select</source>
+		<target>Näytä muotoilupalkki valitsemani tekstin vieressä</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub)</source>
+		<target>Etsi uusia versioita kerran päivässä (kysyy GitHubilta)</target>
+	</text>
+	<text>
+		<source>All of these, and a lot more, are in Tools &gt; Preferences. This is in the Help menu.</source>
+		<target>Kaikki nämä ja paljon muuta löytyy kohdasta Työkalut &gt; Asetukset. Tämä ikkuna on Ohje-valikossa.</target>
+	</text>
+	<text>
+		<source>Looking for a new version...</source>
+		<target>Etsitään uutta versiota...</target>
+	</text>
+	<text>
+		<source>New Version</source>
+		<target>Uusi versio</target>
+	</text>
+	<text>
+		<source>Open its page?</source>
+		<target>Avataanko sen sivu?</target>
+	</text>
+	<text>
+		<source>This is the latest version.</source>
+		<target>Tämä on uusin versio.</target>
+	</text>
+	<text>
+		<source>No version has been released yet.</source>
+		<target>Yhtään versiota ei ole vielä julkaistu.</target>
+	</text>
+	<text>
+		<source>The grammar is still being checked</source>
+		<target>Kielioppia tarkistetaan vielä</target>
+	</text>
+	<text>
+		<source>Check Grammar</source>
+		<target>Tarkista kielioppi</target>
+	</text>
+	<text>
+		<source>FizzNib's grammar checking is done by a LanguageTool server. It's sent the whole document.</source>
+		<target>FizzNibin kieliopin tarkistuksen tekee LanguageTool-palvelin. Sille lähetetään koko asiakirja.</target>
+	</text>
+	<text>
+		<source>The server's address</source>
+		<target>Palvelimen osoite</target>
+	</text>
+	<text>
+		<source>Checking the grammar...</source>
+		<target>Tarkistetaan kielioppia...</target>
+	</text>
+	<text>
+		<source>The document has changed since: check its grammar again</source>
+		<target>Asiakirja on muuttunut sen jälkeen: tarkista kielioppi uudelleen</target>
+	</text>
+	<text>
+		<source>LanguageTool found nothing wrong</source>
+		<target>LanguageTool ei löytänyt virheitä</target>
+	</text>
+	<text>
+		<source>Grammar</source>
+		<target>Kielioppi</target>
+	</text>
+	<text>
+		<source>Choose one to go to it and see what's suggested</source>
+		<target>Valitse kohta siirtyäksesi siihen ja nähdäksesi ehdotukset</target>
+	</text>
+	<text>
+		<source>(Leave it as it is)</source>
+		<target>(Jätä ennalleen)</target>
+	</text>
+	<text>
+		<source>Open a document in the folder first.</source>
+		<target>Avaa ensin jokin kansion asiakirja.</target>
+	</text>
+	<text>
+		<source>Project</source>
+		<target>Projekti</target>
+	</text>
+	<text>
+		<source>Its documents, in the order that they're put together:</source>
+		<target>Sen asiakirjat siinä järjestyksessä, jossa ne kootaan:</target>
+	</text>
+	<text>
+		<source>Up</source>
+		<target>Ylös</target>
+	</text>
+	<text>
+		<source>Down</source>
+		<target>Alas</target>
+	</text>
+	<text>
+		<source>Add...</source>
+		<target>Lisää...</target>
+	</text>
+	<text>
+		<source>Leave Out</source>
+		<target>Jätä pois</target>
+	</text>
+	<text>
+		<source>(missing)</source>
+		<target>(puuttuu)</target>
+	</text>
+	<text>
+		<source>(none)</source>
+		<target>(ei mitään)</target>
+	</text>
+	<text>
+		<source>All of the folder's documents are in the project.</source>
+		<target>Kaikki kansion asiakirjat ovat projektissa.</target>
+	</text>
+	<text>
+		<source>Export Project</source>
+		<target>Vie projekti</target>
+	</text>
+	<text>
+		<source>Export Project As</source>
+		<target>Vie projekti nimellä</target>
+	</text>
+	<text>
+		<source>Not a Project</source>
+		<target>Ei projekti</target>
+	</text>
+	<text>
+		<source>It's no longer a project. Its documents are as they were.</source>
+		<target>Se ei ole enää projekti. Sen asiakirjat ovat ennallaan.</target>
+	</text>
+	<text>
+		<source>Open FizzNib</source>
+		<target>Avaa FizzNib</target>
+	</text>
+	<text>
+		<source>Exit</source>
+		<target>Lopeta</target>
+	</text>
+	<text>
+		<source>Use LanguageTool's public server: what you check is sent to languagetool.org</source>
+		<target>Käytä LanguageToolin julkista palvelinta: tarkistettava teksti lähetetään osoitteeseen languagetool.org</target>
+	</text>
+	<text>
+		<source>Use a server on this computer: http://localhost:8081</source>
+		<target>Käytä tämän tietokoneen palvelinta: http://localhost:8081</target>
+	</text>
+	<text>
+		<source>Use another server...</source>
+		<target>Käytä toista palvelinta...</target>
+	</text>
+	<text>
+		<source>This is the pane's only document</source>
+		<target>Tämä on ruudun ainoa asiakirja</target>
+	</text>
+	<text>
+		<source>Find</source>
+		<target>Etsi</target>
+	</text>
+	<text>
+		<source>Next</source>
+		<target>Seuraava</target>
+	</text>
+	<text>
+		<source>Previous</source>
+		<target>Edellinen</target>
+	</text>
+	<text>
+		<source>All</source>
+		<target>Kaikki</target>
+	</text>
+	<text>
+		<source>Match case</source>
+		<target>Sama kirjainkoko</target>
+	</text>
+	<text>
+		<source>Regexp</source>
+		<target>Säännöllinen lauseke</target>
+	</text>
+	<text>
+		<source>By word</source>
+		<target>Kokonaiset sanat</target>
+	</text>
+	<text>
+		<source>Replace</source>
+		<target>Korvaa</target>
+	</text>
+	<text>
+		<source>Replace All</source>
+		<target>Korvaa kaikki</target>
+	</text>
+	<text>
+		<source>General</source>
+		<target>Yleiset</target>
+	</text>
+	<text>
+		<source>Appearance</source>
+		<target>Ulkoasu</target>
+	</text>
+	<text>
+		<source>New Versions</source>
+		<target>Uudet versiot</target>
+	</text>
+	<text>
+		<source>Editor</source>
+		<target>Muokkain</target>
+	</text>
+	<text>
+		<source>Text</source>
+		<target>Teksti</target>
+	</text>
+	<text>
+		<source>Writing</source>
+		<target>Kirjoittaminen</target>
+	</text>
+	<text>
+		<source>Colours</source>
+		<target>Värit</target>
+	</text>
+	<text>
+		<source>Dark Mode</source>
+		<target>Tumma tila</target>
+	</text>
+	<text>
+		<source>Light Mode</source>
+		<target>Vaalea tila</target>
+	</text>
+	<text>
+		<source>Export</source>
+		<target>Vienti</target>
+	</text>
+	<text>
+		<source>Documents</source>
+		<target>Asiakirjat</target>
+	</text>
+	<text>
+		<source>Pandoc and References</source>
+		<target>Pandoc ja viitteet</target>
+	</text>
+	<text>
+		<source>Dark mode: %?%</source>
+		<target>Tumma tila: %?%</target>
+	</text>
+	<text>
+		<source>Change to and from dark mode: %?%</source>
+		<target>Vaihda tummaan tilaan ja takaisin: %?%</target>
+	</text>
+	<text>
+		<source>Dark from: %?nnnnnnn%  until: %general.appearance.dark_until:?nnnnnnn%</source>
+		<target>Tumma alkaen: %?nnnnnnn%  päättyen: %general.appearance.dark_until:?nnnnnnn%</target>
+	</text>
+	<text>
+		<source>Theme (choosing one changes all of the colours): %?%</source>
+		<target>Teema (valinta vaihtaa kaikki värit): %?%</target>
+	</text>
+	<text>
+		<source>Toolbar: %?%</source>
+		<target>Työkalupalkki: %?%</target>
+	</text>
+	<text>
+		<source>Toolbar buttons to leave out (such as: footnote, table):</source>
+		<target>Työkalupalkista pois jätettävät painikkeet (esim. footnote, table):</target>
+	</text>
+	<text>
+		<source>Line numbers: %?%</source>
+		<target>Rivinumerot: %?%</target>
+	</text>
+	<text>
+		<source>Save changes automatically: %?% after %general.files.autosave_delay:?% seconds without an edit</source>
+		<target>Tallenna muutokset automaattisesti: %?% kun %general.files.autosave_delay:?% sekuntia on kulunut muokkaamatta</target>
+	</text>
+	<text>
+		<source>Sort files by: %?%   folders among them: %general.files.mix_folders:?%</source>
+		<target>Järjestä tiedostot: %?%   kansiot niiden seassa: %general.files.mix_folders:?%</target>
+	</text>
+	<text>
+		<source>Show documents' titles rather than their file names: %?%</source>
+		<target>Näytä asiakirjojen otsikot tiedostonimien sijaan: %?%</target>
+	</text>
+	<text>
+		<source>Folder for pasted images (empty: the document's own):</source>
+		<target>Liitettyjen kuvien kansio (tyhjä: asiakirjan oma):</target>
+	</text>
+	<text>
+		<source>New files' names (%%id %%title %%Y %%M %%D %%h %%m %%s):</source>
+		<target>Uusien tiedostojen nimet (%%id %%title %%Y %%M %%D %%h %%m %%s):</target>
+	</text>
+	<text>
+		<source>Open .md files with FizzNib: %?%</source>
+		<target>Avaa .md-tiedostot FizzNibillä: %?%</target>
+	</text>
+	<text>
+		<source>Keep running, with an icon in the notification area, when the last window is closed: %?%</source>
+		<target>Jatka taustalla, kuvake ilmoitusalueella, kun viimeinen ikkuna suljetaan: %?%</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub): %?%</source>
+		<target>Etsi uusia versioita kerran päivässä (kysyy GitHubilta): %?%</target>
+	</text>
+	<text>
+		<source>Font: %?%</source>
+		<target>Fontti: %?%</target>
+	</text>
+	<text>
+		<source>Show spaces and tabs: %?%</source>
+		<target>Näytä välilyönnit ja sarkaimet: %?%</target>
+	</text>
+	<text>
+		<source>Keep the line that you're typing on in the middle: %?%</source>
+		<target>Pidä kirjoitettava rivi keskellä: %?%</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read, except where you're typing: %?%</source>
+		<target>Näytä kuvat, matematiikka ja linkit tekstissä sellaisina kuin ne luetaan, paitsi kirjoituskohdassa: %?%</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what you select with the mouse: %?%</source>
+		<target>Näytä muotoilupalkki hiirellä valitun tekstin vieressä: %?%</target>
+	</text>
+	<text>
+		<source>Keys: %?%</source>
+		<target>Näppäimet: %?%</target>
+	</text>
+	<text>
+		<source>Close brackets and quotes as you type them: %?%</source>
+		<target>Sulje sulkeet ja lainausmerkit kirjoitettaessa: %?%</target>
+	</text>
+	<text>
+		<source>Look for mistakes in the Markdown and front matter: %?%</source>
+		<target>Etsi virheitä Markdownista ja metatiedoista: %?%</target>
+	</text>
+	<text>
+		<source>Show how hard each sentence is to read: %?%  by %editor.writing.readability_formula:?%</source>
+		<target>Näytä, kuinka vaikealukuinen kukin virke on: %?%  kaavalla %editor.writing.readability_formula:?%</target>
+	</text>
+	<text>
+		<source>Correct arrows, dashes and ellipses as you type: %?%</source>
+		<target>Korjaa nuolet, ajatusviivat ja kolme pistettä kirjoitettaessa: %?%</target>
+	</text>
+	<text>
+		<source>Quotation marks (four: double, then single; empty: straight): %?nnnnnnnn%</source>
+		<target>Lainausmerkit (neljä: kaksinkertaiset, sitten yksinkertaiset; tyhjä: suorat): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Dictionary (a Hunspell .dic file):</source>
+		<target>Sanasto (Hunspellin .dic-tiedosto):</target>
+	</text>
+	<text>
+		<source>LanguageTool server, which is sent what you check the grammar of:</source>
+		<target>LanguageTool-palvelin, jolle kieliopiltaan tarkistettava teksti lähetetään:</target>
+	</text>
+	<text>
+		<source>Its language (auto, en-GB, de-DE...): %?nnnnnnnn%</source>
+		<target>Sen kieli (auto, fi, en-GB...): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Leave tags out: %?%</source>
+		<target>Jätä tunnisteet pois: %?%</target>
+	</text>
+	<text>
+		<source>Turn [[links]] into plain text: %?%</source>
+		<target>Muuta [[linkit]] tavalliseksi tekstiksi: %?%</target>
+	</text>
+	<text>
+		<source>Open files once they are exported: %?%</source>
+		<target>Avaa tiedostot viennin jälkeen: %?%</target>
+	</text>
+	<text>
+		<source>Bibliography (.bib or CSL .json):</source>
+		<target>Lähdeluettelo (.bib tai CSL .json):</target>
+	</text>
+	<text>
+		<source>Citation style (.csl):</source>
+		<target>Viittaustyyli (.csl):</target>
+	</text>
+	<text>
+		<source>Headings</source>
+		<target>Otsikot</target>
+	</text>
+	<text>
+		<source>List markers</source>
+		<target>Luettelomerkit</target>
+	</text>
+	<text>
+		<source>Markup and comments</source>
+		<target>Merkinnät ja kommentit</target>
+	</text>
+	<text>
+		<source>Citations, footnotes and math</source>
+		<target>Viittaukset, alaviitteet ja matematiikka</target>
+	</text>
+	<text>
+		<source>Inline code</source>
+		<target>Koodi tekstissä</target>
+	</text>
+	<text>
+		<source>Quotes</source>
+		<target>Lainaukset</target>
+	</text>
+	<text>
+		<source>Highlight (behind the text)</source>
+		<target>Korostus (tekstin takana)</target>
+	</text>
+	<text>
+		<source>Code (behind the text)</source>
+		<target>Koodi (tekstin takana)</target>
+	</text>
+	<text>
+		<source>Standard Colours</source>
+		<target>Vakiovärit</target>
+	</text>
+	<text>
+		<source>&amp;Edit</source>
+		<target>M&amp;uokkaa</target>
+	</text>
+	<text>
+		<source>&amp;Undo</source>
+		<target>&amp;Kumoa</target>
+	</text>
+	<text>
+		<source>&amp;Redo</source>
+		<target>&amp;Tee uudelleen</target>
+	</text>
+	<text>
+		<source>Cu&amp;t</source>
+		<target>&amp;Leikkaa</target>
+	</text>
+	<text>
+		<source>&amp;Copy</source>
+		<target>K&amp;opioi</target>
+	</text>
+	<text>
+		<source>&amp;Paste</source>
+		<target>L&amp;iitä</target>
+	</text>
+	<text>
+		<source>&amp;Delete</source>
+		<target>&amp;Poista</target>
+	</text>
+	<text>
+		<source>Select &amp;All</source>
+		<target>&amp;Valitse kaikki</target>
+	</text>
+	<text>
+		<source>OK</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Ok</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Cancel</source>
+		<target>Peruuta</target>
+	</text>
+	<text>
+		<source>Close</source>
+		<target>Sulje</target>
+	</text>
+	<text>
+		<source>&amp;Close</source>
+		<target>&amp;Sulje</target>
+	</text>
+	<text>
+		<source>Yes</source>
+		<target>Kyllä</target>
+	</text>
+	<text>
+		<source>No</source>
+		<target>Ei</target>
+	</text>
+	<text>
+		<source>&amp;Yes</source>
+		<target>&amp;Kyllä</target>
+	</text>
+	<text>
+		<source>&amp;No</source>
+		<target>&amp;Ei</target>
+	</text>
+	<text>
+		<source>Apply</source>
+		<target>Käytä</target>
+	</text>
+	<text>
+		<source>Browse...</source>
+		<target>Selaa...</target>
+	</text>
+	<text>
+		<source>Restore Defaults</source>
+		<target>Palauta oletukset</target>
+	</text>
+	<text>
+		<source>Restore Default</source>
+		<target>Palauta oletus</target>
+	</text>
+	<text>
+		<source>Undo</source>
+		<target>Kumoa</target>
+	</text>
+	<text>
+		<source>Redo</source>
+		<target>Tee uudelleen</target>
+	</text>
+	<text>
+		<source>Cut</source>
+		<target>Leikkaa</target>
+	</text>
+	<text>
+		<source>Copy</source>
+		<target>Kopioi</target>
+	</text>
+	<text>
+		<source>Paste</source>
+		<target>Liitä</target>
+	</text>
+	<text>
+		<source>Paste As</source>
+		<target>Liitä muodossa</target>
+	</text>
+	<text>
+		<source>Plain Text</source>
+		<target>Pelkkä teksti</target>
+	</text>
+	<text>
+		<source>Select All</source>
+		<target>Valitse kaikki</target>
+	</text>
+	<text>
+		<source>Discard</source>
+		<target>Hylkää</target>
+	</text>
+	<text>
+		<source>Reset</source>
+		<target>Palauta</target>
+	</text>
+	<text>
+		<source>Select Font</source>
+		<target>Valitse fontti</target>
+	</text>
+	<text>
+		<source>Select Color</source>
+		<target>Valitse väri</target>
+	</text>
+	<text>
+		<source>Family:</source>
+		<target>Perhe:</target>
+	</text>
+	<text>
+		<source>Style:</source>
+		<target>Tyyli:</target>
+	</text>
+	<text>
+		<source>Size:</source>
+		<target>Koko:</target>
+	</text>
+	<text>
+		<source>Choose the language of the user interface:</source>
+		<target>Valitse käyttöliittymän kieli:</target>
+	</text>
+	<text>
+		<source>Ln</source>
+		<target>Rivi</target>
+	</text>
+	<text>
+		<source>Col</source>
+		<target>Sar</target>
+	</text>
+	<text>
+		<source>selected of</source>
+		<target>valittuna, yhteensä</target>
+	</text>
+	<text>
+		<source>words</source>
+		<target>sanaa</target>
+	</text>
+	<text>
+		<source>characters</source>
+		<target>merkkiä</target>
+	</text>
+	<text>
+		<source>Preferences will be in this language once FizzNib is started again</source>
+		<target>Asetukset näkyvät tällä kielellä, kun FizzNib on käynnistetty uudelleen</target>
+	</text>
+	<text>
+		<source>Open PDFs with an external viewer: %?%</source>
+		<target>Avaa PDF-tiedostot toisessa ohjelmassa: %?%</target>
+	</text>
+	<text>
+		<source>Fit Width</source>
+		<target>Sovita leveyteen</target>
+	</text>
+	<text>
+		<source>This PDF has a password</source>
+		<target>Tällä PDF-tiedostolla on salasana</target>
+	</text>
+	<text>
+		<source>Open a workspace: Ctrl+Shift+O</source>
+		<target>Avaa työtila: Ctrl+Shift+O</target>
+	</text>
+	<text>
+		<source>No documents</source>
+		<target>Ei asiakirjoja</target>
+	</text>
+	<text>
+		<source>Nothing found</source>
+		<target>Mitään ei löytynyt</target>
+	</text>
+	<text>
+		<source>No headings</source>
+		<target>Ei otsikoita</target>
+	</text>
+	<text>
+		<source>No links</source>
+		<target>Ei linkkejä</target>
+	</text>
+	<text>
+		<source>No citations</source>
+		<target>Ei viittauksia</target>
+	</text>
+	<text>
+		<source>Nothing has happened yet.</source>
+		<target>Mitään ei ole vielä tapahtunut.</target>
+	</text>
+	<text>
+		<source>Exported {1}</source>
+		<target>Viety: {1}</target>
+	</text>
+	<text>
+		<source>The export failed.</source>
+		<target>Vienti epäonnistui.</target>
+	</text>
+	<text>
+		<source>Back to work.</source>
+		<target>Takaisin töihin.</target>
+	</text>
+	<text>
+		<source>Time for a break.</source>
+		<target>Tauon aika.</target>
+	</text>
+	<text>
+		<source>Open File</source>
+		<target>Avaa tiedosto</target>
+	</text>
+	<text>
+		<source>Markdown Files</source>
+		<target>Markdown-tiedostot</target>
+	</text>
+	<text>
+		<source>Open Bibliography</source>
+		<target>Avaa lähdeluettelo</target>
+	</text>
+	<text>
+		<source>BibTeX and CSL JSON Files</source>
+		<target>BibTeX- ja CSL JSON -tiedostot</target>
+	</text>
+	<text>
+		<source>{1}: on</source>
+		<target>{1}: päällä</target>
+	</text>
+	<text>
+		<source>{1}: off</source>
+		<target>{1}: pois</target>
+	</text>
+	<text>
+		<source>Autocorrect</source>
+		<target>Automaattinen korjaus</target>
+	</text>
+	<text>
+		<source>Autosave</source>
+		<target>Automaattinen tallennus</target>
+	</text>
+	<text>
+		<source>Could not read {1}</source>
+		<target>Ei voitu lukea: {1}</target>
+	</text>
+	<text>
+		<source>Not opened: {1}</source>
+		<target>Ei avattu: {1}</target>
+	</text>
+	<text>
+		<source>{1} was changed by another program: not autosaved</source>
+		<target>Toinen ohjelma muutti tiedostoa {1}: ei tallennettu automaattisesti</target>
+	</text>
+	<text>
+		<source>{1} has been changed by another program since it was opened here.</source>
+		<target>Toinen ohjelma on muuttanut tiedostoa {1} sen jälkeen, kun se avattiin täällä.</target>
+	</text>
+	<text>
+		<source>Not saved: {1}</source>
+		<target>Ei tallennettu: {1}</target>
+	</text>
+	<text>
+		<source>it was changed by another program</source>
+		<target>toinen ohjelma muutti sitä</target>
+	</text>
+	<text>
+		<source>The document could not be saved ({1}).</source>
+		<target>Asiakirjaa ei voitu tallentaa ({1}).</target>
+	</text>
+	<text>
+		<source>Your text is in {1}</source>
+		<target>Tekstisi on tiedostossa {1}</target>
+	</text>
+	<text>
+		<source>Your text should be in {1}</source>
+		<target>Tekstisi pitäisi olla tiedostossa {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}</source>
+		<target>Ei ole asiakirjaa nimeltä {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}. Create it?</source>
+		<target>Ei ole asiakirjaa nimeltä {1}. Luodaanko se?</target>
+	</text>
+	<text>
+		<source>{1} already exists</source>
+		<target>{1} on jo olemassa</target>
+	</text>
+	<text>
+		<source>Not a document: {1}</source>
+		<target>Ei asiakirja: {1}</target>
+	</text>
+	<text>
+		<source>Not in the bibliography: {1}</source>
+		<target>Ei lähdeluettelossa: {1}</target>
+	</text>
+	<text>
+		<source>The bibliography has no PDF of {1}</source>
+		<target>Lähdeluettelossa ei ole PDF-tiedostoa: {1}</target>
+	</text>
+	<text>
+		<source>Search for words, "phrases" or #tags</source>
+		<target>Hae sanoja, "ilmauksia" tai #tunnisteita</target>
+	</text>
+	<text>
+		<source>Searched for before</source>
+		<target>Aiemmat haut</target>
+	</text>
+	<text>
+		<source>Only in {1} (click to search everywhere)</source>
+		<target>Vain kansiossa {1} (hae kaikkialta napsauttamalla)</target>
+	</text>
+	<text>
+		<source>More documents match: narrow the search</source>
+		<target>Osumia on enemmän: rajaa hakua</target>
+	</text>
+	<text>
+		<source>(untitled)</source>
+		<target>(nimetön)</target>
+	</text>
+	<text>
+		<source>Links to</source>
+		<target>Linkittää</target>
+	</text>
+	<text>
+		<source>Linked from</source>
+		<target>Linkitetty asiakirjoista</target>
+	</text>
+	<text>
+		<source>Shares tags with</source>
+		<target>Yhteisiä tunnisteita</target>
+	</text>
+	<text>
+		<source>{1} (not found)</source>
+		<target>{1} (ei löydy)</target>
+	</text>
+	<text>
+		<source>Other files in the folder</source>
+		<target>Kansion muut tiedostot</target>
+	</text>
+	<text>
+		<source>{1} (not in the bibliography)</source>
+		<target>{1} (ei lähdeluettelossa)</target>
+	</text>
+	<text>
+		<source>Insert a citation</source>
+		<target>Lisää viittaus</target>
+	</text>
+	<text>
+		<source>{1}% of {2}</source>
+		<target>{1} % / {2}</target>
+	</text>
+	<text>
+		<source>Work</source>
+		<target>Työ</target>
+	</text>
+	<text>
+		<source>Break</source>
+		<target>Tauko</target>
+	</text>
+	<text>
+		<source>Not found: {1}</source>
+		<target>Ei löytynyt: {1}</target>
+	</text>
+	<text>
+		<source>A file can't be called {1}</source>
+		<target>Tiedoston nimi ei voi olla {1}</target>
+	</text>
+	<text>
+		<source>Move {1} to the trash?</source>
+		<target>Siirretäänkö {1} roskakoriin?</target>
+	</text>
+	<text>
+		<source>A folder can't be called {1}</source>
+		<target>Kansion nimi ei voi olla {1}</target>
+	</text>
+	<text>
+		<source>Documents to change: {1}. Change them?</source>
+		<target>Muutettavia asiakirjoja: {1}. Muutetaanko ne?</target>
+	</text>
+	<text>
+		<source>Words written today: {1}</source>
+		<target>Tänään kirjoitettuja sanoja: {1}</target>
+	</text>
+	<text>
+		<source>Words on an average day: {1}</source>
+		<target>Sanoja keskimäärin päivässä: {1}</target>
+	</text>
+	<text>
+		<source>Documents: {1}</source>
+		<target>Asiakirjoja: {1}</target>
+	</text>
+	<text>
+		<source>Words: {1}</source>
+		<target>Sanoja: {1}</target>
+	</text>
+	<text>
+		<source>Characters: {1}</source>
+		<target>Merkkejä: {1}</target>
+	</text>
+	<text>
+		<source>Tags: {1}</source>
+		<target>Tunnisteita: {1}</target>
+	</text>
+	<text>
+		<source>Open Dictionary</source>
+		<target>Avaa sanasto</target>
+	</text>
+	<text>
+		<source>Hunspell Dictionaries</source>
+		<target>Hunspell-sanastot</target>
+	</text>
+	<text>
+		<source>The document couldn't be printed.</source>
+		<target>Asiakirjaa ei voitu tulostaa.</target>
+	</text>
+	<text>
+		<source>Printed</source>
+		<target>Tulostettu</target>
+	</text>
+	<text>
+		<source>Saved {1}</source>
+		<target>Tallennettu: {1}</target>
+	</text>
+	<text>
+		<source>Readability</source>
+		<target>Luettavuus</target>
+	</text>
+	<text>
+		<source>Typewriter mode</source>
+		<target>Kirjoituskonetila</target>
+	</text>
+	<text>
+		<source>Spaces and tabs</source>
+		<target>Välilyönnit ja sarkaimet</target>
+	</text>
+	<text>
+		<source>Previews in the text</source>
+		<target>Esikatselu tekstissä</target>
+	</text>
+	<text>
+		<source>Formatting toolbar</source>
+		<target>Muotoilupalkki</target>
+	</text>
+	<text>
+		<source>Toolbar</source>
+		<target>Työkalupalkki</target>
+	</text>
+	<text>
+		<source>changed</source>
+		<target>muutettu</target>
+	</text>
+	<text>
+		<source>The keys, such as Ctrl+Shift+K or F9; "none" for no shortcut, or "standard" for {1}</source>
+		<target>Näppäimet, esimerkiksi Ctrl+Shift+K tai F9; "none" poistaa pikanäppäimen ja "standard" palauttaa oletuksen {1}</target>
+	</text>
+	<text>
+		<source>There are no such keys as {1}</source>
+		<target>Tällaisia näppäimiä ei ole: {1}</target>
+	</text>
+	<text>
+		<source>{1} is for {2}. Use it for {3} instead?</source>
+		<target>{1} on jo käytössä: {2}. Käytetäänkö sitä komentoon {3}?</target>
+	</text>
+	<text>
+		<source>(Forget all of these)</source>
+		<target>(Unohda nämä kaikki)</target>
+	</text>
+	<text>
+		<source>It can't be called {1}</source>
+		<target>Nimi ei voi olla {1}</target>
+	</text>
+	<text>
+		<source>Delete {1}?</source>
+		<target>Poistetaanko {1}?</target>
+	</text>
+	<text>
+		<source>Insert Image</source>
+		<target>Lisää kuva</target>
+	</text>
+	<text>
+		<source>Images</source>
+		<target>Kuvat</target>
+	</text>
+	<text>
+		<source>Replace everything that "{1}" finds with ("nothing" to delete it):</source>
+		<target>Korvaa kaikki haun "{1}" osumat tekstillä ("nothing" poistaa ne):</target>
+	</text>
+	<text>
+		<source>Places to replace: {1}, in documents: {2}. Replace them?</source>
+		<target>Korvattavia kohtia: {1}, asiakirjoja: {2}. Korvataanko ne?</target>
+	</text>
+	<text>
+		<source>Places replaced: {1}, in documents: {2}</source>
+		<target>Korvattuja kohtia: {1}, asiakirjoja: {2}</target>
+	</text>
+	<text>
+		<source>{1}: finished</source>
+		<target>{1}: valmis</target>
+	</text>
+	<text>
+		<source>{1}: failed</source>
+		<target>{1}: epäonnistui</target>
+	</text>
+	<text>
+		<source>What is it called?</source>
+		<target>Mikä sen nimeksi tulee?</target>
+	</text>
+	<text>
+		<source>Version {1}</source>
+		<target>Versio {1}</target>
+	</text>
+	<text>
+		<source>A Markdown workbench, inspired by Zettlr (zettlr.com).</source>
+		<target>Markdown-työpöytä, jonka esikuvana on Zettlr (zettlr.com).</target>
+	</text>
+	<text>
+		<source>Free software: GNU GPL version 3 or later.</source>
+		<target>Vapaa ohjelmisto: GNU GPL versio 3 tai uudempi.</target>
+	</text>
+	<text>
+		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib on erillinen projekti, jota Zettlrin tekijät eivät ole tehneet tai hyväksyneet.</target>
+	</text>
+	<text>
+		<source>Couldn't find out whether there's a new version.</source>
+		<target>Ei saatu selville, onko uutta versiota.</target>
+	</text>
+	<text>
+		<source>FizzNib {1} is available. You have {2}.</source>
+		<target>FizzNib {1} on saatavilla. Sinulla on {2}.</target>
+	</text>
+	<text>
+		<source>The grammar couldn't be checked.</source>
+		<target>Kielioppia ei voitu tarkistaa.</target>
+	</text>
+	<text>
+		<source>FizzNib can't open {1}</source>
+		<target>FizzNib ei voi avata tiedostoa {1}</target>
+	</text>
+	<text>
+		<source>Open .md files</source>
+		<target>Avaa .md-tiedostot</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose FizzNib for .md files.</source>
+		<target>Windowsissa vain sinä voit muuttaa tämän. Valitse seuraavaksi avautuvissa asetuksissa FizzNib .md-tiedostoille.</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose another app for .md files.</source>
+		<target>Windowsissa vain sinä voit muuttaa tämän. Valitse seuraavaksi avautuvissa asetuksissa toinen sovellus .md-tiedostoille.</target>
+	</text>
+	<text>
+		<source>YAML can't be indented with tabs</source>
+		<target>YAML-tekstiä ei voi sisentää sarkaimilla</target>
+	</text>
+	<text>
+		<source>This isn't a setting: there is no colon</source>
+		<target>Tämä ei ole asetus: kaksoispiste puuttuu</target>
+	</text>
+	<text>
+		<source>There must be a space after the colon</source>
+		<target>Kaksoispisteen jälkeen on oltava välilyönti</target>
+	</text>
+	<text>
+		<source>This has been set already</source>
+		<target>Tämä on jo asetettu</target>
+	</text>
+	<text>
+		<source>This quote isn't closed</source>
+		<target>Tätä lainausmerkkiä ei ole suljettu</target>
+	</text>
+	<text>
+		<source>This list isn't closed</source>
+		<target>Tätä luetteloa ei ole suljettu</target>
+	</text>
+	<text>
+		<source>The front matter isn't closed: it ends with --- or ...</source>
+		<target>Metatietoja ei ole suljettu: ne päättyvät merkkeihin --- tai ...</target>
+	</text>
+	<text>
+		<source>More than one empty line</source>
+		<target>Useampi kuin yksi tyhjä rivi</target>
+	</text>
+	<text>
+		<source>Spaces at the end of the line (two make a line break)</source>
+		<target>Välilyöntejä rivin lopussa (kaksi tekee rivinvaihdon)</target>
+	</text>
+	<text>
+		<source>A heading needs a space after its #s</source>
+		<target>Otsikossa on oltava välilyönti #-merkkien jälkeen</target>
+	</text>
+	<text>
+		<source>This link leads nowhere</source>
+		<target>Tämä linkki ei johda mihinkään</target>
+	</text>
+	<text>
+		<source>This image has no description</source>
+		<target>Tällä kuvalla ei ole kuvausta</target>
+	</text>
+	<text>
+		<source>This code block isn't closed</source>
+		<target>Tätä koodilohkoa ei ole suljettu</target>
+	</text>
+	<text>
+		<source>There is no footnote {1}</source>
+		<target>Alaviitettä {1} ei ole</target>
+	</text>
+	<text>
+		<source>There is already a footnote {1}</source>
+		<target>Alaviite {1} on jo olemassa</target>
+	</text>
+	<text>
+		<source>This document's other lists use {1}</source>
+		<target>Asiakirjan muissa luetteloissa käytetään merkkiä {1}</target>
+	</text>
+	<text>
+		<source>This heading is {1} levels below the one before</source>
+		<target>Tämä otsikko on {1} tasoa edellistä alempana</target>
+	</text>
+	<text>
+		<source>&amp;Undo Replace in Results</source>
+		<target>K&amp;umoa tuloksissa korvaaminen</target>
+	</text>
+	<text>
+		<source>Go &gt; Undo Replace in Results can undo this until FizzNib is closed.</source>
+		<target>Siirry &gt; Kumoa tuloksissa korvaaminen kumoaa tämän, kunnes FizzNib suljetaan.</target>
+	</text>
+	<text>
+		<source>Documents put back as they were: {1}</source>
+		<target>Palautettuja asiakirjoja: {1}</target>
+	</text>
+	<text>
+		<source>Not put back, as they have been changed since:</source>
+		<target>Ei palautettu, koska niitä on muutettu sen jälkeen:</target>
+	</text>
+	<text>
+		<source>Replaced: {1}</source>
+		<target>Korvattu: {1}</target>
+	</text>
+	<text>
+		<source>Found: {1}</source>
+		<target>Löytyi: {1}</target>
+	</text>
+</xneol>

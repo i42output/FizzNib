@@ -1,0 +1,2076 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xneol xmlns="https://neogfx.org/xneol" version="1.0"
+	srcLang="en-GB" trgLang="nb">
+	<text>
+		<source>Files</source>
+		<target>Filer</target>
+	</text>
+	<text>
+		<source>Search</source>
+		<target>Søk</target>
+	</text>
+	<text>
+		<source>Tags</source>
+		<target>Emneknagger</target>
+	</text>
+	<text>
+		<source>Contents</source>
+		<target>Innhold</target>
+	</text>
+	<text>
+		<source>Links</source>
+		<target>Lenker</target>
+	</text>
+	<text>
+		<source>References</source>
+		<target>Referanser</target>
+	</text>
+	<text>
+		<source>&amp;File</source>
+		<target>&amp;Fil</target>
+	</text>
+	<text>
+		<source>&amp;New Note</source>
+		<target>Nytt n&amp;otat</target>
+	</text>
+	<text>
+		<source>&amp;Open File...</source>
+		<target>Åpne &amp;fil...</target>
+	</text>
+	<text>
+		<source>New Note from Tem&amp;plate...</source>
+		<target>&amp;Nytt notat fra mal...</target>
+	</text>
+	<text>
+		<source>Open &amp;Recent...</source>
+		<target>Å&amp;pne nylige...</target>
+	</text>
+	<text>
+		<source>Open &amp;Workspace...</source>
+		<target>Åpne ar&amp;beidsområde...</target>
+	</text>
+	<text>
+		<source>Open Workspace</source>
+		<target>Åpne arbeidsområde</target>
+	</text>
+	<text>
+		<source>Close Wor&amp;kspace</source>
+		<target>Lu&amp;kk arbeidsområde</target>
+	</text>
+	<text>
+		<source>&amp;Save</source>
+		<target>L&amp;agre</target>
+	</text>
+	<text>
+		<source>Save A&amp;ll</source>
+		<target>Lag&amp;re alle</target>
+	</text>
+	<text>
+		<source>&amp;Close Tab</source>
+		<target>L&amp;ukk fane</target>
+	</text>
+	<text>
+		<source>&amp;Export</source>
+		<target>&amp;Eksporter</target>
+	</text>
+	<text>
+		<source>With Profile...</source>
+		<target>Med profil...</target>
+	</text>
+	<text>
+		<source>&amp;Import...</source>
+		<target>&amp;Importer...</target>
+	</text>
+	<text>
+		<source>Import Te&amp;xtbundle...</source>
+		<target>Importer Te&amp;xtbundle...</target>
+	</text>
+	<text>
+		<source>&amp;Print...</source>
+		<target>&amp;Skriv ut...</target>
+	</text>
+	<text>
+		<source>Open &amp;Bibliography...</source>
+		<target>&amp;Åpne litteraturliste...</target>
+	</text>
+	<text>
+		<source>Rena&amp;me...</source>
+		<target>&amp;Gi nytt navn...</target>
+	</text>
+	<text>
+		<source>Mo&amp;ve to Folder...</source>
+		<target>Flytt til &amp;mappe...</target>
+	</text>
+	<text>
+		<source>D&amp;uplicate</source>
+		<target>&amp;Dupliser</target>
+	</text>
+	<text>
+		<source>Move to T&amp;rash</source>
+		<target>Flytt &amp;til papirkurven</target>
+	</text>
+	<text>
+		<source>New &amp;Folder...</source>
+		<target>N&amp;y mappe...</target>
+	</text>
+	<text>
+		<source>Pro&amp;ject</source>
+		<target>Pros&amp;jekt</target>
+	</text>
+	<text>
+		<source>Edit Project...</source>
+		<target>Rediger prosjekt...</target>
+	</text>
+	<text>
+		<source>Export Project...</source>
+		<target>Eksporter prosjekt...</target>
+	</text>
+	<text>
+		<source>Ne&amp;w Window</source>
+		<target>Nytt &amp;vindu</target>
+	</text>
+	<text>
+		<source>Close W&amp;indow</source>
+		<target>&amp;Lukk vindu</target>
+	</text>
+	<text>
+		<source>E&amp;xit</source>
+		<target>&amp;Avslutt</target>
+	</text>
+	<text>
+		<source>&amp;Go</source>
+		<target>&amp;Gå til</target>
+	</text>
+	<text>
+		<source>&amp;Find in Document</source>
+		<target>&amp;Finn i dokumentet</target>
+	</text>
+	<text>
+		<source>Find &amp;Next</source>
+		<target>Finn &amp;neste</target>
+	</text>
+	<text>
+		<source>Find &amp;Previous</source>
+		<target>F&amp;inn forrige</target>
+	</text>
+	<text>
+		<source>Search &amp;Workspace</source>
+		<target>&amp;Søk i arbeidsområdet</target>
+	</text>
+	<text>
+		<source>Search This &amp;Folder</source>
+		<target>Søk i &amp;denne mappen</target>
+	</text>
+	<text>
+		<source>&amp;Replace in Results...</source>
+		<target>&amp;Erstatt i resultatene...</target>
+	</text>
+	<text>
+		<source>F&amp;ilter Files</source>
+		<target>Fi&amp;ltrer filer</target>
+	</text>
+	<text>
+		<source>&amp;Links between Documents...</source>
+		<target>Lenker &amp;mellom dokumenter...</target>
+	</text>
+	<text>
+		<source>&amp;Command...</source>
+		<target>&amp;Kommando...</target>
+	</text>
+	<text>
+		<source>Next Tab</source>
+		<target>Neste fane</target>
+	</text>
+	<text>
+		<source>Previous Tab</source>
+		<target>Forrige fane</target>
+	</text>
+	<text>
+		<source>F&amp;ormat</source>
+		<target>F&amp;ormat</target>
+	</text>
+	<text>
+		<source>&amp;Bold</source>
+		<target>&amp;Fet</target>
+	</text>
+	<text>
+		<source>&amp;Italic</source>
+		<target>&amp;Kursiv</target>
+	</text>
+	<text>
+		<source>&amp;Code</source>
+		<target>K&amp;ode</target>
+	</text>
+	<text>
+		<source>&amp;Highlight</source>
+		<target>&amp;Utheving</target>
+	</text>
+	<text>
+		<source>&amp;Strikethrough</source>
+		<target>&amp;Gjennomstreking</target>
+	</text>
+	<text>
+		<source>H&amp;eading</source>
+		<target>O&amp;verskrift</target>
+	</text>
+	<text>
+		<source>None</source>
+		<target>Ingen</target>
+	</text>
+	<text>
+		<source>Heading 1</source>
+		<target>Overskrift 1</target>
+	</text>
+	<text>
+		<source>Heading 2</source>
+		<target>Overskrift 2</target>
+	</text>
+	<text>
+		<source>Heading 3</source>
+		<target>Overskrift 3</target>
+	</text>
+	<text>
+		<source>Heading 4</source>
+		<target>Overskrift 4</target>
+	</text>
+	<text>
+		<source>Heading 5</source>
+		<target>Overskrift 5</target>
+	</text>
+	<text>
+		<source>Heading 6</source>
+		<target>Overskrift 6</target>
+	</text>
+	<text>
+		<source>Bulleted &amp;List</source>
+		<target>&amp;Punktliste</target>
+	</text>
+	<text>
+		<source>&amp;Task List</source>
+		<target>Oppg&amp;aveliste</target>
+	</text>
+	<text>
+		<source>Block &amp;Quote</source>
+		<target>&amp;Blokksitat</target>
+	</text>
+	<text>
+		<source>Lin&amp;k</source>
+		<target>&amp;Lenke</target>
+	</text>
+	<text>
+		<source>Ima&amp;ge...</source>
+		<target>B&amp;ilde...</target>
+	</text>
+	<text>
+		<source>Foot&amp;note</source>
+		<target>Fo&amp;tnote</target>
+	</text>
+	<text>
+		<source>Insert I&amp;D</source>
+		<target>&amp;Sett inn ID</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Up</source>
+		<target>Fl&amp;ytt avsnitt opp</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Down</source>
+		<target>Flytt avsnitt &amp;ned</target>
+	</text>
+	<text>
+		<source>&amp;Table</source>
+		<target>&amp;Tabell</target>
+	</text>
+	<text>
+		<source>&amp;Insert Table</source>
+		<target>&amp;Sett inn tabell</target>
+	</text>
+	<text>
+		<source>&amp;Tidy</source>
+		<target>&amp;Rydd opp</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Above</source>
+		<target>Sett &amp;inn rad over</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Below</source>
+		<target>Sett inn rad &amp;under</target>
+	</text>
+	<text>
+		<source>&amp;Delete Row</source>
+		<target>S&amp;lett rad</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Left</source>
+		<target>Sett inn &amp;kolonne til venstre</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Right</source>
+		<target>Sett inn kolonne &amp;til høyre</target>
+	</text>
+	<text>
+		<source>Delete &amp;Column</source>
+		<target>Sl&amp;ett kolonne</target>
+	</text>
+	<text>
+		<source>Align Left</source>
+		<target>Venstrejuster</target>
+	</text>
+	<text>
+		<source>Align Centre</source>
+		<target>Midtstill</target>
+	</text>
+	<text>
+		<source>Align Right</source>
+		<target>Høyrejuster</target>
+	</text>
+	<text>
+		<source>T&amp;ools</source>
+		<target>&amp;Verktøy</target>
+	</text>
+	<text>
+		<source>&amp;Transform</source>
+		<target>&amp;Omform</target>
+	</text>
+	<text>
+		<source>Title Case</source>
+		<target>Stor Forbokstav</target>
+	</text>
+	<text>
+		<source>Sentence case</source>
+		<target>Som i en setning</target>
+	</text>
+	<text>
+		<source>Remove Line Breaks</source>
+		<target>Fjern linjeskift</target>
+	</text>
+	<text>
+		<source>Remove Repeated Spaces</source>
+		<target>Fjern gjentatte mellomrom</target>
+	</text>
+	<text>
+		<source>Straighten Quotes</source>
+		<target>Gjør anførselstegn rette</target>
+	</text>
+	<text>
+		<source>Curl Quotes</source>
+		<target>Gjør anførselstegn typografiske</target>
+	</text>
+	<text>
+		<source>Double to Single Quotes</source>
+		<target>Doble til enkle anførselstegn</target>
+	</text>
+	<text>
+		<source>Single to Double Quotes</source>
+		<target>Enkle til doble anførselstegn</target>
+	</text>
+	<text>
+		<source>Quotes to Italics</source>
+		<target>Anførselstegn til kursiv</target>
+	</text>
+	<text>
+		<source>Italics to Quotes</source>
+		<target>Kursiv til anførselstegn</target>
+	</text>
+	<text>
+		<source>Add Spaces Around Em Dashes</source>
+		<target>Legg til mellomrom rundt lange tankestreker</target>
+	</text>
+	<text>
+		<source>Remove Spaces Around Em Dashes</source>
+		<target>Fjern mellomrom rundt lange tankestreker</target>
+	</text>
+	<text>
+		<source>Remove Invisible Characters</source>
+		<target>Fjern usynlige tegn</target>
+	</text>
+	<text>
+		<source>Pre&amp;ferences...</source>
+		<target>&amp;Innstillinger...</target>
+	</text>
+	<text>
+		<source>Preferences</source>
+		<target>Innstillinger</target>
+	</text>
+	<text>
+		<source>Shortc&amp;uts...</source>
+		<target>S&amp;narveier...</target>
+	</text>
+	<text>
+		<source>Te&amp;mplates, Snippets, Profiles and Commands...</source>
+		<target>&amp;Maler, tekstbiter, profiler og kommandoer...</target>
+	</text>
+	<text>
+		<source>R&amp;un a Command on This Document...</source>
+		<target>Kjør en kommando på &amp;dette dokumentet...</target>
+	</text>
+	<text>
+		<source>Formatted &amp;References</source>
+		<target>&amp;Formaterte referanser</target>
+	</text>
+	<text>
+		<source>&amp;Complete</source>
+		<target>F&amp;ullfør</target>
+	</text>
+	<text>
+		<source>Rename Ta&amp;g...</source>
+		<target>&amp;Gi emneknagg nytt navn...</target>
+	</text>
+	<text>
+		<source>Open &amp;Dictionary...</source>
+		<target>&amp;Åpne ordliste...</target>
+	</text>
+	<text>
+		<source>Check &amp;Spelling On/Off</source>
+		<target>&amp;Stavekontroll på/av</target>
+	</text>
+	<text>
+		<source>&amp;Add Word to Dictionary</source>
+		<target>&amp;Legg til ord i ordlisten</target>
+	</text>
+	<text>
+		<source>&amp;Look for Problems...</source>
+		<target>Se &amp;etter problemer...</target>
+	</text>
+	<text>
+		<source>Check Gramma&amp;r...</source>
+		<target>&amp;Kontroller grammatikk...</target>
+	</text>
+	<text>
+		<source>Show &amp;Problems On/Off</source>
+		<target>&amp;Vis problemer på/av</target>
+	</text>
+	<text>
+		<source>Readabilit&amp;y On/Off</source>
+		<target>Les&amp;barhet på/av</target>
+	</text>
+	<text>
+		<source>Auto&amp;correct On/Off</source>
+		<target>&amp;Autokorrektur på/av</target>
+	</text>
+	<text>
+		<source>Writing Tar&amp;get...</source>
+		<target>Sk&amp;rivemål...</target>
+	</text>
+	<text>
+		<source>S&amp;tatistics</source>
+		<target>S&amp;tatistikk</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Start/Stop</source>
+		<target>&amp;Pomodoro start/stopp</target>
+	</text>
+	<text>
+		<source>&amp;View</source>
+		<target>V&amp;is</target>
+	</text>
+	<text>
+		<source>&amp;Rendered View</source>
+		<target>&amp;Ferdig visning</target>
+	</text>
+	<text>
+		<source>Rendered View St&amp;yle...</source>
+		<target>Den ferdi&amp;ge visningens stil...</target>
+	</text>
+	<text>
+		<source>&amp;Split</source>
+		<target>D&amp;el</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane on the &amp;Right</source>
+		<target>Flytt fanen til ny rute til &amp;høyre</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane &amp;Below</source>
+		<target>Flytt fanen &amp;til ny rute under</target>
+	</text>
+	<text>
+		<source>Move Tab to Ne&amp;xt Pane</source>
+		<target>Fl&amp;ytt fanen til neste rute</target>
+	</text>
+	<text>
+		<source>Move Tab to New &amp;Window</source>
+		<target>Flytt fanen til nytt &amp;vindu</target>
+	</text>
+	<text>
+		<source>Fold &amp;Section</source>
+		<target>Fold sammen &amp;avsnitt</target>
+	</text>
+	<text>
+		<source>U&amp;nfold Section</source>
+		<target>Fo&amp;ld ut avsnitt</target>
+	</text>
+	<text>
+		<source>Fold &amp;All Sections</source>
+		<target>F&amp;old sammen alle avsnitt</target>
+	</text>
+	<text>
+		<source>Unfold All Sec&amp;tions</source>
+		<target>Fold &amp;ut alle avsnitt</target>
+	</text>
+	<text>
+		<source>&amp;Zoom In</source>
+		<target>&amp;Zoom inn</target>
+	</text>
+	<text>
+		<source>Zoom &amp;Out</source>
+		<target>Zoo&amp;m ut</target>
+	</text>
+	<text>
+		<source>Act&amp;ual Size</source>
+		<target>Fa&amp;ktisk størrelse</target>
+	</text>
+	<text>
+		<source>&amp;Dark Mode</source>
+		<target>M&amp;ørk modus</target>
+	</text>
+	<text>
+		<source>&amp;Line Numbers</source>
+		<target>Lin&amp;jenumre</target>
+	</text>
+	<text>
+		<source>Fo&amp;cus on Paragraph</source>
+		<target>Fokus &amp;på avsnitt</target>
+	</text>
+	<text>
+		<source>T&amp;ypewriter Mode</source>
+		<target>&amp;Skrivemaskinmodus</target>
+	</text>
+	<text>
+		<source>Spaces and Ta&amp;bs</source>
+		<target>Mellomrom og ta&amp;bulatorer</target>
+	</text>
+	<text>
+		<source>Previe&amp;ws in the Text</source>
+		<target>Forh&amp;åndsvisning i teksten</target>
+	</text>
+	<text>
+		<source>Formatting Toolbar for Selections</source>
+		<target>Formateringslinje ved markeringer</target>
+	</text>
+	<text>
+		<source>Tool&amp;bar</source>
+		<target>Ve&amp;rktøylinje</target>
+	</text>
+	<text>
+		<source>Distraction-&amp;Free</source>
+		<target>Ute&amp;n forstyrrelser</target>
+	</text>
+	<text>
+		<source>&amp;Files Panel</source>
+		<target>F&amp;ilpanel</target>
+	</text>
+	<text>
+		<source>&amp;Document Panel</source>
+		<target>&amp;Dokumentpanel</target>
+	</text>
+	<text>
+		<source>&amp;Autosave On/Off</source>
+		<target>&amp;Automatisk lagring på/av</target>
+	</text>
+	<text>
+		<source>&amp;Help</source>
+		<target>&amp;Hjelp</target>
+	</text>
+	<text>
+		<source>&amp;Welcome...</source>
+		<target>&amp;Velkommen...</target>
+	</text>
+	<text>
+		<source>Look for a &amp;New Version...</source>
+		<target>&amp;Se etter en ny versjon...</target>
+	</text>
+	<text>
+		<source>La&amp;nguage...</source>
+		<target>S&amp;pråk...</target>
+	</text>
+	<text>
+		<source>Language</source>
+		<target>Språk</target>
+	</text>
+	<text>
+		<source>&amp;Log...</source>
+		<target>&amp;Logg...</target>
+	</text>
+	<text>
+		<source>Log</source>
+		<target>Logg</target>
+	</text>
+	<text>
+		<source>&amp;About FizzNib</source>
+		<target>&amp;Om FizzNib</target>
+	</text>
+	<text>
+		<source>About FizzNib</source>
+		<target>Om FizzNib</target>
+	</text>
+	<text>
+		<source>Save</source>
+		<target>Lagre</target>
+	</text>
+	<text>
+		<source>Replace the other program's changes with yours?</source>
+		<target>Skal det andre programmets endringer erstattes med dine?</target>
+	</text>
+	<text>
+		<source>Folder for the New Note</source>
+		<target>Mappe for det nye notatet</target>
+	</text>
+	<text>
+		<source>New Note</source>
+		<target>Nytt notat</target>
+	</text>
+	<text>
+		<source>An export is still running</source>
+		<target>En eksport pågår fortsatt</target>
+	</text>
+	<text>
+		<source>A document can't be exported over itself.</source>
+		<target>Et dokument kan ikke eksporteres over seg selv.</target>
+	</text>
+	<text>
+		<source>Exporting...</source>
+		<target>Eksporterer...</target>
+	</text>
+	<text>
+		<source>Nothing to complete</source>
+		<target>Ingenting å fullføre</target>
+	</text>
+	<text>
+		<source>Rename</source>
+		<target>Gi nytt navn</target>
+	</text>
+	<text>
+		<source>New name</source>
+		<target>Nytt navn</target>
+	</text>
+	<text>
+		<source>Move to Folder</source>
+		<target>Flytt til mappe</target>
+	</text>
+	<text>
+		<source>Move to Trash</source>
+		<target>Flytt til papirkurven</target>
+	</text>
+	<text>
+		<source>New Folder</source>
+		<target>Ny mappe</target>
+	</text>
+	<text>
+		<source>Name</source>
+		<target>Navn</target>
+	</text>
+	<text>
+		<source>Rename Tag</source>
+		<target>Gi emneknagg nytt navn</target>
+	</text>
+	<text>
+		<source>Tag to rename</source>
+		<target>Emneknagg som skal få nytt navn</target>
+	</text>
+	<text>
+		<source>A tag can't have spaces, commas, quotes or brackets in it.</source>
+		<target>En emneknagg kan ikke inneholde mellomrom, komma, anførselstegn eller parenteser.</target>
+	</text>
+	<text>
+		<source>No document has that tag</source>
+		<target>Ingen dokumenter har den emneknaggen</target>
+	</text>
+	<text>
+		<source>This document isn't in a project.</source>
+		<target>Dette dokumentet er ikke med i et prosjekt.</target>
+	</text>
+	<text>
+		<source>A project can't be exported over one of its documents.</source>
+		<target>Et prosjekt kan ikke eksporteres over et av dokumentene sine.</target>
+	</text>
+	<text>
+		<source>Writing Target</source>
+		<target>Skrivemål</target>
+	</text>
+	<text>
+		<source>Words (0: none)</source>
+		<target>Ord (0: ingen)</target>
+	</text>
+	<text>
+		<source>That isn't a number of words.</source>
+		<target>Det er ikke et antall ord.</target>
+	</text>
+	<text>
+		<source>Statistics</source>
+		<target>Statistikk</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the imported files to go in.</source>
+		<target>Åpne først et arbeidsområde som de importerte filene kan legges i.</target>
+	</text>
+	<text>
+		<source>An export or import is still running</source>
+		<target>En eksport eller import pågår fortsatt</target>
+	</text>
+	<text>
+		<source>Rendered View Style</source>
+		<target>Den ferdige visningens stil</target>
+	</text>
+	<text>
+		<source>Nothing like that</source>
+		<target>Ingenting som ligner</target>
+	</text>
+	<text>
+		<source>Commands</source>
+		<target>Kommandoer</target>
+	</text>
+	<text>
+		<source>Shortcuts</source>
+		<target>Snarveier</target>
+	</text>
+	<text>
+		<source>Shortcut</source>
+		<target>Snarvei</target>
+	</text>
+	<text>
+		<source>Choose a command to change its shortcut</source>
+		<target>Velg en kommando for å endre snarveien</target>
+	</text>
+	<text>
+		<source>No documents have been opened yet</source>
+		<target>Ingen dokumenter er åpnet ennå</target>
+	</text>
+	<text>
+		<source>Recent Documents</source>
+		<target>Nylige dokumenter</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the note to go in.</source>
+		<target>Åpne først et arbeidsområde som notatet kan legges i.</target>
+	</text>
+	<text>
+		<source>Templates</source>
+		<target>Maler</target>
+	</text>
+	<text>
+		<source>There are no templates yet. Make one?</source>
+		<target>Det finnes ingen maler ennå. Vil du lage en?</target>
+	</text>
+	<text>
+		<source>New Note from Template</source>
+		<target>Nytt notat fra mal</target>
+	</text>
+	<text>
+		<source>Templates, Snippets, Profiles and Commands</source>
+		<target>Maler, tekstbiter, profiler og kommandoer</target>
+	</text>
+	<text>
+		<source>New...</source>
+		<target>Ny...</target>
+	</text>
+	<text>
+		<source>Delete</source>
+		<target>Slett</target>
+	</text>
+	<text>
+		<source>New</source>
+		<target>Ny</target>
+	</text>
+	<text>
+		<source>Paste Image</source>
+		<target>Lim inn bilde</target>
+	</text>
+	<text>
+		<source>What is the picture called?</source>
+		<target>Hva heter bildet?</target>
+	</text>
+	<text>
+		<source>Icon</source>
+		<target>Ikon</target>
+	</text>
+	<text>
+		<source>Sort by</source>
+		<target>Sorter etter</target>
+	</text>
+	<text>
+		<source>Colour</source>
+		<target>Farge</target>
+	</text>
+	<text>
+		<source>Search for what to replace first</source>
+		<target>Søk først etter det som skal erstattes</target>
+	</text>
+	<text>
+		<source>Replace in Results</source>
+		<target>Erstatt i resultatene</target>
+	</text>
+	<text>
+		<source>Nothing to replace</source>
+		<target>Ingenting å erstatte</target>
+	</text>
+	<text>
+		<source>There are no documents to show</source>
+		<target>Det er ingen dokumenter å vise</target>
+	</text>
+	<text>
+		<source>Links between Documents</source>
+		<target>Lenker mellom dokumenter</target>
+	</text>
+	<text>
+		<source>Click a document to open it. Drag to move, and use the wheel to zoom.</source>
+		<target>Klikk på et dokument for å åpne det. Dra for å flytte, og bruk hjulet til å zoome.</target>
+	</text>
+	<text>
+		<source>No mistakes found in the Markdown</source>
+		<target>Fant ingen feil i Markdown-teksten</target>
+	</text>
+	<text>
+		<source>Problems</source>
+		<target>Problemer</target>
+	</text>
+	<text>
+		<source>A command is still running</source>
+		<target>En kommando kjører fortsatt</target>
+	</text>
+	<text>
+		<source>There are no commands of yours yet. Make one?</source>
+		<target>Du har ingen kommandoer ennå. Vil du lage en?</target>
+	</text>
+	<text>
+		<source>Run a Command on This Document</source>
+		<target>Kjør en kommando på dette dokumentet</target>
+	</text>
+	<text>
+		<source>There's nothing in that command.</source>
+		<target>Det er ingenting i den kommandoen.</target>
+	</text>
+	<text>
+		<source>Export Profiles</source>
+		<target>Eksportprofiler</target>
+	</text>
+	<text>
+		<source>There are no export profiles yet. Make one?</source>
+		<target>Det finnes ingen eksportprofiler ennå. Vil du lage en?</target>
+	</text>
+	<text>
+		<source>Export with Profile</source>
+		<target>Eksporter med profil</target>
+	</text>
+	<text>
+		<source>Import</source>
+		<target>Importer</target>
+	</text>
+	<text>
+		<source>Import a Textbundle</source>
+		<target>Importer en Textbundle</target>
+	</text>
+	<text>
+		<source>This document cites nothing</source>
+		<target>Dette dokumentet siterer ingenting</target>
+	</text>
+	<text>
+		<source>Choose a bibliography first: File &gt; Open Bibliography.</source>
+		<target>Velg først en litteraturliste: Fil &gt; Åpne litteraturliste.</target>
+	</text>
+	<text>
+		<source>None of this document's citations are in the bibliography</source>
+		<target>Ingen av dokumentets henvisninger finnes i litteraturlisten</target>
+	</text>
+	<text>
+		<source>Open</source>
+		<target>Åpne</target>
+	</text>
+	<text>
+		<source>Open in New Window</source>
+		<target>Åpne i nytt vindu</target>
+	</text>
+	<text>
+		<source>Rename...</source>
+		<target>Gi nytt navn...</target>
+	</text>
+	<text>
+		<source>Move to Folder...</source>
+		<target>Flytt til mappe...</target>
+	</text>
+	<text>
+		<source>Duplicate</source>
+		<target>Dupliser</target>
+	</text>
+	<text>
+		<source>Copy Link</source>
+		<target>Kopier lenke</target>
+	</text>
+	<text>
+		<source>Show in File Manager</source>
+		<target>Vis i filbehandleren</target>
+	</text>
+	<text>
+		<source>New Note Here</source>
+		<target>Nytt notat her</target>
+	</text>
+	<text>
+		<source>New Folder Here...</source>
+		<target>Ny mappe her...</target>
+	</text>
+	<text>
+		<source>Search in This Folder</source>
+		<target>Søk i denne mappen</target>
+	</text>
+	<text>
+		<source>Icon...</source>
+		<target>Ikon...</target>
+	</text>
+	<text>
+		<source>Colour...</source>
+		<target>Farge...</target>
+	</text>
+	<text>
+		<source>Sort by...</source>
+		<target>Sorter etter...</target>
+	</text>
+	<text>
+		<source>Close Workspace</source>
+		<target>Lukk arbeidsområde</target>
+	</text>
+	<text>
+		<source>Find Documents</source>
+		<target>Finn dokumenter</target>
+	</text>
+	<text>
+		<source>Snippets</source>
+		<target>Tekstbiter</target>
+	</text>
+	<text>
+		<source>As the other folders are</source>
+		<target>Som de andre mappene</target>
+	</text>
+	<text>
+		<source>File name</source>
+		<target>Filnavn</target>
+	</text>
+	<text>
+		<source>Title</source>
+		<target>Tittel</target>
+	</text>
+	<text>
+		<source>Newest first</source>
+		<target>Nyeste først</target>
+	</text>
+	<text>
+		<source>Oldest first</source>
+		<target>Eldste først</target>
+	</text>
+	<text>
+		<source>Choose a colour...</source>
+		<target>Velg en farge...</target>
+	</text>
+	<text>
+		<source>No colour</source>
+		<target>Ingen farge</target>
+	</text>
+	<text>
+		<source>A .textpack file...</source>
+		<target>En .textpack-fil...</target>
+	</text>
+	<text>
+		<source>A .textbundle folder...</source>
+		<target>En .textbundle-mappe...</target>
+	</text>
+	<text>
+		<source>Welcome to FizzNib</source>
+		<target>Velkommen til FizzNib</target>
+	</text>
+	<text>
+		<source>FizzNib works on folders of Markdown files. Open one that you have, or start with an example that shows you around.</source>
+		<target>FizzNib arbeider med mapper med Markdown-filer. Åpne en du har, eller begynn med et eksempel som viser deg rundt.</target>
+	</text>
+	<text>
+		<source>Open a Folder...</source>
+		<target>Åpne en mappe...</target>
+	</text>
+	<text>
+		<source>Make an Example Folder</source>
+		<target>Lag en eksempelmappe</target>
+	</text>
+	<text>
+		<source>Dark mode</source>
+		<target>Mørk modus</target>
+	</text>
+	<text>
+		<source>Save changes automatically</source>
+		<target>Lagre endringer automatisk</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read</source>
+		<target>Vis bilder, matematikk og lenker i teksten slik de vil se ut</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what I select</source>
+		<target>Vis en formateringslinje ved det jeg markerer</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub)</source>
+		<target>Se etter nye versjoner én gang om dagen (spør GitHub)</target>
+	</text>
+	<text>
+		<source>All of these, and a lot more, are in Tools &gt; Preferences. This is in the Help menu.</source>
+		<target>Alt dette og mye mer finnes under Verktøy &gt; Innstillinger. Dette vinduet finnes i menyen Hjelp.</target>
+	</text>
+	<text>
+		<source>Looking for a new version...</source>
+		<target>Ser etter en ny versjon...</target>
+	</text>
+	<text>
+		<source>New Version</source>
+		<target>Ny versjon</target>
+	</text>
+	<text>
+		<source>Open its page?</source>
+		<target>Vil du åpne siden dens?</target>
+	</text>
+	<text>
+		<source>This is the latest version.</source>
+		<target>Dette er den nyeste versjonen.</target>
+	</text>
+	<text>
+		<source>No version has been released yet.</source>
+		<target>Ingen versjon er utgitt ennå.</target>
+	</text>
+	<text>
+		<source>The grammar is still being checked</source>
+		<target>Grammatikken kontrolleres fortsatt</target>
+	</text>
+	<text>
+		<source>Check Grammar</source>
+		<target>Kontroller grammatikk</target>
+	</text>
+	<text>
+		<source>FizzNib's grammar checking is done by a LanguageTool server. It's sent the whole document.</source>
+		<target>FizzNibs grammatikkontroll utføres av en LanguageTool-server. Den får tilsendt hele dokumentet.</target>
+	</text>
+	<text>
+		<source>The server's address</source>
+		<target>Serverens adresse</target>
+	</text>
+	<text>
+		<source>Checking the grammar...</source>
+		<target>Kontrollerer grammatikken...</target>
+	</text>
+	<text>
+		<source>The document has changed since: check its grammar again</source>
+		<target>Dokumentet er endret siden: kontroller grammatikken på nytt</target>
+	</text>
+	<text>
+		<source>LanguageTool found nothing wrong</source>
+		<target>LanguageTool fant ingen feil</target>
+	</text>
+	<text>
+		<source>Grammar</source>
+		<target>Grammatikk</target>
+	</text>
+	<text>
+		<source>Choose one to go to it and see what's suggested</source>
+		<target>Velg en for å gå til den og se forslagene</target>
+	</text>
+	<text>
+		<source>(Leave it as it is)</source>
+		<target>(La det være som det er)</target>
+	</text>
+	<text>
+		<source>Open a document in the folder first.</source>
+		<target>Åpne først et dokument i mappen.</target>
+	</text>
+	<text>
+		<source>Project</source>
+		<target>Prosjekt</target>
+	</text>
+	<text>
+		<source>Its documents, in the order that they're put together:</source>
+		<target>Dokumentene i den rekkefølgen de settes sammen:</target>
+	</text>
+	<text>
+		<source>Up</source>
+		<target>Opp</target>
+	</text>
+	<text>
+		<source>Down</source>
+		<target>Ned</target>
+	</text>
+	<text>
+		<source>Add...</source>
+		<target>Legg til...</target>
+	</text>
+	<text>
+		<source>Leave Out</source>
+		<target>Utelat</target>
+	</text>
+	<text>
+		<source>(missing)</source>
+		<target>(mangler)</target>
+	</text>
+	<text>
+		<source>(none)</source>
+		<target>(ingen)</target>
+	</text>
+	<text>
+		<source>All of the folder's documents are in the project.</source>
+		<target>Alle mappens dokumenter er med i prosjektet.</target>
+	</text>
+	<text>
+		<source>Export Project</source>
+		<target>Eksporter prosjekt</target>
+	</text>
+	<text>
+		<source>Export Project As</source>
+		<target>Eksporter prosjekt som</target>
+	</text>
+	<text>
+		<source>Not a Project</source>
+		<target>Ikke et prosjekt</target>
+	</text>
+	<text>
+		<source>It's no longer a project. Its documents are as they were.</source>
+		<target>Det er ikke lenger et prosjekt. Dokumentene er som de var.</target>
+	</text>
+	<text>
+		<source>Open FizzNib</source>
+		<target>Åpne FizzNib</target>
+	</text>
+	<text>
+		<source>Exit</source>
+		<target>Avslutt</target>
+	</text>
+	<text>
+		<source>Use LanguageTool's public server: what you check is sent to languagetool.org</source>
+		<target>Bruk LanguageTools offentlige server: det du kontrollerer, sendes til languagetool.org</target>
+	</text>
+	<text>
+		<source>Use a server on this computer: http://localhost:8081</source>
+		<target>Bruk en server på denne datamaskinen: http://localhost:8081</target>
+	</text>
+	<text>
+		<source>Use another server...</source>
+		<target>Bruk en annen server...</target>
+	</text>
+	<text>
+		<source>This is the pane's only document</source>
+		<target>Dette er rutens eneste dokument</target>
+	</text>
+	<text>
+		<source>Find</source>
+		<target>Finn</target>
+	</text>
+	<text>
+		<source>Next</source>
+		<target>Neste</target>
+	</text>
+	<text>
+		<source>Previous</source>
+		<target>Forrige</target>
+	</text>
+	<text>
+		<source>All</source>
+		<target>Alle</target>
+	</text>
+	<text>
+		<source>Match case</source>
+		<target>Skill mellom store og små bokstaver</target>
+	</text>
+	<text>
+		<source>Regexp</source>
+		<target>Regulært uttrykk</target>
+	</text>
+	<text>
+		<source>By word</source>
+		<target>Hele ord</target>
+	</text>
+	<text>
+		<source>Replace</source>
+		<target>Erstatt</target>
+	</text>
+	<text>
+		<source>Replace All</source>
+		<target>Erstatt alle</target>
+	</text>
+	<text>
+		<source>General</source>
+		<target>Generelt</target>
+	</text>
+	<text>
+		<source>Appearance</source>
+		<target>Utseende</target>
+	</text>
+	<text>
+		<source>New Versions</source>
+		<target>Nye versjoner</target>
+	</text>
+	<text>
+		<source>Editor</source>
+		<target>Redigering</target>
+	</text>
+	<text>
+		<source>Text</source>
+		<target>Tekst</target>
+	</text>
+	<text>
+		<source>Writing</source>
+		<target>Skriving</target>
+	</text>
+	<text>
+		<source>Colours</source>
+		<target>Farger</target>
+	</text>
+	<text>
+		<source>Dark Mode</source>
+		<target>Mørk modus</target>
+	</text>
+	<text>
+		<source>Light Mode</source>
+		<target>Lys modus</target>
+	</text>
+	<text>
+		<source>Export</source>
+		<target>Eksport</target>
+	</text>
+	<text>
+		<source>Documents</source>
+		<target>Dokumenter</target>
+	</text>
+	<text>
+		<source>Pandoc and References</source>
+		<target>Pandoc og referanser</target>
+	</text>
+	<text>
+		<source>Dark mode: %?%</source>
+		<target>Mørk modus: %?%</target>
+	</text>
+	<text>
+		<source>Change to and from dark mode: %?%</source>
+		<target>Bytt til og fra mørk modus: %?%</target>
+	</text>
+	<text>
+		<source>Dark from: %?nnnnnnn%  until: %general.appearance.dark_until:?nnnnnnn%</source>
+		<target>Mørk fra: %?nnnnnnn%  til: %general.appearance.dark_until:?nnnnnnn%</target>
+	</text>
+	<text>
+		<source>Theme (choosing one changes all of the colours): %?%</source>
+		<target>Tema (å velge et endrer alle fargene): %?%</target>
+	</text>
+	<text>
+		<source>Toolbar: %?%</source>
+		<target>Verktøylinje: %?%</target>
+	</text>
+	<text>
+		<source>Toolbar buttons to leave out (such as: footnote, table):</source>
+		<target>Knapper som skal utelates fra verktøylinjen (f.eks. footnote, table):</target>
+	</text>
+	<text>
+		<source>Line numbers: %?%</source>
+		<target>Linjenumre: %?%</target>
+	</text>
+	<text>
+		<source>Save changes automatically: %?% after %general.files.autosave_delay:?% seconds without an edit</source>
+		<target>Lagre endringer automatisk: %?% etter %general.files.autosave_delay:?% sekunder uten redigering</target>
+	</text>
+	<text>
+		<source>Sort files by: %?%   folders among them: %general.files.mix_folders:?%</source>
+		<target>Sorter filer etter: %?%   mapper blant dem: %general.files.mix_folders:?%</target>
+	</text>
+	<text>
+		<source>Show documents' titles rather than their file names: %?%</source>
+		<target>Vis dokumentenes titler i stedet for filnavn: %?%</target>
+	</text>
+	<text>
+		<source>Folder for pasted images (empty: the document's own):</source>
+		<target>Mappe for innlimte bilder (tom: dokumentets egen):</target>
+	</text>
+	<text>
+		<source>New files' names (%%id %%title %%Y %%M %%D %%h %%m %%s):</source>
+		<target>Nye filers navn (%%id %%title %%Y %%M %%D %%h %%m %%s):</target>
+	</text>
+	<text>
+		<source>Open .md files with FizzNib: %?%</source>
+		<target>Åpne .md-filer med FizzNib: %?%</target>
+	</text>
+	<text>
+		<source>Keep running, with an icon in the notification area, when the last window is closed: %?%</source>
+		<target>Fortsett å kjøre, med et ikon i systemstatusfeltet, når det siste vinduet lukkes: %?%</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub): %?%</source>
+		<target>Se etter nye versjoner én gang om dagen (spør GitHub): %?%</target>
+	</text>
+	<text>
+		<source>Font: %?%</source>
+		<target>Skrifttype: %?%</target>
+	</text>
+	<text>
+		<source>Show spaces and tabs: %?%</source>
+		<target>Vis mellomrom og tabulatorer: %?%</target>
+	</text>
+	<text>
+		<source>Keep the line that you're typing on in the middle: %?%</source>
+		<target>Hold linjen du skriver på, i midten: %?%</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read, except where you're typing: %?%</source>
+		<target>Vis bilder, matematikk og lenker i teksten slik de vil se ut, unntatt der du skriver: %?%</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what you select with the mouse: %?%</source>
+		<target>Vis en formateringslinje ved det du markerer med musen: %?%</target>
+	</text>
+	<text>
+		<source>Keys: %?%</source>
+		<target>Taster: %?%</target>
+	</text>
+	<text>
+		<source>Close brackets and quotes as you type them: %?%</source>
+		<target>Lukk parenteser og anførselstegn mens du skriver dem: %?%</target>
+	</text>
+	<text>
+		<source>Look for mistakes in the Markdown and front matter: %?%</source>
+		<target>Se etter feil i Markdown og metadata: %?%</target>
+	</text>
+	<text>
+		<source>Show how hard each sentence is to read: %?%  by %editor.writing.readability_formula:?%</source>
+		<target>Vis hvor vanskelig hver setning er å lese: %?%  etter %editor.writing.readability_formula:?%</target>
+	</text>
+	<text>
+		<source>Correct arrows, dashes and ellipses as you type: %?%</source>
+		<target>Rett piler, tankestreker og ellipser mens du skriver: %?%</target>
+	</text>
+	<text>
+		<source>Quotation marks (four: double, then single; empty: straight): %?nnnnnnnn%</source>
+		<target>Anførselstegn (fire: doble, så enkle; tom: rette): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Dictionary (a Hunspell .dic file):</source>
+		<target>Ordliste (en Hunspell .dic-fil):</target>
+	</text>
+	<text>
+		<source>LanguageTool server, which is sent what you check the grammar of:</source>
+		<target>LanguageTool-server, som får tilsendt det du kontrollerer grammatikken i:</target>
+	</text>
+	<text>
+		<source>Its language (auto, en-GB, de-DE...): %?nnnnnnnn%</source>
+		<target>Språket (auto, en-GB, de-DE...): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Leave tags out: %?%</source>
+		<target>Utelat emneknagger: %?%</target>
+	</text>
+	<text>
+		<source>Turn [[links]] into plain text: %?%</source>
+		<target>Gjør [[lenker]] til vanlig tekst: %?%</target>
+	</text>
+	<text>
+		<source>Open files once they are exported: %?%</source>
+		<target>Åpne filer når de er eksportert: %?%</target>
+	</text>
+	<text>
+		<source>Bibliography (.bib or CSL .json):</source>
+		<target>Litteraturliste (.bib eller CSL .json):</target>
+	</text>
+	<text>
+		<source>Citation style (.csl):</source>
+		<target>Henvisningsstil (.csl):</target>
+	</text>
+	<text>
+		<source>Headings</source>
+		<target>Overskrifter</target>
+	</text>
+	<text>
+		<source>List markers</source>
+		<target>Listemerker</target>
+	</text>
+	<text>
+		<source>Markup and comments</source>
+		<target>Oppmerking og kommentarer</target>
+	</text>
+	<text>
+		<source>Citations, footnotes and math</source>
+		<target>Henvisninger, fotnoter og matematikk</target>
+	</text>
+	<text>
+		<source>Inline code</source>
+		<target>Kode i teksten</target>
+	</text>
+	<text>
+		<source>Quotes</source>
+		<target>Sitater</target>
+	</text>
+	<text>
+		<source>Highlight (behind the text)</source>
+		<target>Utheving (bak teksten)</target>
+	</text>
+	<text>
+		<source>Code (behind the text)</source>
+		<target>Kode (bak teksten)</target>
+	</text>
+	<text>
+		<source>Standard Colours</source>
+		<target>Standardfarger</target>
+	</text>
+	<text>
+		<source>&amp;Edit</source>
+		<target>&amp;Rediger</target>
+	</text>
+	<text>
+		<source>&amp;Undo</source>
+		<target>&amp;Angre</target>
+	</text>
+	<text>
+		<source>&amp;Redo</source>
+		<target>&amp;Gjør om</target>
+	</text>
+	<text>
+		<source>Cu&amp;t</source>
+		<target>&amp;Klipp ut</target>
+	</text>
+	<text>
+		<source>&amp;Copy</source>
+		<target>K&amp;opier</target>
+	</text>
+	<text>
+		<source>&amp;Paste</source>
+		<target>&amp;Lim inn</target>
+	</text>
+	<text>
+		<source>&amp;Delete</source>
+		<target>&amp;Slett</target>
+	</text>
+	<text>
+		<source>Select &amp;All</source>
+		<target>&amp;Merk alt</target>
+	</text>
+	<text>
+		<source>OK</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Ok</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Cancel</source>
+		<target>Avbryt</target>
+	</text>
+	<text>
+		<source>Close</source>
+		<target>Lukk</target>
+	</text>
+	<text>
+		<source>&amp;Close</source>
+		<target>&amp;Lukk</target>
+	</text>
+	<text>
+		<source>Yes</source>
+		<target>Ja</target>
+	</text>
+	<text>
+		<source>No</source>
+		<target>Nei</target>
+	</text>
+	<text>
+		<source>&amp;Yes</source>
+		<target>&amp;Ja</target>
+	</text>
+	<text>
+		<source>&amp;No</source>
+		<target>&amp;Nei</target>
+	</text>
+	<text>
+		<source>Apply</source>
+		<target>Bruk</target>
+	</text>
+	<text>
+		<source>Browse...</source>
+		<target>Bla gjennom...</target>
+	</text>
+	<text>
+		<source>Restore Defaults</source>
+		<target>Gjenopprett standardinnstillinger</target>
+	</text>
+	<text>
+		<source>Restore Default</source>
+		<target>Gjenopprett standard</target>
+	</text>
+	<text>
+		<source>Undo</source>
+		<target>Angre</target>
+	</text>
+	<text>
+		<source>Redo</source>
+		<target>Gjør om</target>
+	</text>
+	<text>
+		<source>Cut</source>
+		<target>Klipp ut</target>
+	</text>
+	<text>
+		<source>Copy</source>
+		<target>Kopier</target>
+	</text>
+	<text>
+		<source>Paste</source>
+		<target>Lim inn</target>
+	</text>
+	<text>
+		<source>Paste As</source>
+		<target>Lim inn som</target>
+	</text>
+	<text>
+		<source>Plain Text</source>
+		<target>Ren tekst</target>
+	</text>
+	<text>
+		<source>Select All</source>
+		<target>Merk alt</target>
+	</text>
+	<text>
+		<source>Discard</source>
+		<target>Forkast</target>
+	</text>
+	<text>
+		<source>Reset</source>
+		<target>Tilbakestill</target>
+	</text>
+	<text>
+		<source>Select Font</source>
+		<target>Velg skrifttype</target>
+	</text>
+	<text>
+		<source>Select Color</source>
+		<target>Velg farge</target>
+	</text>
+	<text>
+		<source>Family:</source>
+		<target>Familie:</target>
+	</text>
+	<text>
+		<source>Style:</source>
+		<target>Stil:</target>
+	</text>
+	<text>
+		<source>Size:</source>
+		<target>Størrelse:</target>
+	</text>
+	<text>
+		<source>Choose the language of the user interface:</source>
+		<target>Velg språk for brukergrensesnittet:</target>
+	</text>
+	<text>
+		<source>Ln</source>
+		<target>Ln</target>
+	</text>
+	<text>
+		<source>Col</source>
+		<target>Kol</target>
+	</text>
+	<text>
+		<source>selected of</source>
+		<target>merket av</target>
+	</text>
+	<text>
+		<source>words</source>
+		<target>ord</target>
+	</text>
+	<text>
+		<source>characters</source>
+		<target>tegn</target>
+	</text>
+	<text>
+		<source>Preferences will be in this language once FizzNib is started again</source>
+		<target>Innstillingene vises på dette språket når FizzNib er startet på nytt</target>
+	</text>
+	<text>
+		<source>Open PDFs with an external viewer: %?%</source>
+		<target>Åpne PDF-filer med et annet program: %?%</target>
+	</text>
+	<text>
+		<source>Fit Width</source>
+		<target>Tilpass til bredden</target>
+	</text>
+	<text>
+		<source>This PDF has a password</source>
+		<target>Denne PDF-filen har et passord</target>
+	</text>
+	<text>
+		<source>Open a workspace: Ctrl+Shift+O</source>
+		<target>Åpne et arbeidsområde: Ctrl+Shift+O</target>
+	</text>
+	<text>
+		<source>No documents</source>
+		<target>Ingen dokumenter</target>
+	</text>
+	<text>
+		<source>Nothing found</source>
+		<target>Ingenting funnet</target>
+	</text>
+	<text>
+		<source>No headings</source>
+		<target>Ingen overskrifter</target>
+	</text>
+	<text>
+		<source>No links</source>
+		<target>Ingen lenker</target>
+	</text>
+	<text>
+		<source>No citations</source>
+		<target>Ingen henvisninger</target>
+	</text>
+	<text>
+		<source>Nothing has happened yet.</source>
+		<target>Ingenting har skjedd ennå.</target>
+	</text>
+	<text>
+		<source>Exported {1}</source>
+		<target>Eksporterte {1}</target>
+	</text>
+	<text>
+		<source>The export failed.</source>
+		<target>Eksporten mislyktes.</target>
+	</text>
+	<text>
+		<source>Back to work.</source>
+		<target>Tilbake til arbeidet.</target>
+	</text>
+	<text>
+		<source>Time for a break.</source>
+		<target>Tid for en pause.</target>
+	</text>
+	<text>
+		<source>Open File</source>
+		<target>Åpne fil</target>
+	</text>
+	<text>
+		<source>Markdown Files</source>
+		<target>Markdown-filer</target>
+	</text>
+	<text>
+		<source>Open Bibliography</source>
+		<target>Åpne litteraturliste</target>
+	</text>
+	<text>
+		<source>BibTeX and CSL JSON Files</source>
+		<target>BibTeX- og CSL JSON-filer</target>
+	</text>
+	<text>
+		<source>{1}: on</source>
+		<target>{1}: på</target>
+	</text>
+	<text>
+		<source>{1}: off</source>
+		<target>{1}: av</target>
+	</text>
+	<text>
+		<source>Autocorrect</source>
+		<target>Autokorrektur</target>
+	</text>
+	<text>
+		<source>Autosave</source>
+		<target>Automatisk lagring</target>
+	</text>
+	<text>
+		<source>Could not read {1}</source>
+		<target>Kunne ikke lese {1}</target>
+	</text>
+	<text>
+		<source>Not opened: {1}</source>
+		<target>Ikke åpnet: {1}</target>
+	</text>
+	<text>
+		<source>{1} was changed by another program: not autosaved</source>
+		<target>{1} ble endret av et annet program: ikke lagret automatisk</target>
+	</text>
+	<text>
+		<source>{1} has been changed by another program since it was opened here.</source>
+		<target>{1} er endret av et annet program siden den ble åpnet her.</target>
+	</text>
+	<text>
+		<source>Not saved: {1}</source>
+		<target>Ikke lagret: {1}</target>
+	</text>
+	<text>
+		<source>it was changed by another program</source>
+		<target>det ble endret av et annet program</target>
+	</text>
+	<text>
+		<source>The document could not be saved ({1}).</source>
+		<target>Dokumentet kunne ikke lagres ({1}).</target>
+	</text>
+	<text>
+		<source>Your text is in {1}</source>
+		<target>Teksten din er i {1}</target>
+	</text>
+	<text>
+		<source>Your text should be in {1}</source>
+		<target>Teksten din skal være i {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}</source>
+		<target>Det finnes ikke noe dokument som heter {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}. Create it?</source>
+		<target>Det finnes ikke noe dokument som heter {1}. Vil du opprette det?</target>
+	</text>
+	<text>
+		<source>{1} already exists</source>
+		<target>{1} finnes allerede</target>
+	</text>
+	<text>
+		<source>Not a document: {1}</source>
+		<target>Ikke et dokument: {1}</target>
+	</text>
+	<text>
+		<source>Not in the bibliography: {1}</source>
+		<target>Ikke i litteraturlisten: {1}</target>
+	</text>
+	<text>
+		<source>The bibliography has no PDF of {1}</source>
+		<target>Litteraturlisten har ingen PDF av {1}</target>
+	</text>
+	<text>
+		<source>Search for words, "phrases" or #tags</source>
+		<target>Søk etter ord, "uttrykk" eller #emneknagger</target>
+	</text>
+	<text>
+		<source>Searched for before</source>
+		<target>Tidligere søk</target>
+	</text>
+	<text>
+		<source>Only in {1} (click to search everywhere)</source>
+		<target>Bare i {1} (klikk for å søke overalt)</target>
+	</text>
+	<text>
+		<source>More documents match: narrow the search</source>
+		<target>Flere dokumenter passer: avgrens søket</target>
+	</text>
+	<text>
+		<source>(untitled)</source>
+		<target>(uten tittel)</target>
+	</text>
+	<text>
+		<source>Links to</source>
+		<target>Lenker til</target>
+	</text>
+	<text>
+		<source>Linked from</source>
+		<target>Lenkes fra</target>
+	</text>
+	<text>
+		<source>Shares tags with</source>
+		<target>Deler emneknagger med</target>
+	</text>
+	<text>
+		<source>{1} (not found)</source>
+		<target>{1} (ikke funnet)</target>
+	</text>
+	<text>
+		<source>Other files in the folder</source>
+		<target>Andre filer i mappen</target>
+	</text>
+	<text>
+		<source>{1} (not in the bibliography)</source>
+		<target>{1} (ikke i litteraturlisten)</target>
+	</text>
+	<text>
+		<source>Insert a citation</source>
+		<target>Sett inn en henvisning</target>
+	</text>
+	<text>
+		<source>{1}% of {2}</source>
+		<target>{1} % av {2}</target>
+	</text>
+	<text>
+		<source>Work</source>
+		<target>Arbeid</target>
+	</text>
+	<text>
+		<source>Break</source>
+		<target>Pause</target>
+	</text>
+	<text>
+		<source>Not found: {1}</source>
+		<target>Ikke funnet: {1}</target>
+	</text>
+	<text>
+		<source>A file can't be called {1}</source>
+		<target>En fil kan ikke hete {1}</target>
+	</text>
+	<text>
+		<source>Move {1} to the trash?</source>
+		<target>Flytte {1} til papirkurven?</target>
+	</text>
+	<text>
+		<source>A folder can't be called {1}</source>
+		<target>En mappe kan ikke hete {1}</target>
+	</text>
+	<text>
+		<source>Documents to change: {1}. Change them?</source>
+		<target>Dokumenter som endres: {1}. Vil du endre dem?</target>
+	</text>
+	<text>
+		<source>Words written today: {1}</source>
+		<target>Ord skrevet i dag: {1}</target>
+	</text>
+	<text>
+		<source>Words on an average day: {1}</source>
+		<target>Ord på en gjennomsnittlig dag: {1}</target>
+	</text>
+	<text>
+		<source>Documents: {1}</source>
+		<target>Dokumenter: {1}</target>
+	</text>
+	<text>
+		<source>Words: {1}</source>
+		<target>Ord: {1}</target>
+	</text>
+	<text>
+		<source>Characters: {1}</source>
+		<target>Tegn: {1}</target>
+	</text>
+	<text>
+		<source>Tags: {1}</source>
+		<target>Emneknagger: {1}</target>
+	</text>
+	<text>
+		<source>Open Dictionary</source>
+		<target>Åpne ordliste</target>
+	</text>
+	<text>
+		<source>Hunspell Dictionaries</source>
+		<target>Hunspell-ordlister</target>
+	</text>
+	<text>
+		<source>The document couldn't be printed.</source>
+		<target>Dokumentet kunne ikke skrives ut.</target>
+	</text>
+	<text>
+		<source>Printed</source>
+		<target>Skrevet ut</target>
+	</text>
+	<text>
+		<source>Saved {1}</source>
+		<target>Lagret {1}</target>
+	</text>
+	<text>
+		<source>Readability</source>
+		<target>Lesbarhet</target>
+	</text>
+	<text>
+		<source>Typewriter mode</source>
+		<target>Skrivemaskinmodus</target>
+	</text>
+	<text>
+		<source>Spaces and tabs</source>
+		<target>Mellomrom og tabulatorer</target>
+	</text>
+	<text>
+		<source>Previews in the text</source>
+		<target>Forhåndsvisning i teksten</target>
+	</text>
+	<text>
+		<source>Formatting toolbar</source>
+		<target>Formateringslinje</target>
+	</text>
+	<text>
+		<source>Toolbar</source>
+		<target>Verktøylinje</target>
+	</text>
+	<text>
+		<source>changed</source>
+		<target>endret</target>
+	</text>
+	<text>
+		<source>The keys, such as Ctrl+Shift+K or F9; "none" for no shortcut, or "standard" for {1}</source>
+		<target>Tastene, for eksempel Ctrl+Shift+K eller F9; "none" for ingen snarvei eller "standard" for {1}</target>
+	</text>
+	<text>
+		<source>There are no such keys as {1}</source>
+		<target>Det finnes ingen taster som {1}</target>
+	</text>
+	<text>
+		<source>{1} is for {2}. Use it for {3} instead?</source>
+		<target>{1} brukes til {2}. Vil du bruke den til {3} i stedet?</target>
+	</text>
+	<text>
+		<source>(Forget all of these)</source>
+		<target>(Glem alle disse)</target>
+	</text>
+	<text>
+		<source>It can't be called {1}</source>
+		<target>Det kan ikke hete {1}</target>
+	</text>
+	<text>
+		<source>Delete {1}?</source>
+		<target>Slette {1}?</target>
+	</text>
+	<text>
+		<source>Insert Image</source>
+		<target>Sett inn bilde</target>
+	</text>
+	<text>
+		<source>Images</source>
+		<target>Bilder</target>
+	</text>
+	<text>
+		<source>Replace everything that "{1}" finds with ("nothing" to delete it):</source>
+		<target>Erstatt alt som "{1}" finner, med ("nothing" for å slette det):</target>
+	</text>
+	<text>
+		<source>Places to replace: {1}, in documents: {2}. Replace them?</source>
+		<target>Steder å erstatte: {1}, i dokumenter: {2}. Vil du erstatte dem?</target>
+	</text>
+	<text>
+		<source>Places replaced: {1}, in documents: {2}</source>
+		<target>Steder erstattet: {1}, i dokumenter: {2}</target>
+	</text>
+	<text>
+		<source>{1}: finished</source>
+		<target>{1}: ferdig</target>
+	</text>
+	<text>
+		<source>{1}: failed</source>
+		<target>{1}: mislyktes</target>
+	</text>
+	<text>
+		<source>What is it called?</source>
+		<target>Hva skal det hete?</target>
+	</text>
+	<text>
+		<source>Version {1}</source>
+		<target>Versjon {1}</target>
+	</text>
+	<text>
+		<source>A Markdown workbench, inspired by Zettlr (zettlr.com).</source>
+		<target>Et Markdown-verksted, inspirert av Zettlr (zettlr.com).</target>
+	</text>
+	<text>
+		<source>Free software: GNU GPL version 3 or later.</source>
+		<target>Fri programvare: GNU GPL versjon 3 eller nyere.</target>
+	</text>
+	<text>
+		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib er et selvstendig prosjekt som verken er laget eller godkjent av Zettlrs forfattere.</target>
+	</text>
+	<text>
+		<source>Couldn't find out whether there's a new version.</source>
+		<target>Kunne ikke finne ut om det finnes en ny versjon.</target>
+	</text>
+	<text>
+		<source>FizzNib {1} is available. You have {2}.</source>
+		<target>FizzNib {1} er tilgjengelig. Du har {2}.</target>
+	</text>
+	<text>
+		<source>The grammar couldn't be checked.</source>
+		<target>Grammatikken kunne ikke kontrolleres.</target>
+	</text>
+	<text>
+		<source>FizzNib can't open {1}</source>
+		<target>FizzNib kan ikke åpne {1}</target>
+	</text>
+	<text>
+		<source>Open .md files</source>
+		<target>Åpne .md-filer</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose FizzNib for .md files.</source>
+		<target>Windows lar bare deg endre dette. Velg FizzNib for .md-filer i innstillingene som åpnes nå.</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose another app for .md files.</source>
+		<target>Windows lar bare deg endre dette. Velg en annen app for .md-filer i innstillingene som åpnes nå.</target>
+	</text>
+	<text>
+		<source>YAML can't be indented with tabs</source>
+		<target>YAML kan ikke rykkes inn med tabulatorer</target>
+	</text>
+	<text>
+		<source>This isn't a setting: there is no colon</source>
+		<target>Dette er ikke en innstilling: det mangler et kolon</target>
+	</text>
+	<text>
+		<source>There must be a space after the colon</source>
+		<target>Det må være et mellomrom etter kolonet</target>
+	</text>
+	<text>
+		<source>This has been set already</source>
+		<target>Dette er allerede angitt</target>
+	</text>
+	<text>
+		<source>This quote isn't closed</source>
+		<target>Dette anførselstegnet er ikke lukket</target>
+	</text>
+	<text>
+		<source>This list isn't closed</source>
+		<target>Denne listen er ikke lukket</target>
+	</text>
+	<text>
+		<source>The front matter isn't closed: it ends with --- or ...</source>
+		<target>Metadataene er ikke lukket: de slutter med --- eller ...</target>
+	</text>
+	<text>
+		<source>More than one empty line</source>
+		<target>Mer enn én tom linje</target>
+	</text>
+	<text>
+		<source>Spaces at the end of the line (two make a line break)</source>
+		<target>Mellomrom på slutten av linjen (to gir et linjeskift)</target>
+	</text>
+	<text>
+		<source>A heading needs a space after its #s</source>
+		<target>En overskrift trenger et mellomrom etter #-tegnene</target>
+	</text>
+	<text>
+		<source>This link leads nowhere</source>
+		<target>Denne lenken fører ingen steder</target>
+	</text>
+	<text>
+		<source>This image has no description</source>
+		<target>Dette bildet har ingen beskrivelse</target>
+	</text>
+	<text>
+		<source>This code block isn't closed</source>
+		<target>Denne kodeblokken er ikke lukket</target>
+	</text>
+	<text>
+		<source>There is no footnote {1}</source>
+		<target>Det finnes ingen fotnote {1}</target>
+	</text>
+	<text>
+		<source>There is already a footnote {1}</source>
+		<target>Det finnes allerede en fotnote {1}</target>
+	</text>
+	<text>
+		<source>This document's other lists use {1}</source>
+		<target>Dokumentets andre lister bruker {1}</target>
+	</text>
+	<text>
+		<source>This heading is {1} levels below the one before</source>
+		<target>Denne overskriften er {1} nivåer under den forrige</target>
+	</text>
+	<text>
+		<source>&amp;Undo Replace in Results</source>
+		<target>A&amp;ngre Erstatt i resultatene</target>
+	</text>
+	<text>
+		<source>Go &gt; Undo Replace in Results can undo this until FizzNib is closed.</source>
+		<target>Gå til &gt; Angre Erstatt i resultatene kan angre dette til FizzNib lukkes.</target>
+	</text>
+	<text>
+		<source>Documents put back as they were: {1}</source>
+		<target>Dokumenter satt tilbake: {1}</target>
+	</text>
+	<text>
+		<source>Not put back, as they have been changed since:</source>
+		<target>Ikke satt tilbake, fordi de er endret siden:</target>
+	</text>
+	<text>
+		<source>Replaced: {1}</source>
+		<target>Erstattet: {1}</target>
+	</text>
+	<text>
+		<source>Found: {1}</source>
+		<target>Funnet: {1}</target>
+	</text>
+</xneol>

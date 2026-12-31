@@ -30,6 +30,7 @@
 #include <neogfx/gui/widget/toolbar.hpp>
 #include <neogfx/gui/window/window.hpp>
 
+#include <array>
 #include <future>
 #include <optional>
 
@@ -54,6 +55,8 @@ namespace fizznib
         std::string stylesheet; // the rendered view's: custom.css in the settings folder
         bool spelling = false, autocorrect, autoSave, dark, lineNumbers;
         find_query finding; // what was last looked for
+        struct replaced_file { fs::path path; std::string before, after; };
+        std::vector<replaced_file> replaced; // by the last Replace in Results
         double zoom = 1.0; // of documents' text
         ng::font_info font; // likewise, before zooming
         fs::path wordsPath;
@@ -116,6 +119,8 @@ namespace fizznib
             std::optional<std::uint32_t> index; // between tabs
             ng::rect shown;
         };
+        // what a command has to have to be used (Tab: a document or PDF; Tabs: more than one in the pane)
+        enum class needs { Nothing, Document, Tab, Tabs, OtherPane, Folder, Workspace, Table, Dictionary, Replaced, Count };
         struct drag_state
         {
             fs::path path;
@@ -193,6 +198,8 @@ namespace fizznib
         pane& split(pane& aPane, side aSide);
         void remove_pane(pane& aPane);
         void check_panes();
+        bool available(needs aNeeds);
+        void enable_commands(); // those that can be used
         ng::image logo(double aWidth) const; // for what it's shown on
         bool on_dark() const;
         void about();
@@ -298,6 +305,7 @@ namespace fizznib
         void tag_menu(std::string const& aTag, ng::point const& aWhere);
         void search_for_tag(std::string const& aTag);
         void replace_in_results();
+        void undo_replace_in_results();
         void show_graph();
         void show_problems();
         void run_program(std::string const& aTitle, std::vector<std::string> aCommand, fs::path const& aFolder);
@@ -373,8 +381,11 @@ namespace fizznib
         std::chrono::steady_clock::time_point iNextSave{}, iNextCheck{};
         ng::sink iEvents;
         // widgets
-        struct menu_command { ng::ref_ptr<ng::i_action> action; std::function<void()> function; std::string standard; /* shortcut */ };
+        struct menu_command { ng::ref_ptr<ng::i_action> action; std::function<void()> function; std::string standard; /* shortcut */ needs what = needs::Nothing; };
         std::map<std::string, menu_command> iCommands; // by name
+        needs iNeeds = needs::Nothing; // of the commands being added
+        std::optional<std::array<bool, static_cast<std::size_t>(needs::Count)>> iAvailable; // which needs are met
+        struct { document const* in = nullptr; std::size_t at = 0, size = 0; bool result = false; } iInTable; // (looked for only when the caret has moved)
         ng::menu_bar iMenus;
         ng::toolbar iToolbar;
         ng::status_bar iStatus;

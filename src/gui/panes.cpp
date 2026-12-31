@@ -402,6 +402,43 @@ namespace fizznib
             if (d) d->view.set_focus();
             else if (p) p->panel.view.set_focus();
         }
+        enable_commands();
+    }
+
+    bool main_window::available(needs aNeeds)
+    {
+        auto const d = current();
+        auto const p = current_pdf();
+        auto const in = d ? d->in : p ? p->in : nullptr;
+        switch (aNeeds)
+        {
+        case needs::Document: return d != nullptr;
+        case needs::Tab: return in != nullptr;
+        case needs::Tabs: return in != nullptr && in->tabs->tab_count() > 1;
+        case needs::OtherPane: return in != nullptr && (in->tabs->tab_count() > 1 || panes().size() > 1);
+        case needs::Folder: return !current_folder().empty();
+        case needs::Workspace: return !iWorkspace.folders().empty();
+        case needs::Table:
+            {
+                if (!d) return false;
+                auto const at = d->view.selected().last;
+                auto const size = d->view.contents().size();
+                if (iInTable.in != d || iInTable.at != at || iInTable.size != size) iInTable = { d, at, size, table_at(d->view.contents(), at).has_value() };
+                return iInTable.result;
+            }
+        case needs::Dictionary: return d != nullptr && !iDictionary.empty();
+        case needs::Replaced: return !iSession.replaced.empty();
+        default: return true;
+        }
+    }
+
+    void main_window::enable_commands()
+    {
+        std::array<bool, static_cast<std::size_t>(needs::Count)> now;
+        for (std::size_t i = 0; i < now.size(); ++i) now[i] = available(static_cast<needs>(i));
+        if (iAvailable == now) return;
+        iAvailable = now;
+        for (auto& c : iCommands) c.second.action->set_enabled(now[static_cast<std::size_t>(c.second.what)]);
     }
 
     // what's in the tab itself moves (so a document's undo history, folding and place stay as they are): only its tab is another

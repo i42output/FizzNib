@@ -28,6 +28,18 @@ namespace fizznib
         bool operator==(find_query const&) const = default;
     };
 
+    // what's typed in one can be undone, until something's replaced: then it's the document's changes that are undone
+    class find_field : public ng::line_edit
+    {
+    public:
+        using ng::line_edit::line_edit;
+        ng::i_clipboard_sink* document = nullptr;
+        bool can_undo() const override { return document != nullptr ? document->can_undo() : ng::line_edit::can_undo(); }
+        bool can_redo() const override { return document != nullptr ? document->can_redo() : ng::line_edit::can_redo(); }
+        void undo(ng::i_clipboard& aClipboard) override { if (document != nullptr) document->undo(aClipboard); else ng::line_edit::undo(aClipboard); }
+        void redo(ng::i_clipboard& aClipboard) override { if (document != nullptr) document->redo(aClipboard); else ng::line_edit::redo(aClipboard); }
+    };
+
     class find_bar : public ng::widget<>
     {
     public:
@@ -38,6 +50,7 @@ namespace fizznib
         find_query query() const;
         void set_query(find_query const& aQuery);
         void edit(); // the keyboard to what's to be found, all of it selected
+        void replaced(ng::i_clipboard_sink& aDocument); // it's what undo is for now
         bool has_keyboard() const { return iFind.has_focus() || iReplace.has_focus(); }
     public:
         ng::size minimum_size(ng::optional_size const& aAvailableSpace = {}) const override; // (it fits a narrow pane rather than making it scroll)
@@ -48,13 +61,13 @@ namespace fizznib
         double iWidth = 0.0; // that it takes to have the options on the first row
         ng::vertical_layout iRows;
         ng::horizontal_layout iFirst;
-        ng::line_edit iFind;
+        find_field iFind;
         ng::push_button iNext, iPrevious, iAll;
         ng::check_box iCase, iExpression, iWords;
         ng::horizontal_spacer iSpace1;
         ng::push_button iClose;
         ng::horizontal_layout iSecond;
-        ng::line_edit iReplace;
+        find_field iReplace;
         ng::push_button iReplaceOne, iReplaceAll;
         ng::horizontal_spacer iSpace2;
         ng::horizontal_layout iThird;

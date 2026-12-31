@@ -28,6 +28,17 @@ namespace fizznib
             return r;
         }
 
+        // a mistake in the Markdown (or in the grammar, which LanguageTool describes in its own words), in the user's language
+        std::string shown_problem(std::string const& aMessage)
+        {
+            for (std::string const start : { "There is no footnote ", "There is already a footnote ", "This document's other lists use " })
+                if (aMessage.starts_with(start)) return say(start + "{1}", { aMessage.substr(start.size()) });
+            static std::string const heading = "This heading is ", below = " levels below the one before";
+            if (aMessage.starts_with(heading) && aMessage.ends_with(below))
+                return say(heading + "{1}" + below, { aMessage.substr(heading.size(), aMessage.size() - heading.size() - below.size()) });
+            return say(aMessage);
+        }
+
         std::string shown_name(std::string const& aCommand) // likewise, in the user's language (where & may be in brackets after it: "(&F)")
         {
             auto r = tr(aCommand).to_std_string();
@@ -155,7 +166,7 @@ namespace fizznib
     void main_window::tell(std::string const& aText)
     {
         iStatus.set_message(tr(aText));
-        note(aText);
+        note(say(aText));
     }
 
     void main_window::note(std::string const& aText)
@@ -169,7 +180,7 @@ namespace fizznib
     {
         std::string text;
         for (auto const& line : iSession.happened) text += line + "\n";
-        show_text("Log", text.empty() ? "Nothing has happened yet." : text);
+        show_text("Log", text.empty() ? tr("Nothing has happened yet.").to_std_string() : text);
     }
 
     // --- commands and their shortcuts
@@ -186,6 +197,7 @@ namespace fizznib
         std::vector<std::string> names, keys;
         for (auto const& c : iCommands)
         {
+            if (!c.second.action->is_enabled()) continue;
             names.push_back(c.first);
             auto const now = shortcut(c.first, c.second.standard);
             keys.push_back(shown_name(c.first) + (now.empty() ? "" : "    " + now));
@@ -202,21 +214,21 @@ namespace fizznib
             {
                 names.push_back(c.first);
                 auto const now = shortcut(c.first, c.second.standard);
-                lines.push_back(shown_name(c.first) + "    " + (now.empty() ? "(none)" : now) + (now == c.second.standard ? "" : "    changed"));
+                lines.push_back(shown_name(c.first) + "    " + (now.empty() ? say("(none)") : now) + (now == c.second.standard ? "" : "    " + say("changed")));
             }
             auto const i = choose("Shortcuts", lines, "Choose a command to change its shortcut");
             if (!i) return;
             auto const& name = names[*i];
             auto const& standard = iCommands.at(name).standard;
             auto const old = shortcut(name, standard);
-            auto const typed = ask("Shortcut", shown_name(name) + "\n\nThe keys, such as Ctrl+Shift+K or F9; \"none\" for no shortcut, or \"standard\" for " + (standard.empty() ? "none" : standard), old.empty() ? "none" : old);
+            auto const typed = ask("Shortcut", shown_name(name) + "\n\n" + say("The keys, such as Ctrl+Shift+K or F9; \"none\" for no shortcut, or \"standard\" for {1}", { standard.empty() ? "none" : standard }), old.empty() ? "none" : old);
             if (!typed) continue;
             auto const now = *typed == "none" ? std::string{} : *typed == "standard" ? standard : *typed;
             if (now == old) continue;
             try { if (!now.empty()) (void)ng::key_sequence{ ng::string{ now } }; }
-            catch (std::exception const&) { error("There are no such keys as " + now); continue; }
+            catch (std::exception const&) { error(say("There are no such keys as {1}", { now })); continue; }
             auto const taken = std::find_if(iCommands.begin(), iCommands.end(), [&](auto const& c) { return !now.empty() && c.first != name && to_lower(shortcut(c.first, c.second.standard)) == to_lower(now); });
-            if (taken != iCommands.end() && ng::message_box::question(top(), tr("Shortcut"), ng::string{ now + " is for " + shown_name(taken->first) + ". Use it for " + shown_name(name) + " instead?" }) != ng::standard_button::Yes) continue;
+            if (taken != iCommands.end() && ng::message_box::question(top(), tr("Shortcut"), ng::string{ say("{1} is for {2}. Use it for {3} instead?", { now, shown_name(taken->first), shown_name(name) }) }) != ng::standard_button::Yes) continue;
             auto all = iSettings.get_all("shortcut");
             auto const change = [&](std::string const& aName, std::string const& aKeys, std::string const& aStandard)
             {
@@ -254,7 +266,7 @@ namespace fizznib
         for (auto const& p : iSettings.get_all("recent"))
             if (auto const path = path_from_utf8(p); fs::exists(path, ec)) { paths.push_back(p); names.push_back(path_to_utf8(path.filename()) + "    " + path_to_utf8(path.parent_path())); }
         if (paths.empty()) { tell("No documents have been opened yet"); return; }
-        names.push_back("(Forget all of these)");
+        names.push_back(say("(Forget all of these)"));
         auto const i = choose("Recent Documents", names);
         if (!i) return;
         if (*i == paths.size()) { iSettings.set_all("recent", {}); remember(); }
@@ -282,7 +294,7 @@ namespace fizznib
         auto const i = choose("New Note from Template", names);
         if (!i) return;
         auto const text = read_file(files[*i]);
-        if (!text) { error("Could not read " + path_to_utf8(files[*i])); return; }
+        if (!text) { error(say("Could not read {1}", { path_to_utf8(files[*i]) })); return; }
         auto const path = unused_path(folder / path_from_utf8(expand_file_name(iPreferences.text("general.files.new_name"), names[*i]) + ".md"));
         try
         {
@@ -338,16 +350,16 @@ namespace fizznib
         {
             std::vector<list_entry> entries;
             for (auto const& f : assets(folder)) entries.push_back({ path_to_utf8(f.stem()), [&show, f] { show(f); }, {} });
-            if (entries.empty()) entries.push_back({ "(none)", {}, {} });
+            if (entries.empty()) entries.push_back({ say("(none)"), {}, {} });
             list.set_entries(std::move(entries));
         };
         fill();
         if (auto const files = assets(folder); !files.empty()) show(files.front()); else show({});
         add.Clicked([&]
             {
-                auto const name = ask("New", std::string{ "What is the " } + kind.what + " called?");
+                auto const name = ask("New", "What is it called?");
                 if (!name) return;
-                if (!valid_file_name(*name)) { error("It can't be called " + *name); return; }
+                if (!valid_file_name(*name)) { error(say("It can't be called {1}", { *name })); return; }
                 auto const file = folder / path_from_utf8(*name + kind.extension);
                 std::error_code ec;
                 if (fs::exists(file, ec)) { show(file); return; }
@@ -357,7 +369,7 @@ namespace fizznib
             });
         remove.Clicked([&]
             {
-                if (!shown || ng::message_box::question(top(), tr("Delete"), ng::string{ "Delete " + path_to_utf8(shown->stem()) + "?" }) != ng::standard_button::Yes) return;
+                if (!shown || ng::message_box::question(top(), tr("Delete"), ng::string{ say("Delete {1}?", { path_to_utf8(shown->stem()) }) }) != ng::standard_button::Yes) return;
                 std::error_code ec;
                 saved = text.text().to_std_string(); // (so that it isn't written again)
                 fs::remove(*shown, ec);
@@ -391,7 +403,7 @@ namespace fizznib
         if (width == 0 || height == 0) return;
         auto const name = ask("Paste Image", "What is the picture called?", "image-" + make_id());
         if (!name) return;
-        if (!valid_file_name(*name)) { error("A file can't be called " + *name); return; }
+        if (!valid_file_name(*name)) { error(say("A file can't be called {1}", { *name })); return; }
         try
         {
             ng::scoped_mouse_cursor const waiting{ *this, ng::mouse_system_cursor::Wait };
@@ -427,7 +439,7 @@ namespace fizznib
     {
         auto const d = current();
         if (!d) return;
-        auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ "Insert Image", {}, { "*.png", "*.jpg", "*.jpeg", "*.gif", "*.svg", "*.webp", "*.bmp" }, "Images" });
+        auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ say("Insert Image"), {}, { "*.png", "*.jpg", "*.jpeg", "*.gif", "*.svg", "*.webp", "*.bmp" }, say("Images") });
         if (paths && !paths->empty()) add_image_file(path_from_utf8(paths->front()));
     }
 
@@ -546,25 +558,47 @@ namespace fizznib
     {
         auto const query = trim(iQuery.text().to_std_string());
         if (query.empty()) { show_left(1); iQuery.set_focus(); tell("Search for what to replace first"); return; }
-        auto const with = ask("Replace in Results", "Replace everything that \"" + query + "\" finds with (\"nothing\" to delete it):");
+        auto const with = ask("Replace in Results", say("Replace everything that \"{1}\" finds with (\"nothing\" to delete it):", { query }));
         if (!with) return;
         save_all();
         auto const terms = parse_query(query);
-        std::vector<file_change> changes;
+        std::vector<session::replaced_file> changes;
         std::size_t places = 0;
         for (auto const& r : search(iWorkspace, query, iSearchIn))
             if (auto const contents = read_file(r.path); contents && !r.hits.empty())
                 if (auto changed = replace_found(iWorkspace.documents().at(r.path), *contents, terms, *with == "nothing" ? std::string{} : *with))
                 {
-                    changes.push_back({ r.path, std::move(*changed) });
+                    changes.push_back({ r.path, *contents, std::move(*changed) });
                     places += r.hits.size();
                 }
         if (changes.empty()) { tell("Nothing to replace"); return; }
-        if (ng::message_box::question(top(), tr("Replace in Results"), ng::string{ "Replace " + std::to_string(places) + " places in " + std::to_string(changes.size()) + " documents?" }, tr("This can't be undone.")) != ng::standard_button::Yes) return;
-        try { for (auto const& c : changes) write_file(c.path, c.contents); tell(std::to_string(places) + " places replaced in " + std::to_string(changes.size()) + " documents"); }
+        if (ng::message_box::question(top(), tr("Replace in Results"), ng::string{ say("Places to replace: {1}, in documents: {2}. Replace them?", { std::to_string(places), std::to_string(changes.size()) }) }, tr("Go > Undo Replace in Results can undo this until FizzNib is closed.")) != ng::standard_button::Yes) return;
+        iSession.replaced.clear();
+        try { for (auto& c : changes) { write_file(c.path, c.after); iSession.replaced.push_back(std::move(c)); } tell(say("Places replaced: {1}, in documents: {2}", { std::to_string(places), std::to_string(changes.size()) })); }
         catch (std::exception const& e) { error(e.what()); }
         check_disk();
         show_search();
+    }
+
+    void main_window::undo_replace_in_results()
+    {
+        save_all();
+        std::size_t back = 0;
+        std::string changed; // since, and that's not to be lost
+        std::vector<session::replaced_file> left;
+        for (auto& r : iSession.replaced)
+            try
+            {
+                auto const now = read_file(r.path);
+                if (now == r.after) { write_file(r.path, r.before); ++back; }
+                else if (now != r.before) changed += "\n" + path_to_utf8(r.path);
+            }
+            catch (std::exception const& e) { error(e.what()); left.push_back(std::move(r)); }
+        iSession.replaced = std::move(left);
+        tell(say("Documents put back as they were: {1}", { std::to_string(back) }));
+        check_disk();
+        show_search();
+        if (!changed.empty()) error(say("Not put back, as they have been changed since:") + "\n" + changed);
     }
 
     void main_window::show_graph()
@@ -599,7 +633,7 @@ namespace fizznib
         auto const found = lint(d->view.contents(), d->view.content());
         if (found.empty()) { tell("No mistakes found in the Markdown"); return; }
         std::vector<std::string> lines;
-        for (auto const& p : found) lines.push_back(std::to_string(p.line + 1) + ": " + p.message);
+        for (auto const& p : found) lines.push_back(std::to_string(p.line + 1) + ": " + shown_problem(p.message));
         if (auto const i = choose("Problems", lines)) d->view.go_to(found[*i].first, found[*i].last - found[*i].first);
     }
 
@@ -609,7 +643,7 @@ namespace fizznib
     {
         if (iProgram.valid()) { tell("A command is still running"); return; }
         iProgramTitle = aTitle;
-        iStatus.set_message(ng::string{ aTitle + "..." });
+        iStatus.set_message(ng::string{ say(aTitle) + "..." });
         iProgram = std::async(std::launch::async, [aCommand, aFolder]() -> process_result
             {
                 try { return run_process(aCommand.front(), { aCommand.begin() + 1, aCommand.end() }, aFolder); }
@@ -620,10 +654,10 @@ namespace fizznib
     void main_window::program_ended()
     {
         auto const r = iProgram.get();
-        tell(iProgramTitle + (r.exitCode == 0 ? " finished" : " failed"));
+        tell(say(r.exitCode == 0 ? "{1}: finished" : "{1}: failed", { say(iProgramTitle) }));
         if (r.exitCode != 0) note(r.output);
         check_disk();
-        if (r.exitCode != 0) error(iProgramTitle + " failed.\n\n" + (r.output.size() > 2000 ? r.output.substr(0, 2000) : r.output));
+        if (r.exitCode != 0) error(say("{1}: failed", { say(iProgramTitle) }) + "\n\n" + (r.output.size() > 2000 ? r.output.substr(0, 2000) : r.output));
         else if (!trim(r.output).empty()) show_text(iProgramTitle, r.output);
     }
 
@@ -676,7 +710,7 @@ namespace fizznib
         }
         auto suggested = d->view.path();
         suggested.replace_extension(extension);
-        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ "Export", path_to_utf8(suggested), { "*" + extension }, names[*i] });
+        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ say("Export"), path_to_utf8(suggested), { "*" + extension }, names[*i] });
         if (!chosen) return;
         auto target = path_from_utf8(*chosen);
         if (target.extension().empty()) target += extension;
@@ -698,11 +732,11 @@ namespace fizznib
         auto suggested = d->view.path();
         std::string const extension = aPacked ? ".textpack" : ".textbundle";
         suggested.replace_extension(extension);
-        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ "Export", path_to_utf8(suggested), { "*" + extension }, aPacked ? "Textpack" : "Textbundle" });
+        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ say("Export"), path_to_utf8(suggested), { "*" + extension }, aPacked ? "Textpack" : "Textbundle" });
         if (!chosen) return;
         auto target = path_from_utf8(*chosen);
         if (target.extension() != extension) target += extension;
-        try { export_textbundle(d->view.path(), to_utf8(d->view.contents()), target); tell("Exported " + path_to_utf8(target)); }
+        try { export_textbundle(d->view.path(), to_utf8(d->view.contents()), target); tell(say("Exported {1}", { path_to_utf8(target) })); }
         catch (std::exception const& e) { error(e.what()); }
     }
 
@@ -715,7 +749,7 @@ namespace fizznib
         std::optional<fs::path> source;
         if (*kind == 0)
         {
-            if (auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ "Import", {}, { "*.textpack" }, "Textpacks" }); paths && !paths->empty()) source = path_from_utf8(paths->front());
+            if (auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ say("Import"), {}, { "*.textpack" }, "Textpacks" }); paths && !paths->empty()) source = path_from_utf8(paths->front());
         }
         else if (auto const chosen = ng::select_folder_dialog(*this, tr("Import a Textbundle"))) source = path_from_utf8(*chosen);
         if (!source) return;
@@ -836,7 +870,7 @@ namespace fizznib
         bool const on = !iPreferences.flag(aSetting);
         iPreferences.change(aSetting, on);
         iSession.preferencesChanged = true;
-        tell(aName + (on ? " on" : " off"));
+        tell(say(on ? "{1}: on" : "{1}: off", { say(aName) }));
     }
 
     std::optional<std::string> main_window::preview(document& aDocument, std::size_t aPosition) const
@@ -848,12 +882,12 @@ namespace fizznib
             if (aPosition >= l.first && aPosition < l.last)
             {
                 auto const path = iWorkspace.resolve(l.target);
-                if (!path) return "There is no document called " + l.target;
+                if (!path) return say("There is no document called {1}", { l.target });
                 auto text = read_file(*path).value_or("");
                 if (text.starts_with("---")) if (auto const end = text.find("\n---", 3); end != std::string::npos) text.erase(0, std::min(text.find('\n', end + 1), text.size() - 1) + 1);
                 std::erase(text, '\r');
                 auto const& d = iWorkspace.documents().at(*path);
-                return d.display_name() + "\n" + std::to_string(d.content.stats.words) + " words\n\n" + shorten(trim(text));
+                return d.display_name() + "\n" + say("Words: {1}", { std::to_string(d.content.stats.words) }) + "\n\n" + shorten(trim(text));
             }
         for (auto const& s : a.spans)
         {
@@ -881,7 +915,7 @@ namespace fizznib
         for (auto const& l : a.links)
             if (aPosition >= l.first && aPosition < l.last) return l.target;
         for (auto const& p : aDocument.view.problems())
-            if (aPosition >= p.first && aPosition < p.last) return p.message;
+            if (aPosition >= p.first && aPosition < p.last) return shown_problem(p.message);
         return {};
     }
 }

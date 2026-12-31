@@ -5,7 +5,8 @@
 import glob, re, xml.etree.ElementTree as xml
 
 STRING = r'"((?:[^"\\]|\\.)*)"'
-CALLS = [r'\b(?:tr|lines)\(' + STRING, r'\bcommand\(\w+, ' + STRING, r'\b(?:mark|prefix|tell|error|choose|ask|show_text)\(' + STRING, r'\bask\("[^"]*", ' + STRING]
+CALLS = [r'\b(?:tr|say|lines)\(' + STRING, r'\bcommand\(\w+, ' + STRING, r'\b(?:mark|prefix|tell|error|choose|ask|show_text)\(' + STRING, r'\bask\("[^"]*", ' + STRING,
+    r'\b(?:tr|say)\([^"\n]*\? ' + STRING, r'\b(?:tr|say)\([^"\n]*\? "(?:[^"\\]|\\.)*" : ' + STRING, r'\btoggle\("[^"]*", ' + STRING]
 
 def shown():
     result = set()

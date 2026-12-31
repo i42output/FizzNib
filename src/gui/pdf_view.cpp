@@ -456,6 +456,6 @@ namespace fizznib
         auto const what = trim(iFind.text().to_std_string());
         if (what.empty()) { edit_find(); return; }
         ng::scoped_mouse_cursor const waiting{ view.root(), ng::mouse_system_cursor::Wait };
-        if (!view.find(what, aForward) && on_tell) on_tell("Not found: " + what);
+        if (!view.find(what, aForward) && on_tell) on_tell(say("Not found: {1}", { what }));
     }
 }

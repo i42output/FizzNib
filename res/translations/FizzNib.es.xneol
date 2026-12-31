@@ -806,10 +806,6 @@
 		<target>Nada que reemplazar</target>
 	</text>
 	<text>
-		<source>This can't be undone.</source>
-		<target>Esto no se puede deshacer.</target>
-	</text>
-	<text>
 		<source>There are no documents to show</source>
 		<target>No hay documentos que mostrar</target>
 	</text>
@@ -1596,5 +1592,485 @@
 	<text>
 		<source>This PDF has a password</source>
 		<target>Este PDF tiene contraseña</target>
+	</text>
+	<text>
+		<source>Open a workspace: Ctrl+Shift+O</source>
+		<target>Abra un espacio de trabajo: Ctrl+Shift+O</target>
+	</text>
+	<text>
+		<source>No documents</source>
+		<target>No hay documentos</target>
+	</text>
+	<text>
+		<source>Nothing found</source>
+		<target>No se ha encontrado nada</target>
+	</text>
+	<text>
+		<source>No headings</source>
+		<target>No hay títulos</target>
+	</text>
+	<text>
+		<source>No links</source>
+		<target>No hay enlaces</target>
+	</text>
+	<text>
+		<source>No citations</source>
+		<target>No hay citas</target>
+	</text>
+	<text>
+		<source>Nothing has happened yet.</source>
+		<target>Todavía no ha pasado nada.</target>
+	</text>
+	<text>
+		<source>Exported {1}</source>
+		<target>Exportado: {1}</target>
+	</text>
+	<text>
+		<source>The export failed.</source>
+		<target>La exportación ha fallado.</target>
+	</text>
+	<text>
+		<source>Back to work.</source>
+		<target>De vuelta al trabajo.</target>
+	</text>
+	<text>
+		<source>Time for a break.</source>
+		<target>Hora de un descanso.</target>
+	</text>
+	<text>
+		<source>Open File</source>
+		<target>Abrir archivo</target>
+	</text>
+	<text>
+		<source>Markdown Files</source>
+		<target>Archivos Markdown</target>
+	</text>
+	<text>
+		<source>Open Bibliography</source>
+		<target>Abrir bibliografía</target>
+	</text>
+	<text>
+		<source>BibTeX and CSL JSON Files</source>
+		<target>Archivos BibTeX y CSL JSON</target>
+	</text>
+	<text>
+		<source>{1}: on</source>
+		<target>{1}: activado</target>
+	</text>
+	<text>
+		<source>{1}: off</source>
+		<target>{1}: desactivado</target>
+	</text>
+	<text>
+		<source>Autocorrect</source>
+		<target>Autocorrección</target>
+	</text>
+	<text>
+		<source>Autosave</source>
+		<target>Guardado automático</target>
+	</text>
+	<text>
+		<source>Could not read {1}</source>
+		<target>No se pudo leer {1}</target>
+	</text>
+	<text>
+		<source>Not opened: {1}</source>
+		<target>No se ha abierto: {1}</target>
+	</text>
+	<text>
+		<source>{1} was changed by another program: not autosaved</source>
+		<target>Otro programa ha cambiado {1}: no se ha guardado automáticamente</target>
+	</text>
+	<text>
+		<source>{1} has been changed by another program since it was opened here.</source>
+		<target>Otro programa ha cambiado {1} desde que se abrió aquí.</target>
+	</text>
+	<text>
+		<source>Not saved: {1}</source>
+		<target>No guardado: {1}</target>
+	</text>
+	<text>
+		<source>it was changed by another program</source>
+		<target>otro programa lo ha cambiado</target>
+	</text>
+	<text>
+		<source>The document could not be saved ({1}).</source>
+		<target>No se pudo guardar el documento ({1}).</target>
+	</text>
+	<text>
+		<source>Your text is in {1}</source>
+		<target>Su texto está en {1}</target>
+	</text>
+	<text>
+		<source>Your text should be in {1}</source>
+		<target>Su texto debería estar en {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}</source>
+		<target>No hay ningún documento llamado {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}. Create it?</source>
+		<target>No hay ningún documento llamado {1}. ¿Crearlo?</target>
+	</text>
+	<text>
+		<source>{1} already exists</source>
+		<target>{1} ya existe</target>
+	</text>
+	<text>
+		<source>Not a document: {1}</source>
+		<target>No es un documento: {1}</target>
+	</text>
+	<text>
+		<source>Not in the bibliography: {1}</source>
+		<target>No está en la bibliografía: {1}</target>
+	</text>
+	<text>
+		<source>The bibliography has no PDF of {1}</source>
+		<target>La bibliografía no tiene ningún PDF de {1}</target>
+	</text>
+	<text>
+		<source>Search for words, "phrases" or #tags</source>
+		<target>Busque palabras, "frases" o #etiquetas</target>
+	</text>
+	<text>
+		<source>Searched for before</source>
+		<target>Búsquedas anteriores</target>
+	</text>
+	<text>
+		<source>Only in {1} (click to search everywhere)</source>
+		<target>Solo en {1} (haga clic para buscar en todo)</target>
+	</text>
+	<text>
+		<source>More documents match: narrow the search</source>
+		<target>Hay más documentos: acote la búsqueda</target>
+	</text>
+	<text>
+		<source>(untitled)</source>
+		<target>(sin título)</target>
+	</text>
+	<text>
+		<source>Links to</source>
+		<target>Enlaza con</target>
+	</text>
+	<text>
+		<source>Linked from</source>
+		<target>Enlazado desde</target>
+	</text>
+	<text>
+		<source>Shares tags with</source>
+		<target>Comparte etiquetas con</target>
+	</text>
+	<text>
+		<source>{1} (not found)</source>
+		<target>{1} (no encontrado)</target>
+	</text>
+	<text>
+		<source>Other files in the folder</source>
+		<target>Otros archivos de la carpeta</target>
+	</text>
+	<text>
+		<source>{1} (not in the bibliography)</source>
+		<target>{1} (no está en la bibliografía)</target>
+	</text>
+	<text>
+		<source>Insert a citation</source>
+		<target>Insertar una cita</target>
+	</text>
+	<text>
+		<source>{1}% of {2}</source>
+		<target>{1} % de {2}</target>
+	</text>
+	<text>
+		<source>Work</source>
+		<target>Trabajo</target>
+	</text>
+	<text>
+		<source>Break</source>
+		<target>Descanso</target>
+	</text>
+	<text>
+		<source>Not found: {1}</source>
+		<target>No encontrado: {1}</target>
+	</text>
+	<text>
+		<source>A file can't be called {1}</source>
+		<target>Un archivo no puede llamarse {1}</target>
+	</text>
+	<text>
+		<source>Move {1} to the trash?</source>
+		<target>¿Mover {1} a la papelera?</target>
+	</text>
+	<text>
+		<source>A folder can't be called {1}</source>
+		<target>Una carpeta no puede llamarse {1}</target>
+	</text>
+	<text>
+		<source>Documents to change: {1}. Change them?</source>
+		<target>Documentos que cambiar: {1}. ¿Cambiarlos?</target>
+	</text>
+	<text>
+		<source>Words written today: {1}</source>
+		<target>Palabras escritas hoy: {1}</target>
+	</text>
+	<text>
+		<source>Words on an average day: {1}</source>
+		<target>Palabras en un día medio: {1}</target>
+	</text>
+	<text>
+		<source>Documents: {1}</source>
+		<target>Documentos: {1}</target>
+	</text>
+	<text>
+		<source>Words: {1}</source>
+		<target>Palabras: {1}</target>
+	</text>
+	<text>
+		<source>Characters: {1}</source>
+		<target>Caracteres: {1}</target>
+	</text>
+	<text>
+		<source>Tags: {1}</source>
+		<target>Etiquetas: {1}</target>
+	</text>
+	<text>
+		<source>Open Dictionary</source>
+		<target>Abrir diccionario</target>
+	</text>
+	<text>
+		<source>Hunspell Dictionaries</source>
+		<target>Diccionarios Hunspell</target>
+	</text>
+	<text>
+		<source>The document couldn't be printed.</source>
+		<target>No se pudo imprimir el documento.</target>
+	</text>
+	<text>
+		<source>Printed</source>
+		<target>Impreso</target>
+	</text>
+	<text>
+		<source>Saved {1}</source>
+		<target>Guardado: {1}</target>
+	</text>
+	<text>
+		<source>Readability</source>
+		<target>Legibilidad</target>
+	</text>
+	<text>
+		<source>Typewriter mode</source>
+		<target>Modo máquina de escribir</target>
+	</text>
+	<text>
+		<source>Spaces and tabs</source>
+		<target>Espacios y tabulaciones</target>
+	</text>
+	<text>
+		<source>Previews in the text</source>
+		<target>Vistas previas en el texto</target>
+	</text>
+	<text>
+		<source>Formatting toolbar</source>
+		<target>Barra de formato</target>
+	</text>
+	<text>
+		<source>Toolbar</source>
+		<target>Barra de herramientas</target>
+	</text>
+	<text>
+		<source>changed</source>
+		<target>cambiado</target>
+	</text>
+	<text>
+		<source>The keys, such as Ctrl+Shift+K or F9; "none" for no shortcut, or "standard" for {1}</source>
+		<target>Las teclas, como Ctrl+Shift+K o F9; "none" para ningún atajo o "standard" para {1}</target>
+	</text>
+	<text>
+		<source>There are no such keys as {1}</source>
+		<target>No existen teclas como {1}</target>
+	</text>
+	<text>
+		<source>{1} is for {2}. Use it for {3} instead?</source>
+		<target>{1} se usa para {2}. ¿Usarlo para {3} en su lugar?</target>
+	</text>
+	<text>
+		<source>(Forget all of these)</source>
+		<target>(Olvidar todos estos)</target>
+	</text>
+	<text>
+		<source>It can't be called {1}</source>
+		<target>No puede llamarse {1}</target>
+	</text>
+	<text>
+		<source>Delete {1}?</source>
+		<target>¿Eliminar {1}?</target>
+	</text>
+	<text>
+		<source>Insert Image</source>
+		<target>Insertar imagen</target>
+	</text>
+	<text>
+		<source>Images</source>
+		<target>Imágenes</target>
+	</text>
+	<text>
+		<source>Replace everything that "{1}" finds with ("nothing" to delete it):</source>
+		<target>Reemplazar todo lo que encuentre "{1}" por ("nothing" para eliminarlo):</target>
+	</text>
+	<text>
+		<source>Places to replace: {1}, in documents: {2}. Replace them?</source>
+		<target>Lugares que reemplazar: {1}, en documentos: {2}. ¿Reemplazarlos?</target>
+	</text>
+	<text>
+		<source>Places replaced: {1}, in documents: {2}</source>
+		<target>Lugares reemplazados: {1}, en documentos: {2}</target>
+	</text>
+	<text>
+		<source>{1}: finished</source>
+		<target>{1}: terminado</target>
+	</text>
+	<text>
+		<source>{1}: failed</source>
+		<target>{1}: ha fallado</target>
+	</text>
+	<text>
+		<source>What is it called?</source>
+		<target>¿Cómo se llama?</target>
+	</text>
+	<text>
+		<source>Version {1}</source>
+		<target>Versión {1}</target>
+	</text>
+	<text>
+		<source>A Markdown workbench, inspired by Zettlr (zettlr.com).</source>
+		<target>Un taller de Markdown, inspirado en Zettlr (zettlr.com).</target>
+	</text>
+	<text>
+		<source>Free software: GNU GPL version 3 or later.</source>
+		<target>Software libre: GNU GPL versión 3 o posterior.</target>
+	</text>
+	<text>
+		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib es un proyecto independiente, no creado ni respaldado por los autores de Zettlr.</target>
+	</text>
+	<text>
+		<source>Couldn't find out whether there's a new version.</source>
+		<target>No se pudo averiguar si hay una versión nueva.</target>
+	</text>
+	<text>
+		<source>FizzNib {1} is available. You have {2}.</source>
+		<target>FizzNib {1} está disponible. Usted tiene {2}.</target>
+	</text>
+	<text>
+		<source>The grammar couldn't be checked.</source>
+		<target>No se pudo comprobar la gramática.</target>
+	</text>
+	<text>
+		<source>FizzNib can't open {1}</source>
+		<target>FizzNib no puede abrir {1}</target>
+	</text>
+	<text>
+		<source>Open .md files</source>
+		<target>Abrir archivos .md</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose FizzNib for .md files.</source>
+		<target>Windows solo le permite cambiarlo a usted. En la configuración que se abre a continuación, elija FizzNib para los archivos .md.</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose another app for .md files.</source>
+		<target>Windows solo le permite cambiarlo a usted. En la configuración que se abre a continuación, elija otra aplicación para los archivos .md.</target>
+	</text>
+	<text>
+		<source>YAML can't be indented with tabs</source>
+		<target>YAML no se puede sangrar con tabulaciones</target>
+	</text>
+	<text>
+		<source>This isn't a setting: there is no colon</source>
+		<target>Esto no es un ajuste: faltan los dos puntos</target>
+	</text>
+	<text>
+		<source>There must be a space after the colon</source>
+		<target>Debe haber un espacio después de los dos puntos</target>
+	</text>
+	<text>
+		<source>This has been set already</source>
+		<target>Esto ya se ha definido</target>
+	</text>
+	<text>
+		<source>This quote isn't closed</source>
+		<target>Estas comillas no están cerradas</target>
+	</text>
+	<text>
+		<source>This list isn't closed</source>
+		<target>Esta lista no está cerrada</target>
+	</text>
+	<text>
+		<source>The front matter isn't closed: it ends with --- or ...</source>
+		<target>Los metadatos no están cerrados: terminan con --- o ...</target>
+	</text>
+	<text>
+		<source>More than one empty line</source>
+		<target>Más de una línea vacía</target>
+	</text>
+	<text>
+		<source>Spaces at the end of the line (two make a line break)</source>
+		<target>Espacios al final de la línea (dos hacen un salto de línea)</target>
+	</text>
+	<text>
+		<source>A heading needs a space after its #s</source>
+		<target>Un título necesita un espacio después de los #</target>
+	</text>
+	<text>
+		<source>This link leads nowhere</source>
+		<target>Este enlace no lleva a ninguna parte</target>
+	</text>
+	<text>
+		<source>This image has no description</source>
+		<target>Esta imagen no tiene descripción</target>
+	</text>
+	<text>
+		<source>This code block isn't closed</source>
+		<target>Este bloque de código no está cerrado</target>
+	</text>
+	<text>
+		<source>There is no footnote {1}</source>
+		<target>No hay ninguna nota al pie {1}</target>
+	</text>
+	<text>
+		<source>There is already a footnote {1}</source>
+		<target>Ya hay una nota al pie {1}</target>
+	</text>
+	<text>
+		<source>This document's other lists use {1}</source>
+		<target>Las demás listas de este documento usan {1}</target>
+	</text>
+	<text>
+		<source>This heading is {1} levels below the one before</source>
+		<target>Este título está {1} niveles por debajo del anterior</target>
+	</text>
+	<text>
+		<source>&amp;Undo Replace in Results</source>
+		<target>&amp;Deshacer el reemplazo en los resultados</target>
+	</text>
+	<text>
+		<source>Go &gt; Undo Replace in Results can undo this until FizzNib is closed.</source>
+		<target>Ir &gt; Deshacer el reemplazo en los resultados puede deshacer esto hasta que se cierre FizzNib.</target>
+	</text>
+	<text>
+		<source>Documents put back as they were: {1}</source>
+		<target>Documentos restaurados: {1}</target>
+	</text>
+	<text>
+		<source>Not put back, as they have been changed since:</source>
+		<target>No se han restaurado porque se han cambiado desde entonces:</target>
+	</text>
+	<text>
+		<source>Replaced: {1}</source>
+		<target>Reemplazado: {1}</target>
+	</text>
+	<text>
+		<source>Found: {1}</source>
+		<target>Encontrado: {1}</target>
 	</text>
 </xneol>

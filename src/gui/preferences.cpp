@@ -173,9 +173,9 @@ namespace fizznib
             open_markdown(wanted);
             if (opens_markdown() == wanted) return;
             change("general.files.open_markdown", !wanted);
-            ng::message_box::information(aParent, "Open .md files", wanted ?
+            ng::message_box::information(aParent, tr("Open .md files"), tr(wanted ?
                 "Windows only lets you change this. In the settings that open next, choose FizzNib for .md files." :
-                "Windows only lets you change this. In the settings that open next, choose another app for .md files.");
+                "Windows only lets you change this. In the settings that open next, choose another app for .md files."));
             ask_windows();
         }
         catch (std::exception const& e) { ng::message_box::error(aParent, "FizzNib", ng::string{ e.what() }); }

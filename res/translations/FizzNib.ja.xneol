@@ -1,0 +1,2076 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xneol xmlns="https://neogfx.org/xneol" version="1.0"
+	srcLang="en-GB" trgLang="ja">
+	<text>
+		<source>Files</source>
+		<target>ファイル</target>
+	</text>
+	<text>
+		<source>Search</source>
+		<target>検索</target>
+	</text>
+	<text>
+		<source>Tags</source>
+		<target>タグ</target>
+	</text>
+	<text>
+		<source>Contents</source>
+		<target>目次</target>
+	</text>
+	<text>
+		<source>Links</source>
+		<target>リンク</target>
+	</text>
+	<text>
+		<source>References</source>
+		<target>参考文献</target>
+	</text>
+	<text>
+		<source>&amp;File</source>
+		<target>ファイル(&amp;F)</target>
+	</text>
+	<text>
+		<source>&amp;New Note</source>
+		<target>新しいノート(&amp;N)</target>
+	</text>
+	<text>
+		<source>&amp;Open File...</source>
+		<target>ファイルを開く(&amp;O)...</target>
+	</text>
+	<text>
+		<source>New Note from Tem&amp;plate...</source>
+		<target>テンプレートから新しいノート(&amp;P)...</target>
+	</text>
+	<text>
+		<source>Open &amp;Recent...</source>
+		<target>最近使った文書を開く(&amp;R)...</target>
+	</text>
+	<text>
+		<source>Open &amp;Workspace...</source>
+		<target>ワークスペースを開く(&amp;W)...</target>
+	</text>
+	<text>
+		<source>Open Workspace</source>
+		<target>ワークスペースを開く</target>
+	</text>
+	<text>
+		<source>Close Wor&amp;kspace</source>
+		<target>ワークスペースを閉じる(&amp;K)</target>
+	</text>
+	<text>
+		<source>&amp;Save</source>
+		<target>保存(&amp;S)</target>
+	</text>
+	<text>
+		<source>Save A&amp;ll</source>
+		<target>すべて保存(&amp;L)</target>
+	</text>
+	<text>
+		<source>&amp;Close Tab</source>
+		<target>タブを閉じる(&amp;C)</target>
+	</text>
+	<text>
+		<source>&amp;Export</source>
+		<target>エクスポート(&amp;E)</target>
+	</text>
+	<text>
+		<source>With Profile...</source>
+		<target>プロファイルを使用...</target>
+	</text>
+	<text>
+		<source>&amp;Import...</source>
+		<target>インポート(&amp;I)...</target>
+	</text>
+	<text>
+		<source>Import Te&amp;xtbundle...</source>
+		<target>Textbundleをインポート(&amp;X)...</target>
+	</text>
+	<text>
+		<source>&amp;Print...</source>
+		<target>印刷(&amp;P)...</target>
+	</text>
+	<text>
+		<source>Open &amp;Bibliography...</source>
+		<target>文献データを開く(&amp;B)...</target>
+	</text>
+	<text>
+		<source>Rena&amp;me...</source>
+		<target>名前を変更(&amp;M)...</target>
+	</text>
+	<text>
+		<source>Mo&amp;ve to Folder...</source>
+		<target>フォルダーに移動(&amp;V)...</target>
+	</text>
+	<text>
+		<source>D&amp;uplicate</source>
+		<target>複製(&amp;U)</target>
+	</text>
+	<text>
+		<source>Move to T&amp;rash</source>
+		<target>ごみ箱に移動(&amp;R)</target>
+	</text>
+	<text>
+		<source>New &amp;Folder...</source>
+		<target>新しいフォルダー(&amp;F)...</target>
+	</text>
+	<text>
+		<source>Pro&amp;ject</source>
+		<target>プロジェクト(&amp;J)</target>
+	</text>
+	<text>
+		<source>Edit Project...</source>
+		<target>プロジェクトを編集...</target>
+	</text>
+	<text>
+		<source>Export Project...</source>
+		<target>プロジェクトをエクスポート...</target>
+	</text>
+	<text>
+		<source>Ne&amp;w Window</source>
+		<target>新しいウィンドウ(&amp;W)</target>
+	</text>
+	<text>
+		<source>Close W&amp;indow</source>
+		<target>ウィンドウを閉じる(&amp;I)</target>
+	</text>
+	<text>
+		<source>E&amp;xit</source>
+		<target>終了(&amp;X)</target>
+	</text>
+	<text>
+		<source>&amp;Go</source>
+		<target>移動(&amp;G)</target>
+	</text>
+	<text>
+		<source>&amp;Find in Document</source>
+		<target>文書内を検索(&amp;F)</target>
+	</text>
+	<text>
+		<source>Find &amp;Next</source>
+		<target>次を検索(&amp;N)</target>
+	</text>
+	<text>
+		<source>Find &amp;Previous</source>
+		<target>前を検索(&amp;P)</target>
+	</text>
+	<text>
+		<source>Search &amp;Workspace</source>
+		<target>ワークスペースを検索(&amp;W)</target>
+	</text>
+	<text>
+		<source>Search This &amp;Folder</source>
+		<target>このフォルダーを検索(&amp;F)</target>
+	</text>
+	<text>
+		<source>&amp;Replace in Results...</source>
+		<target>検索結果を置換(&amp;R)...</target>
+	</text>
+	<text>
+		<source>F&amp;ilter Files</source>
+		<target>ファイルを絞り込む(&amp;I)</target>
+	</text>
+	<text>
+		<source>&amp;Links between Documents...</source>
+		<target>文書間のリンク(&amp;L)...</target>
+	</text>
+	<text>
+		<source>&amp;Command...</source>
+		<target>コマンド(&amp;C)...</target>
+	</text>
+	<text>
+		<source>Next Tab</source>
+		<target>次のタブ</target>
+	</text>
+	<text>
+		<source>Previous Tab</source>
+		<target>前のタブ</target>
+	</text>
+	<text>
+		<source>F&amp;ormat</source>
+		<target>書式(&amp;O)</target>
+	</text>
+	<text>
+		<source>&amp;Bold</source>
+		<target>太字(&amp;B)</target>
+	</text>
+	<text>
+		<source>&amp;Italic</source>
+		<target>斜体(&amp;I)</target>
+	</text>
+	<text>
+		<source>&amp;Code</source>
+		<target>コード(&amp;C)</target>
+	</text>
+	<text>
+		<source>&amp;Highlight</source>
+		<target>ハイライト(&amp;H)</target>
+	</text>
+	<text>
+		<source>&amp;Strikethrough</source>
+		<target>取り消し線(&amp;S)</target>
+	</text>
+	<text>
+		<source>H&amp;eading</source>
+		<target>見出し(&amp;E)</target>
+	</text>
+	<text>
+		<source>None</source>
+		<target>なし</target>
+	</text>
+	<text>
+		<source>Heading 1</source>
+		<target>見出し 1</target>
+	</text>
+	<text>
+		<source>Heading 2</source>
+		<target>見出し 2</target>
+	</text>
+	<text>
+		<source>Heading 3</source>
+		<target>見出し 3</target>
+	</text>
+	<text>
+		<source>Heading 4</source>
+		<target>見出し 4</target>
+	</text>
+	<text>
+		<source>Heading 5</source>
+		<target>見出し 5</target>
+	</text>
+	<text>
+		<source>Heading 6</source>
+		<target>見出し 6</target>
+	</text>
+	<text>
+		<source>Bulleted &amp;List</source>
+		<target>箇条書き(&amp;L)</target>
+	</text>
+	<text>
+		<source>&amp;Task List</source>
+		<target>タスクリスト(&amp;T)</target>
+	</text>
+	<text>
+		<source>Block &amp;Quote</source>
+		<target>引用ブロック(&amp;Q)</target>
+	</text>
+	<text>
+		<source>Lin&amp;k</source>
+		<target>リンク(&amp;K)</target>
+	</text>
+	<text>
+		<source>Ima&amp;ge...</source>
+		<target>画像(&amp;G)...</target>
+	</text>
+	<text>
+		<source>Foot&amp;note</source>
+		<target>脚注(&amp;N)</target>
+	</text>
+	<text>
+		<source>Insert I&amp;D</source>
+		<target>IDを挿入(&amp;D)</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Up</source>
+		<target>セクションを上へ移動(&amp;U)</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Down</source>
+		<target>セクションを下へ移動(&amp;D)</target>
+	</text>
+	<text>
+		<source>&amp;Table</source>
+		<target>表(&amp;T)</target>
+	</text>
+	<text>
+		<source>&amp;Insert Table</source>
+		<target>表を挿入(&amp;I)</target>
+	</text>
+	<text>
+		<source>&amp;Tidy</source>
+		<target>整形(&amp;T)</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Above</source>
+		<target>上に行を挿入(&amp;A)</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Below</source>
+		<target>下に行を挿入(&amp;B)</target>
+	</text>
+	<text>
+		<source>&amp;Delete Row</source>
+		<target>行を削除(&amp;D)</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Left</source>
+		<target>左に列を挿入(&amp;L)</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Right</source>
+		<target>右に列を挿入(&amp;R)</target>
+	</text>
+	<text>
+		<source>Delete &amp;Column</source>
+		<target>列を削除(&amp;C)</target>
+	</text>
+	<text>
+		<source>Align Left</source>
+		<target>左揃え</target>
+	</text>
+	<text>
+		<source>Align Centre</source>
+		<target>中央揃え</target>
+	</text>
+	<text>
+		<source>Align Right</source>
+		<target>右揃え</target>
+	</text>
+	<text>
+		<source>T&amp;ools</source>
+		<target>ツール(&amp;O)</target>
+	</text>
+	<text>
+		<source>&amp;Transform</source>
+		<target>変換(&amp;T)</target>
+	</text>
+	<text>
+		<source>Title Case</source>
+		<target>各単語の先頭を大文字にする</target>
+	</text>
+	<text>
+		<source>Sentence case</source>
+		<target>文の先頭を大文字にする</target>
+	</text>
+	<text>
+		<source>Remove Line Breaks</source>
+		<target>改行を削除</target>
+	</text>
+	<text>
+		<source>Remove Repeated Spaces</source>
+		<target>重複するスペースを削除</target>
+	</text>
+	<text>
+		<source>Straighten Quotes</source>
+		<target>まっすぐな引用符にする</target>
+	</text>
+	<text>
+		<source>Curl Quotes</source>
+		<target>曲がった引用符にする</target>
+	</text>
+	<text>
+		<source>Double to Single Quotes</source>
+		<target>二重引用符を一重引用符にする</target>
+	</text>
+	<text>
+		<source>Single to Double Quotes</source>
+		<target>一重引用符を二重引用符にする</target>
+	</text>
+	<text>
+		<source>Quotes to Italics</source>
+		<target>引用符を斜体にする</target>
+	</text>
+	<text>
+		<source>Italics to Quotes</source>
+		<target>斜体を引用符にする</target>
+	</text>
+	<text>
+		<source>Add Spaces Around Em Dashes</source>
+		<target>ダッシュの前後にスペースを追加</target>
+	</text>
+	<text>
+		<source>Remove Spaces Around Em Dashes</source>
+		<target>ダッシュの前後のスペースを削除</target>
+	</text>
+	<text>
+		<source>Remove Invisible Characters</source>
+		<target>見えない文字を削除</target>
+	</text>
+	<text>
+		<source>Pre&amp;ferences...</source>
+		<target>設定(&amp;F)...</target>
+	</text>
+	<text>
+		<source>Preferences</source>
+		<target>設定</target>
+	</text>
+	<text>
+		<source>Shortc&amp;uts...</source>
+		<target>ショートカット(&amp;U)...</target>
+	</text>
+	<text>
+		<source>Te&amp;mplates, Snippets, Profiles and Commands...</source>
+		<target>テンプレート、スニペット、プロファイル、コマンド(&amp;M)...</target>
+	</text>
+	<text>
+		<source>R&amp;un a Command on This Document...</source>
+		<target>この文書でコマンドを実行(&amp;U)...</target>
+	</text>
+	<text>
+		<source>Formatted &amp;References</source>
+		<target>整形済みの参考文献(&amp;R)</target>
+	</text>
+	<text>
+		<source>&amp;Complete</source>
+		<target>補完(&amp;C)</target>
+	</text>
+	<text>
+		<source>Rename Ta&amp;g...</source>
+		<target>タグの名前を変更(&amp;G)...</target>
+	</text>
+	<text>
+		<source>Open &amp;Dictionary...</source>
+		<target>辞書を開く(&amp;D)...</target>
+	</text>
+	<text>
+		<source>Check &amp;Spelling On/Off</source>
+		<target>スペルチェックのオン/オフ(&amp;S)</target>
+	</text>
+	<text>
+		<source>&amp;Add Word to Dictionary</source>
+		<target>単語を辞書に追加(&amp;A)</target>
+	</text>
+	<text>
+		<source>&amp;Look for Problems...</source>
+		<target>問題を探す(&amp;L)...</target>
+	</text>
+	<text>
+		<source>Check Gramma&amp;r...</source>
+		<target>文法をチェック(&amp;R)...</target>
+	</text>
+	<text>
+		<source>Show &amp;Problems On/Off</source>
+		<target>問題の表示のオン/オフ(&amp;P)</target>
+	</text>
+	<text>
+		<source>Readabilit&amp;y On/Off</source>
+		<target>読みやすさのオン/オフ(&amp;Y)</target>
+	</text>
+	<text>
+		<source>Auto&amp;correct On/Off</source>
+		<target>自動修正のオン/オフ(&amp;C)</target>
+	</text>
+	<text>
+		<source>Writing Tar&amp;get...</source>
+		<target>執筆目標(&amp;G)...</target>
+	</text>
+	<text>
+		<source>S&amp;tatistics</source>
+		<target>統計(&amp;T)</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Start/Stop</source>
+		<target>ポモドーロの開始/停止(&amp;P)</target>
+	</text>
+	<text>
+		<source>&amp;View</source>
+		<target>表示(&amp;V)</target>
+	</text>
+	<text>
+		<source>&amp;Rendered View</source>
+		<target>仕上がり表示(&amp;R)</target>
+	</text>
+	<text>
+		<source>Rendered View St&amp;yle...</source>
+		<target>仕上がり表示のスタイル(&amp;Y)...</target>
+	</text>
+	<text>
+		<source>&amp;Split</source>
+		<target>分割(&amp;S)</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane on the &amp;Right</source>
+		<target>タブを右の新しいペインに移動(&amp;R)</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane &amp;Below</source>
+		<target>タブを下の新しいペインに移動(&amp;B)</target>
+	</text>
+	<text>
+		<source>Move Tab to Ne&amp;xt Pane</source>
+		<target>タブを次のペインに移動(&amp;X)</target>
+	</text>
+	<text>
+		<source>Move Tab to New &amp;Window</source>
+		<target>タブを新しいウィンドウに移動(&amp;W)</target>
+	</text>
+	<text>
+		<source>Fold &amp;Section</source>
+		<target>セクションを折りたたむ(&amp;S)</target>
+	</text>
+	<text>
+		<source>U&amp;nfold Section</source>
+		<target>セクションを展開(&amp;N)</target>
+	</text>
+	<text>
+		<source>Fold &amp;All Sections</source>
+		<target>すべてのセクションを折りたたむ(&amp;A)</target>
+	</text>
+	<text>
+		<source>Unfold All Sec&amp;tions</source>
+		<target>すべてのセクションを展開(&amp;T)</target>
+	</text>
+	<text>
+		<source>&amp;Zoom In</source>
+		<target>拡大(&amp;Z)</target>
+	</text>
+	<text>
+		<source>Zoom &amp;Out</source>
+		<target>縮小(&amp;O)</target>
+	</text>
+	<text>
+		<source>Act&amp;ual Size</source>
+		<target>実際のサイズ(&amp;U)</target>
+	</text>
+	<text>
+		<source>&amp;Dark Mode</source>
+		<target>ダークモード(&amp;D)</target>
+	</text>
+	<text>
+		<source>&amp;Line Numbers</source>
+		<target>行番号(&amp;L)</target>
+	</text>
+	<text>
+		<source>Fo&amp;cus on Paragraph</source>
+		<target>段落に集中(&amp;C)</target>
+	</text>
+	<text>
+		<source>T&amp;ypewriter Mode</source>
+		<target>タイプライターモード(&amp;Y)</target>
+	</text>
+	<text>
+		<source>Spaces and Ta&amp;bs</source>
+		<target>スペースとタブ(&amp;B)</target>
+	</text>
+	<text>
+		<source>Previe&amp;ws in the Text</source>
+		<target>本文中のプレビュー(&amp;W)</target>
+	</text>
+	<text>
+		<source>Formatting Toolbar for Selections</source>
+		<target>選択時の書式ツールバー</target>
+	</text>
+	<text>
+		<source>Tool&amp;bar</source>
+		<target>ツールバー(&amp;B)</target>
+	</text>
+	<text>
+		<source>Distraction-&amp;Free</source>
+		<target>集中モード(&amp;F)</target>
+	</text>
+	<text>
+		<source>&amp;Files Panel</source>
+		<target>ファイルパネル(&amp;F)</target>
+	</text>
+	<text>
+		<source>&amp;Document Panel</source>
+		<target>文書パネル(&amp;D)</target>
+	</text>
+	<text>
+		<source>&amp;Autosave On/Off</source>
+		<target>自動保存のオン/オフ(&amp;A)</target>
+	</text>
+	<text>
+		<source>&amp;Help</source>
+		<target>ヘルプ(&amp;H)</target>
+	</text>
+	<text>
+		<source>&amp;Welcome...</source>
+		<target>ようこそ(&amp;W)...</target>
+	</text>
+	<text>
+		<source>Look for a &amp;New Version...</source>
+		<target>新しいバージョンを確認(&amp;N)...</target>
+	</text>
+	<text>
+		<source>La&amp;nguage...</source>
+		<target>言語(&amp;N)...</target>
+	</text>
+	<text>
+		<source>Language</source>
+		<target>言語</target>
+	</text>
+	<text>
+		<source>&amp;Log...</source>
+		<target>ログ(&amp;L)...</target>
+	</text>
+	<text>
+		<source>Log</source>
+		<target>ログ</target>
+	</text>
+	<text>
+		<source>&amp;About FizzNib</source>
+		<target>FizzNibについて(&amp;A)</target>
+	</text>
+	<text>
+		<source>About FizzNib</source>
+		<target>FizzNibについて</target>
+	</text>
+	<text>
+		<source>Save</source>
+		<target>保存</target>
+	</text>
+	<text>
+		<source>Replace the other program's changes with yours?</source>
+		<target>ほかのプログラムによる変更を、あなたの変更で置き換えますか？</target>
+	</text>
+	<text>
+		<source>Folder for the New Note</source>
+		<target>新しいノートのフォルダー</target>
+	</text>
+	<text>
+		<source>New Note</source>
+		<target>新しいノート</target>
+	</text>
+	<text>
+		<source>An export is still running</source>
+		<target>エクスポートがまだ実行中です</target>
+	</text>
+	<text>
+		<source>A document can't be exported over itself.</source>
+		<target>文書をそれ自身に上書きしてエクスポートすることはできません。</target>
+	</text>
+	<text>
+		<source>Exporting...</source>
+		<target>エクスポート中...</target>
+	</text>
+	<text>
+		<source>Nothing to complete</source>
+		<target>補完するものがありません</target>
+	</text>
+	<text>
+		<source>Rename</source>
+		<target>名前を変更</target>
+	</text>
+	<text>
+		<source>New name</source>
+		<target>新しい名前</target>
+	</text>
+	<text>
+		<source>Move to Folder</source>
+		<target>フォルダーに移動</target>
+	</text>
+	<text>
+		<source>Move to Trash</source>
+		<target>ごみ箱に移動</target>
+	</text>
+	<text>
+		<source>New Folder</source>
+		<target>新しいフォルダー</target>
+	</text>
+	<text>
+		<source>Name</source>
+		<target>名前</target>
+	</text>
+	<text>
+		<source>Rename Tag</source>
+		<target>タグの名前を変更</target>
+	</text>
+	<text>
+		<source>Tag to rename</source>
+		<target>名前を変更するタグ</target>
+	</text>
+	<text>
+		<source>A tag can't have spaces, commas, quotes or brackets in it.</source>
+		<target>タグにはスペース、コンマ、引用符、かっこを使えません。</target>
+	</text>
+	<text>
+		<source>No document has that tag</source>
+		<target>そのタグの付いた文書はありません</target>
+	</text>
+	<text>
+		<source>This document isn't in a project.</source>
+		<target>この文書はプロジェクトに含まれていません。</target>
+	</text>
+	<text>
+		<source>A project can't be exported over one of its documents.</source>
+		<target>プロジェクトをその文書に上書きしてエクスポートすることはできません。</target>
+	</text>
+	<text>
+		<source>Writing Target</source>
+		<target>執筆目標</target>
+	</text>
+	<text>
+		<source>Words (0: none)</source>
+		<target>単語数（0：なし）</target>
+	</text>
+	<text>
+		<source>That isn't a number of words.</source>
+		<target>単語数として正しくありません。</target>
+	</text>
+	<text>
+		<source>Statistics</source>
+		<target>統計</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the imported files to go in.</source>
+		<target>先に、インポートしたファイルを入れるワークスペースを開いてください。</target>
+	</text>
+	<text>
+		<source>An export or import is still running</source>
+		<target>エクスポートまたはインポートがまだ実行中です</target>
+	</text>
+	<text>
+		<source>Rendered View Style</source>
+		<target>仕上がり表示のスタイル</target>
+	</text>
+	<text>
+		<source>Nothing like that</source>
+		<target>似たものはありません</target>
+	</text>
+	<text>
+		<source>Commands</source>
+		<target>コマンド</target>
+	</text>
+	<text>
+		<source>Shortcuts</source>
+		<target>ショートカット</target>
+	</text>
+	<text>
+		<source>Shortcut</source>
+		<target>ショートカット</target>
+	</text>
+	<text>
+		<source>Choose a command to change its shortcut</source>
+		<target>ショートカットを変更するコマンドを選んでください</target>
+	</text>
+	<text>
+		<source>No documents have been opened yet</source>
+		<target>まだ文書を開いていません</target>
+	</text>
+	<text>
+		<source>Recent Documents</source>
+		<target>最近使った文書</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the note to go in.</source>
+		<target>先に、ノートを入れるワークスペースを開いてください。</target>
+	</text>
+	<text>
+		<source>Templates</source>
+		<target>テンプレート</target>
+	</text>
+	<text>
+		<source>There are no templates yet. Make one?</source>
+		<target>テンプレートはまだありません。作成しますか？</target>
+	</text>
+	<text>
+		<source>New Note from Template</source>
+		<target>テンプレートから新しいノート</target>
+	</text>
+	<text>
+		<source>Templates, Snippets, Profiles and Commands</source>
+		<target>テンプレート、スニペット、プロファイル、コマンド</target>
+	</text>
+	<text>
+		<source>New...</source>
+		<target>新規...</target>
+	</text>
+	<text>
+		<source>Delete</source>
+		<target>削除</target>
+	</text>
+	<text>
+		<source>New</source>
+		<target>新規</target>
+	</text>
+	<text>
+		<source>Paste Image</source>
+		<target>画像を貼り付け</target>
+	</text>
+	<text>
+		<source>What is the picture called?</source>
+		<target>画像の名前は何にしますか？</target>
+	</text>
+	<text>
+		<source>Icon</source>
+		<target>アイコン</target>
+	</text>
+	<text>
+		<source>Sort by</source>
+		<target>並べ替え</target>
+	</text>
+	<text>
+		<source>Colour</source>
+		<target>色</target>
+	</text>
+	<text>
+		<source>Search for what to replace first</source>
+		<target>先に、置換するものを検索してください</target>
+	</text>
+	<text>
+		<source>Replace in Results</source>
+		<target>検索結果を置換</target>
+	</text>
+	<text>
+		<source>Nothing to replace</source>
+		<target>置換するものがありません</target>
+	</text>
+	<text>
+		<source>There are no documents to show</source>
+		<target>表示する文書がありません</target>
+	</text>
+	<text>
+		<source>Links between Documents</source>
+		<target>文書間のリンク</target>
+	</text>
+	<text>
+		<source>Click a document to open it. Drag to move, and use the wheel to zoom.</source>
+		<target>文書をクリックすると開きます。ドラッグで移動、ホイールで拡大縮小します。</target>
+	</text>
+	<text>
+		<source>No mistakes found in the Markdown</source>
+		<target>Markdownに誤りは見つかりませんでした</target>
+	</text>
+	<text>
+		<source>Problems</source>
+		<target>問題</target>
+	</text>
+	<text>
+		<source>A command is still running</source>
+		<target>コマンドがまだ実行中です</target>
+	</text>
+	<text>
+		<source>There are no commands of yours yet. Make one?</source>
+		<target>自分用のコマンドはまだありません。作成しますか？</target>
+	</text>
+	<text>
+		<source>Run a Command on This Document</source>
+		<target>この文書でコマンドを実行</target>
+	</text>
+	<text>
+		<source>There's nothing in that command.</source>
+		<target>そのコマンドは空です。</target>
+	</text>
+	<text>
+		<source>Export Profiles</source>
+		<target>エクスポートプロファイル</target>
+	</text>
+	<text>
+		<source>There are no export profiles yet. Make one?</source>
+		<target>エクスポートプロファイルはまだありません。作成しますか？</target>
+	</text>
+	<text>
+		<source>Export with Profile</source>
+		<target>プロファイルを使用してエクスポート</target>
+	</text>
+	<text>
+		<source>Import</source>
+		<target>インポート</target>
+	</text>
+	<text>
+		<source>Import a Textbundle</source>
+		<target>Textbundleをインポート</target>
+	</text>
+	<text>
+		<source>This document cites nothing</source>
+		<target>この文書には引用がありません</target>
+	</text>
+	<text>
+		<source>Choose a bibliography first: File &gt; Open Bibliography.</source>
+		<target>先に文献データを選んでください：ファイル &gt; 文献データを開く。</target>
+	</text>
+	<text>
+		<source>None of this document's citations are in the bibliography</source>
+		<target>この文書の引用は、どれも文献データにありません</target>
+	</text>
+	<text>
+		<source>Open</source>
+		<target>開く</target>
+	</text>
+	<text>
+		<source>Open in New Window</source>
+		<target>新しいウィンドウで開く</target>
+	</text>
+	<text>
+		<source>Rename...</source>
+		<target>名前を変更...</target>
+	</text>
+	<text>
+		<source>Move to Folder...</source>
+		<target>フォルダーに移動...</target>
+	</text>
+	<text>
+		<source>Duplicate</source>
+		<target>複製</target>
+	</text>
+	<text>
+		<source>Copy Link</source>
+		<target>リンクをコピー</target>
+	</text>
+	<text>
+		<source>Show in File Manager</source>
+		<target>ファイルマネージャーで表示</target>
+	</text>
+	<text>
+		<source>New Note Here</source>
+		<target>ここに新しいノート</target>
+	</text>
+	<text>
+		<source>New Folder Here...</source>
+		<target>ここに新しいフォルダー...</target>
+	</text>
+	<text>
+		<source>Search in This Folder</source>
+		<target>このフォルダーを検索</target>
+	</text>
+	<text>
+		<source>Icon...</source>
+		<target>アイコン...</target>
+	</text>
+	<text>
+		<source>Colour...</source>
+		<target>色...</target>
+	</text>
+	<text>
+		<source>Sort by...</source>
+		<target>並べ替え...</target>
+	</text>
+	<text>
+		<source>Close Workspace</source>
+		<target>ワークスペースを閉じる</target>
+	</text>
+	<text>
+		<source>Find Documents</source>
+		<target>文書を探す</target>
+	</text>
+	<text>
+		<source>Snippets</source>
+		<target>スニペット</target>
+	</text>
+	<text>
+		<source>As the other folders are</source>
+		<target>ほかのフォルダーと同じ</target>
+	</text>
+	<text>
+		<source>File name</source>
+		<target>ファイル名</target>
+	</text>
+	<text>
+		<source>Title</source>
+		<target>タイトル</target>
+	</text>
+	<text>
+		<source>Newest first</source>
+		<target>新しい順</target>
+	</text>
+	<text>
+		<source>Oldest first</source>
+		<target>古い順</target>
+	</text>
+	<text>
+		<source>Choose a colour...</source>
+		<target>色を選ぶ...</target>
+	</text>
+	<text>
+		<source>No colour</source>
+		<target>色なし</target>
+	</text>
+	<text>
+		<source>A .textpack file...</source>
+		<target>.textpackファイル...</target>
+	</text>
+	<text>
+		<source>A .textbundle folder...</source>
+		<target>.textbundleフォルダー...</target>
+	</text>
+	<text>
+		<source>Welcome to FizzNib</source>
+		<target>FizzNibへようこそ</target>
+	</text>
+	<text>
+		<source>FizzNib works on folders of Markdown files. Open one that you have, or start with an example that shows you around.</source>
+		<target>FizzNibは、Markdownファイルの入ったフォルダーを扱います。お持ちのフォルダーを開くか、使い方を案内するサンプルから始めてください。</target>
+	</text>
+	<text>
+		<source>Open a Folder...</source>
+		<target>フォルダーを開く...</target>
+	</text>
+	<text>
+		<source>Make an Example Folder</source>
+		<target>サンプルフォルダーを作成</target>
+	</text>
+	<text>
+		<source>Dark mode</source>
+		<target>ダークモード</target>
+	</text>
+	<text>
+		<source>Save changes automatically</source>
+		<target>変更を自動的に保存する</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read</source>
+		<target>画像、数式、リンクを仕上がりの形で本文中に表示する</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what I select</source>
+		<target>選択した部分の横に書式ツールバーを表示する</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub)</source>
+		<target>1日1回新しいバージョンを確認する（GitHubに問い合わせます）</target>
+	</text>
+	<text>
+		<source>All of these, and a lot more, are in Tools &gt; Preferences. This is in the Help menu.</source>
+		<target>これらを含む多くの設定が［ツール］&gt;［設定］にあります。この画面は［ヘルプ］メニューから開けます。</target>
+	</text>
+	<text>
+		<source>Looking for a new version...</source>
+		<target>新しいバージョンを確認中...</target>
+	</text>
+	<text>
+		<source>New Version</source>
+		<target>新しいバージョン</target>
+	</text>
+	<text>
+		<source>Open its page?</source>
+		<target>そのページを開きますか？</target>
+	</text>
+	<text>
+		<source>This is the latest version.</source>
+		<target>これは最新バージョンです。</target>
+	</text>
+	<text>
+		<source>No version has been released yet.</source>
+		<target>まだ公開されたバージョンはありません。</target>
+	</text>
+	<text>
+		<source>The grammar is still being checked</source>
+		<target>文法をまだチェックしています</target>
+	</text>
+	<text>
+		<source>Check Grammar</source>
+		<target>文法をチェック</target>
+	</text>
+	<text>
+		<source>FizzNib's grammar checking is done by a LanguageTool server. It's sent the whole document.</source>
+		<target>FizzNibの文法チェックはLanguageToolサーバーが行います。文書全体がサーバーに送信されます。</target>
+	</text>
+	<text>
+		<source>The server's address</source>
+		<target>サーバーのアドレス</target>
+	</text>
+	<text>
+		<source>Checking the grammar...</source>
+		<target>文法をチェック中...</target>
+	</text>
+	<text>
+		<source>The document has changed since: check its grammar again</source>
+		<target>その後、文書が変更されました：文法をもう一度チェックしてください</target>
+	</text>
+	<text>
+		<source>LanguageTool found nothing wrong</source>
+		<target>LanguageToolは誤りを見つけませんでした</target>
+	</text>
+	<text>
+		<source>Grammar</source>
+		<target>文法</target>
+	</text>
+	<text>
+		<source>Choose one to go to it and see what's suggested</source>
+		<target>項目を選ぶと、その場所に移動して候補を表示します</target>
+	</text>
+	<text>
+		<source>(Leave it as it is)</source>
+		<target>（このままにする）</target>
+	</text>
+	<text>
+		<source>Open a document in the folder first.</source>
+		<target>先に、フォルダー内の文書を開いてください。</target>
+	</text>
+	<text>
+		<source>Project</source>
+		<target>プロジェクト</target>
+	</text>
+	<text>
+		<source>Its documents, in the order that they're put together:</source>
+		<target>文書（結合する順）：</target>
+	</text>
+	<text>
+		<source>Up</source>
+		<target>上へ</target>
+	</text>
+	<text>
+		<source>Down</source>
+		<target>下へ</target>
+	</text>
+	<text>
+		<source>Add...</source>
+		<target>追加...</target>
+	</text>
+	<text>
+		<source>Leave Out</source>
+		<target>除外</target>
+	</text>
+	<text>
+		<source>(missing)</source>
+		<target>（見つかりません）</target>
+	</text>
+	<text>
+		<source>(none)</source>
+		<target>（なし）</target>
+	</text>
+	<text>
+		<source>All of the folder's documents are in the project.</source>
+		<target>フォルダー内の文書はすべてプロジェクトに含まれています。</target>
+	</text>
+	<text>
+		<source>Export Project</source>
+		<target>プロジェクトをエクスポート</target>
+	</text>
+	<text>
+		<source>Export Project As</source>
+		<target>プロジェクトのエクスポート先</target>
+	</text>
+	<text>
+		<source>Not a Project</source>
+		<target>プロジェクトを解除</target>
+	</text>
+	<text>
+		<source>It's no longer a project. Its documents are as they were.</source>
+		<target>プロジェクトではなくなりました。文書は元のままです。</target>
+	</text>
+	<text>
+		<source>Open FizzNib</source>
+		<target>FizzNibを開く</target>
+	</text>
+	<text>
+		<source>Exit</source>
+		<target>終了</target>
+	</text>
+	<text>
+		<source>Use LanguageTool's public server: what you check is sent to languagetool.org</source>
+		<target>LanguageToolの公開サーバーを使う：チェックする内容はlanguagetool.orgに送信されます</target>
+	</text>
+	<text>
+		<source>Use a server on this computer: http://localhost:8081</source>
+		<target>このコンピューターのサーバーを使う： http://localhost:8081</target>
+	</text>
+	<text>
+		<source>Use another server...</source>
+		<target>別のサーバーを使う...</target>
+	</text>
+	<text>
+		<source>This is the pane's only document</source>
+		<target>これはペイン内の唯一の文書です</target>
+	</text>
+	<text>
+		<source>Find</source>
+		<target>検索</target>
+	</text>
+	<text>
+		<source>Next</source>
+		<target>次へ</target>
+	</text>
+	<text>
+		<source>Previous</source>
+		<target>前へ</target>
+	</text>
+	<text>
+		<source>All</source>
+		<target>すべて</target>
+	</text>
+	<text>
+		<source>Match case</source>
+		<target>大文字と小文字を区別</target>
+	</text>
+	<text>
+		<source>Regexp</source>
+		<target>正規表現</target>
+	</text>
+	<text>
+		<source>By word</source>
+		<target>単語単位</target>
+	</text>
+	<text>
+		<source>Replace</source>
+		<target>置換</target>
+	</text>
+	<text>
+		<source>Replace All</source>
+		<target>すべて置換</target>
+	</text>
+	<text>
+		<source>General</source>
+		<target>一般</target>
+	</text>
+	<text>
+		<source>Appearance</source>
+		<target>外観</target>
+	</text>
+	<text>
+		<source>New Versions</source>
+		<target>新しいバージョン</target>
+	</text>
+	<text>
+		<source>Editor</source>
+		<target>エディター</target>
+	</text>
+	<text>
+		<source>Text</source>
+		<target>テキスト</target>
+	</text>
+	<text>
+		<source>Writing</source>
+		<target>執筆</target>
+	</text>
+	<text>
+		<source>Colours</source>
+		<target>色</target>
+	</text>
+	<text>
+		<source>Dark Mode</source>
+		<target>ダークモード</target>
+	</text>
+	<text>
+		<source>Light Mode</source>
+		<target>ライトモード</target>
+	</text>
+	<text>
+		<source>Export</source>
+		<target>エクスポート</target>
+	</text>
+	<text>
+		<source>Documents</source>
+		<target>文書</target>
+	</text>
+	<text>
+		<source>Pandoc and References</source>
+		<target>Pandocと参考文献</target>
+	</text>
+	<text>
+		<source>Dark mode: %?%</source>
+		<target>ダークモード：%?%</target>
+	</text>
+	<text>
+		<source>Change to and from dark mode: %?%</source>
+		<target>ダークモードを自動で切り替える：%?%</target>
+	</text>
+	<text>
+		<source>Dark from: %?nnnnnnn%  until: %general.appearance.dark_until:?nnnnnnn%</source>
+		<target>ダーク開始：%?nnnnnnn%  終了：%general.appearance.dark_until:?nnnnnnn%</target>
+	</text>
+	<text>
+		<source>Theme (choosing one changes all of the colours): %?%</source>
+		<target>テーマ（選ぶとすべての色が変わります）：%?%</target>
+	</text>
+	<text>
+		<source>Toolbar: %?%</source>
+		<target>ツールバー：%?%</target>
+	</text>
+	<text>
+		<source>Toolbar buttons to leave out (such as: footnote, table):</source>
+		<target>ツールバーに表示しないボタン（例：footnote, table）：</target>
+	</text>
+	<text>
+		<source>Line numbers: %?%</source>
+		<target>行番号：%?%</target>
+	</text>
+	<text>
+		<source>Save changes automatically: %?% after %general.files.autosave_delay:?% seconds without an edit</source>
+		<target>変更を自動的に保存する：%?% 編集が止まってから %general.files.autosave_delay:?% 秒後</target>
+	</text>
+	<text>
+		<source>Sort files by: %?%   folders among them: %general.files.mix_folders:?%</source>
+		<target>ファイルの並べ替え：%?%   フォルダーも混ぜる：%general.files.mix_folders:?%</target>
+	</text>
+	<text>
+		<source>Show documents' titles rather than their file names: %?%</source>
+		<target>ファイル名の代わりに文書のタイトルを表示する：%?%</target>
+	</text>
+	<text>
+		<source>Folder for pasted images (empty: the document's own):</source>
+		<target>貼り付けた画像のフォルダー（空欄：文書と同じ）：</target>
+	</text>
+	<text>
+		<source>New files' names (%%id %%title %%Y %%M %%D %%h %%m %%s):</source>
+		<target>新しいファイルの名前 (%%id %%title %%Y %%M %%D %%h %%m %%s)：</target>
+	</text>
+	<text>
+		<source>Open .md files with FizzNib: %?%</source>
+		<target>.mdファイルをFizzNibで開く：%?%</target>
+	</text>
+	<text>
+		<source>Keep running, with an icon in the notification area, when the last window is closed: %?%</source>
+		<target>最後のウィンドウを閉じても、通知領域にアイコンを表示して実行を続ける：%?%</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub): %?%</source>
+		<target>1日1回新しいバージョンを確認する（GitHubに問い合わせます）：%?%</target>
+	</text>
+	<text>
+		<source>Font: %?%</source>
+		<target>フォント：%?%</target>
+	</text>
+	<text>
+		<source>Show spaces and tabs: %?%</source>
+		<target>スペースとタブを表示する：%?%</target>
+	</text>
+	<text>
+		<source>Keep the line that you're typing on in the middle: %?%</source>
+		<target>入力中の行を中央に保つ：%?%</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read, except where you're typing: %?%</source>
+		<target>画像、数式、リンクを仕上がりの形で本文中に表示する（入力中の場所を除く）：%?%</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what you select with the mouse: %?%</source>
+		<target>マウスで選択した部分の横に書式ツールバーを表示する：%?%</target>
+	</text>
+	<text>
+		<source>Keys: %?%</source>
+		<target>キー操作：%?%</target>
+	</text>
+	<text>
+		<source>Close brackets and quotes as you type them: %?%</source>
+		<target>入力時にかっこと引用符を閉じる：%?%</target>
+	</text>
+	<text>
+		<source>Look for mistakes in the Markdown and front matter: %?%</source>
+		<target>Markdownとメタデータの誤りを探す：%?%</target>
+	</text>
+	<text>
+		<source>Show how hard each sentence is to read: %?%  by %editor.writing.readability_formula:?%</source>
+		<target>各文の読みにくさを表示する：%?%  計算式：%editor.writing.readability_formula:?%</target>
+	</text>
+	<text>
+		<source>Correct arrows, dashes and ellipses as you type: %?%</source>
+		<target>入力時に矢印、ダッシュ、省略記号を修正する：%?%</target>
+	</text>
+	<text>
+		<source>Quotation marks (four: double, then single; empty: straight): %?nnnnnnnn%</source>
+		<target>引用符（4文字：二重、一重の順。空欄：まっすぐ）：%?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Dictionary (a Hunspell .dic file):</source>
+		<target>辞書（Hunspellの.dicファイル）：</target>
+	</text>
+	<text>
+		<source>LanguageTool server, which is sent what you check the grammar of:</source>
+		<target>LanguageToolサーバー（文法をチェックする内容が送信されます）：</target>
+	</text>
+	<text>
+		<source>Its language (auto, en-GB, de-DE...): %?nnnnnnnn%</source>
+		<target>チェックする言語 (auto, ja-JP, en-GB...)：%?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Leave tags out: %?%</source>
+		<target>タグを除く：%?%</target>
+	</text>
+	<text>
+		<source>Turn [[links]] into plain text: %?%</source>
+		<target>[[リンク]] を通常のテキストにする：%?%</target>
+	</text>
+	<text>
+		<source>Open files once they are exported: %?%</source>
+		<target>エクスポート後にファイルを開く：%?%</target>
+	</text>
+	<text>
+		<source>Bibliography (.bib or CSL .json):</source>
+		<target>文献データ（.bibまたはCSL .json）：</target>
+	</text>
+	<text>
+		<source>Citation style (.csl):</source>
+		<target>引用スタイル (.csl)：</target>
+	</text>
+	<text>
+		<source>Headings</source>
+		<target>見出し</target>
+	</text>
+	<text>
+		<source>List markers</source>
+		<target>リストの記号</target>
+	</text>
+	<text>
+		<source>Markup and comments</source>
+		<target>マークアップとコメント</target>
+	</text>
+	<text>
+		<source>Citations, footnotes and math</source>
+		<target>引用文献、脚注、数式</target>
+	</text>
+	<text>
+		<source>Inline code</source>
+		<target>行内コード</target>
+	</text>
+	<text>
+		<source>Quotes</source>
+		<target>引用</target>
+	</text>
+	<text>
+		<source>Highlight (behind the text)</source>
+		<target>ハイライト（文字の背景）</target>
+	</text>
+	<text>
+		<source>Code (behind the text)</source>
+		<target>コード（文字の背景）</target>
+	</text>
+	<text>
+		<source>Standard Colours</source>
+		<target>標準の色</target>
+	</text>
+	<text>
+		<source>&amp;Edit</source>
+		<target>編集(&amp;E)</target>
+	</text>
+	<text>
+		<source>&amp;Undo</source>
+		<target>元に戻す(&amp;U)</target>
+	</text>
+	<text>
+		<source>&amp;Redo</source>
+		<target>やり直し(&amp;R)</target>
+	</text>
+	<text>
+		<source>Cu&amp;t</source>
+		<target>切り取り(&amp;T)</target>
+	</text>
+	<text>
+		<source>&amp;Copy</source>
+		<target>コピー(&amp;C)</target>
+	</text>
+	<text>
+		<source>&amp;Paste</source>
+		<target>貼り付け(&amp;P)</target>
+	</text>
+	<text>
+		<source>&amp;Delete</source>
+		<target>削除(&amp;D)</target>
+	</text>
+	<text>
+		<source>Select &amp;All</source>
+		<target>すべて選択(&amp;A)</target>
+	</text>
+	<text>
+		<source>OK</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Ok</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Cancel</source>
+		<target>キャンセル</target>
+	</text>
+	<text>
+		<source>Close</source>
+		<target>閉じる</target>
+	</text>
+	<text>
+		<source>&amp;Close</source>
+		<target>閉じる(&amp;C)</target>
+	</text>
+	<text>
+		<source>Yes</source>
+		<target>はい</target>
+	</text>
+	<text>
+		<source>No</source>
+		<target>いいえ</target>
+	</text>
+	<text>
+		<source>&amp;Yes</source>
+		<target>はい(&amp;Y)</target>
+	</text>
+	<text>
+		<source>&amp;No</source>
+		<target>いいえ(&amp;N)</target>
+	</text>
+	<text>
+		<source>Apply</source>
+		<target>適用</target>
+	</text>
+	<text>
+		<source>Browse...</source>
+		<target>参照...</target>
+	</text>
+	<text>
+		<source>Restore Defaults</source>
+		<target>既定値に戻す</target>
+	</text>
+	<text>
+		<source>Restore Default</source>
+		<target>既定値に戻す</target>
+	</text>
+	<text>
+		<source>Undo</source>
+		<target>元に戻す</target>
+	</text>
+	<text>
+		<source>Redo</source>
+		<target>やり直し</target>
+	</text>
+	<text>
+		<source>Cut</source>
+		<target>切り取り</target>
+	</text>
+	<text>
+		<source>Copy</source>
+		<target>コピー</target>
+	</text>
+	<text>
+		<source>Paste</source>
+		<target>貼り付け</target>
+	</text>
+	<text>
+		<source>Paste As</source>
+		<target>形式を選択して貼り付け</target>
+	</text>
+	<text>
+		<source>Plain Text</source>
+		<target>プレーンテキスト</target>
+	</text>
+	<text>
+		<source>Select All</source>
+		<target>すべて選択</target>
+	</text>
+	<text>
+		<source>Discard</source>
+		<target>破棄</target>
+	</text>
+	<text>
+		<source>Reset</source>
+		<target>リセット</target>
+	</text>
+	<text>
+		<source>Select Font</source>
+		<target>フォントの選択</target>
+	</text>
+	<text>
+		<source>Select Color</source>
+		<target>色の選択</target>
+	</text>
+	<text>
+		<source>Family:</source>
+		<target>ファミリー：</target>
+	</text>
+	<text>
+		<source>Style:</source>
+		<target>スタイル：</target>
+	</text>
+	<text>
+		<source>Size:</source>
+		<target>サイズ：</target>
+	</text>
+	<text>
+		<source>Choose the language of the user interface:</source>
+		<target>ユーザーインターフェイスの言語を選んでください：</target>
+	</text>
+	<text>
+		<source>Ln</source>
+		<target>行</target>
+	</text>
+	<text>
+		<source>Col</source>
+		<target>列</target>
+	</text>
+	<text>
+		<source>selected of</source>
+		<target>選択中／全</target>
+	</text>
+	<text>
+		<source>words</source>
+		<target>単語</target>
+	</text>
+	<text>
+		<source>characters</source>
+		<target>文字</target>
+	</text>
+	<text>
+		<source>Preferences will be in this language once FizzNib is started again</source>
+		<target>設定画面は、FizzNibを再起動するとこの言語で表示されます</target>
+	</text>
+	<text>
+		<source>Open PDFs with an external viewer: %?%</source>
+		<target>PDFを外部のプログラムで開く：%?%</target>
+	</text>
+	<text>
+		<source>Fit Width</source>
+		<target>幅に合わせる</target>
+	</text>
+	<text>
+		<source>This PDF has a password</source>
+		<target>このPDFにはパスワードが設定されています</target>
+	</text>
+	<text>
+		<source>Open a workspace: Ctrl+Shift+O</source>
+		<target>ワークスペースを開く：Ctrl+Shift+O</target>
+	</text>
+	<text>
+		<source>No documents</source>
+		<target>文書はありません</target>
+	</text>
+	<text>
+		<source>Nothing found</source>
+		<target>見つかりませんでした</target>
+	</text>
+	<text>
+		<source>No headings</source>
+		<target>見出しはありません</target>
+	</text>
+	<text>
+		<source>No links</source>
+		<target>リンクはありません</target>
+	</text>
+	<text>
+		<source>No citations</source>
+		<target>引用はありません</target>
+	</text>
+	<text>
+		<source>Nothing has happened yet.</source>
+		<target>まだ何も起きていません。</target>
+	</text>
+	<text>
+		<source>Exported {1}</source>
+		<target>エクスポートしました：{1}</target>
+	</text>
+	<text>
+		<source>The export failed.</source>
+		<target>エクスポートに失敗しました。</target>
+	</text>
+	<text>
+		<source>Back to work.</source>
+		<target>作業に戻りましょう。</target>
+	</text>
+	<text>
+		<source>Time for a break.</source>
+		<target>休憩の時間です。</target>
+	</text>
+	<text>
+		<source>Open File</source>
+		<target>ファイルを開く</target>
+	</text>
+	<text>
+		<source>Markdown Files</source>
+		<target>Markdownファイル</target>
+	</text>
+	<text>
+		<source>Open Bibliography</source>
+		<target>文献データを開く</target>
+	</text>
+	<text>
+		<source>BibTeX and CSL JSON Files</source>
+		<target>BibTeXとCSL JSONファイル</target>
+	</text>
+	<text>
+		<source>{1}: on</source>
+		<target>{1}：オン</target>
+	</text>
+	<text>
+		<source>{1}: off</source>
+		<target>{1}：オフ</target>
+	</text>
+	<text>
+		<source>Autocorrect</source>
+		<target>自動修正</target>
+	</text>
+	<text>
+		<source>Autosave</source>
+		<target>自動保存</target>
+	</text>
+	<text>
+		<source>Could not read {1}</source>
+		<target>{1} を読み込めませんでした</target>
+	</text>
+	<text>
+		<source>Not opened: {1}</source>
+		<target>開きませんでした：{1}</target>
+	</text>
+	<text>
+		<source>{1} was changed by another program: not autosaved</source>
+		<target>{1} はほかのプログラムによって変更されました：自動保存しませんでした</target>
+	</text>
+	<text>
+		<source>{1} has been changed by another program since it was opened here.</source>
+		<target>{1} は、ここで開いた後にほかのプログラムによって変更されました。</target>
+	</text>
+	<text>
+		<source>Not saved: {1}</source>
+		<target>保存されていません：{1}</target>
+	</text>
+	<text>
+		<source>it was changed by another program</source>
+		<target>ほかのプログラムによって変更されました</target>
+	</text>
+	<text>
+		<source>The document could not be saved ({1}).</source>
+		<target>文書を保存できませんでした（{1}）。</target>
+	</text>
+	<text>
+		<source>Your text is in {1}</source>
+		<target>テキストは {1} にあります</target>
+	</text>
+	<text>
+		<source>Your text should be in {1}</source>
+		<target>テキストは {1} にあるはずです</target>
+	</text>
+	<text>
+		<source>There is no document called {1}</source>
+		<target>{1} という名前の文書はありません</target>
+	</text>
+	<text>
+		<source>There is no document called {1}. Create it?</source>
+		<target>{1} という名前の文書はありません。作成しますか？</target>
+	</text>
+	<text>
+		<source>{1} already exists</source>
+		<target>{1} はすでに存在します</target>
+	</text>
+	<text>
+		<source>Not a document: {1}</source>
+		<target>文書ではありません：{1}</target>
+	</text>
+	<text>
+		<source>Not in the bibliography: {1}</source>
+		<target>文献データにありません：{1}</target>
+	</text>
+	<text>
+		<source>The bibliography has no PDF of {1}</source>
+		<target>文献データに {1} のPDFがありません</target>
+	</text>
+	<text>
+		<source>Search for words, "phrases" or #tags</source>
+		<target>単語、"語句"、#タグを検索</target>
+	</text>
+	<text>
+		<source>Searched for before</source>
+		<target>以前の検索</target>
+	</text>
+	<text>
+		<source>Only in {1} (click to search everywhere)</source>
+		<target>{1} のみ（クリックするとすべてを検索）</target>
+	</text>
+	<text>
+		<source>More documents match: narrow the search</source>
+		<target>ほかにも一致する文書があります：検索を絞り込んでください</target>
+	</text>
+	<text>
+		<source>(untitled)</source>
+		<target>（無題）</target>
+	</text>
+	<text>
+		<source>Links to</source>
+		<target>リンク先</target>
+	</text>
+	<text>
+		<source>Linked from</source>
+		<target>リンク元</target>
+	</text>
+	<text>
+		<source>Shares tags with</source>
+		<target>同じタグの文書</target>
+	</text>
+	<text>
+		<source>{1} (not found)</source>
+		<target>{1}（見つかりません）</target>
+	</text>
+	<text>
+		<source>Other files in the folder</source>
+		<target>フォルダー内のほかのファイル</target>
+	</text>
+	<text>
+		<source>{1} (not in the bibliography)</source>
+		<target>{1}（文献データにありません）</target>
+	</text>
+	<text>
+		<source>Insert a citation</source>
+		<target>引用を挿入</target>
+	</text>
+	<text>
+		<source>{1}% of {2}</source>
+		<target>{2} の {1}%</target>
+	</text>
+	<text>
+		<source>Work</source>
+		<target>作業</target>
+	</text>
+	<text>
+		<source>Break</source>
+		<target>休憩</target>
+	</text>
+	<text>
+		<source>Not found: {1}</source>
+		<target>見つかりません：{1}</target>
+	</text>
+	<text>
+		<source>A file can't be called {1}</source>
+		<target>{1} というファイル名は使えません</target>
+	</text>
+	<text>
+		<source>Move {1} to the trash?</source>
+		<target>{1} をごみ箱に移動しますか？</target>
+	</text>
+	<text>
+		<source>A folder can't be called {1}</source>
+		<target>{1} というフォルダー名は使えません</target>
+	</text>
+	<text>
+		<source>Documents to change: {1}. Change them?</source>
+		<target>変更する文書：{1}。変更しますか？</target>
+	</text>
+	<text>
+		<source>Words written today: {1}</source>
+		<target>今日書いた単語数：{1}</target>
+	</text>
+	<text>
+		<source>Words on an average day: {1}</source>
+		<target>1日の平均単語数：{1}</target>
+	</text>
+	<text>
+		<source>Documents: {1}</source>
+		<target>文書：{1}</target>
+	</text>
+	<text>
+		<source>Words: {1}</source>
+		<target>単語：{1}</target>
+	</text>
+	<text>
+		<source>Characters: {1}</source>
+		<target>文字：{1}</target>
+	</text>
+	<text>
+		<source>Tags: {1}</source>
+		<target>タグ：{1}</target>
+	</text>
+	<text>
+		<source>Open Dictionary</source>
+		<target>辞書を開く</target>
+	</text>
+	<text>
+		<source>Hunspell Dictionaries</source>
+		<target>Hunspell辞書</target>
+	</text>
+	<text>
+		<source>The document couldn't be printed.</source>
+		<target>文書を印刷できませんでした。</target>
+	</text>
+	<text>
+		<source>Printed</source>
+		<target>印刷しました</target>
+	</text>
+	<text>
+		<source>Saved {1}</source>
+		<target>保存しました：{1}</target>
+	</text>
+	<text>
+		<source>Readability</source>
+		<target>読みやすさ</target>
+	</text>
+	<text>
+		<source>Typewriter mode</source>
+		<target>タイプライターモード</target>
+	</text>
+	<text>
+		<source>Spaces and tabs</source>
+		<target>スペースとタブ</target>
+	</text>
+	<text>
+		<source>Previews in the text</source>
+		<target>本文中のプレビュー</target>
+	</text>
+	<text>
+		<source>Formatting toolbar</source>
+		<target>書式ツールバー</target>
+	</text>
+	<text>
+		<source>Toolbar</source>
+		<target>ツールバー</target>
+	</text>
+	<text>
+		<source>changed</source>
+		<target>変更済み</target>
+	</text>
+	<text>
+		<source>The keys, such as Ctrl+Shift+K or F9; "none" for no shortcut, or "standard" for {1}</source>
+		<target>キー（例：Ctrl+Shift+K、F9）。"none" でショートカットなし、"standard" で {1}</target>
+	</text>
+	<text>
+		<source>There are no such keys as {1}</source>
+		<target>{1} というキーはありません</target>
+	</text>
+	<text>
+		<source>{1} is for {2}. Use it for {3} instead?</source>
+		<target>{1} は「{2}」に使われています。代わりに「{3}」に使いますか？</target>
+	</text>
+	<text>
+		<source>(Forget all of these)</source>
+		<target>（これらの履歴をすべて消去）</target>
+	</text>
+	<text>
+		<source>It can't be called {1}</source>
+		<target>{1} という名前は使えません</target>
+	</text>
+	<text>
+		<source>Delete {1}?</source>
+		<target>{1} を削除しますか？</target>
+	</text>
+	<text>
+		<source>Insert Image</source>
+		<target>画像を挿入</target>
+	</text>
+	<text>
+		<source>Images</source>
+		<target>画像</target>
+	</text>
+	<text>
+		<source>Replace everything that "{1}" finds with ("nothing" to delete it):</source>
+		<target>"{1}" で見つかったものをすべて置換する文字列（"nothing" で削除）：</target>
+	</text>
+	<text>
+		<source>Places to replace: {1}, in documents: {2}. Replace them?</source>
+		<target>置換する箇所：{1}、文書：{2}。置換しますか？</target>
+	</text>
+	<text>
+		<source>Places replaced: {1}, in documents: {2}</source>
+		<target>置換した箇所：{1}、文書：{2}</target>
+	</text>
+	<text>
+		<source>{1}: finished</source>
+		<target>{1}：完了</target>
+	</text>
+	<text>
+		<source>{1}: failed</source>
+		<target>{1}：失敗</target>
+	</text>
+	<text>
+		<source>What is it called?</source>
+		<target>名前は何にしますか？</target>
+	</text>
+	<text>
+		<source>Version {1}</source>
+		<target>バージョン {1}</target>
+	</text>
+	<text>
+		<source>A Markdown workbench, inspired by Zettlr (zettlr.com).</source>
+		<target>Zettlr (zettlr.com) に着想を得たMarkdown作業環境です。</target>
+	</text>
+	<text>
+		<source>Free software: GNU GPL version 3 or later.</source>
+		<target>フリーソフトウェア：GNU GPL バージョン3以降。</target>
+	</text>
+	<text>
+		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNibは独立したプロジェクトで、Zettlrの作者が制作または推奨するものではありません。</target>
+	</text>
+	<text>
+		<source>Couldn't find out whether there's a new version.</source>
+		<target>新しいバージョンがあるかどうかを確認できませんでした。</target>
+	</text>
+	<text>
+		<source>FizzNib {1} is available. You have {2}.</source>
+		<target>FizzNib {1} が利用できます。お使いのバージョンは {2} です。</target>
+	</text>
+	<text>
+		<source>The grammar couldn't be checked.</source>
+		<target>文法をチェックできませんでした。</target>
+	</text>
+	<text>
+		<source>FizzNib can't open {1}</source>
+		<target>FizzNibは {1} を開けません</target>
+	</text>
+	<text>
+		<source>Open .md files</source>
+		<target>.mdファイルを開く</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose FizzNib for .md files.</source>
+		<target>Windowsでは、この変更はご自身で行う必要があります。次に開く設定で、.mdファイルにFizzNibを選んでください。</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose another app for .md files.</source>
+		<target>Windowsでは、この変更はご自身で行う必要があります。次に開く設定で、.mdファイルに別のアプリを選んでください。</target>
+	</text>
+	<text>
+		<source>YAML can't be indented with tabs</source>
+		<target>YAMLはタブで字下げできません</target>
+	</text>
+	<text>
+		<source>This isn't a setting: there is no colon</source>
+		<target>これは設定ではありません：コロンがありません</target>
+	</text>
+	<text>
+		<source>There must be a space after the colon</source>
+		<target>コロンの後にはスペースが必要です</target>
+	</text>
+	<text>
+		<source>This has been set already</source>
+		<target>これはすでに設定されています</target>
+	</text>
+	<text>
+		<source>This quote isn't closed</source>
+		<target>この引用符は閉じられていません</target>
+	</text>
+	<text>
+		<source>This list isn't closed</source>
+		<target>このリストは閉じられていません</target>
+	</text>
+	<text>
+		<source>The front matter isn't closed: it ends with --- or ...</source>
+		<target>メタデータが閉じられていません：--- または ... で終わります</target>
+	</text>
+	<text>
+		<source>More than one empty line</source>
+		<target>空行が2行以上あります</target>
+	</text>
+	<text>
+		<source>Spaces at the end of the line (two make a line break)</source>
+		<target>行末にスペースがあります（2つで改行になります）</target>
+	</text>
+	<text>
+		<source>A heading needs a space after its #s</source>
+		<target>見出しの # の後にはスペースが必要です</target>
+	</text>
+	<text>
+		<source>This link leads nowhere</source>
+		<target>このリンクにはリンク先がありません</target>
+	</text>
+	<text>
+		<source>This image has no description</source>
+		<target>この画像には説明がありません</target>
+	</text>
+	<text>
+		<source>This code block isn't closed</source>
+		<target>このコードブロックは閉じられていません</target>
+	</text>
+	<text>
+		<source>There is no footnote {1}</source>
+		<target>脚注 {1} はありません</target>
+	</text>
+	<text>
+		<source>There is already a footnote {1}</source>
+		<target>脚注 {1} はすでにあります</target>
+	</text>
+	<text>
+		<source>This document's other lists use {1}</source>
+		<target>この文書のほかのリストでは {1} を使っています</target>
+	</text>
+	<text>
+		<source>This heading is {1} levels below the one before</source>
+		<target>この見出しは前の見出しより {1} レベル下です</target>
+	</text>
+	<text>
+		<source>&amp;Undo Replace in Results</source>
+		<target>検索結果の置換を元に戻す(&amp;U)</target>
+	</text>
+	<text>
+		<source>Go &gt; Undo Replace in Results can undo this until FizzNib is closed.</source>
+		<target>FizzNibを終了するまでは、「移動 &gt; 検索結果の置換を元に戻す」で元に戻せます。</target>
+	</text>
+	<text>
+		<source>Documents put back as they were: {1}</source>
+		<target>元に戻した文書：{1}</target>
+	</text>
+	<text>
+		<source>Not put back, as they have been changed since:</source>
+		<target>その後に変更されたため、元に戻しませんでした：</target>
+	</text>
+	<text>
+		<source>Replaced: {1}</source>
+		<target>置換しました：{1}</target>
+	</text>
+	<text>
+		<source>Found: {1}</source>
+		<target>見つかりました：{1}</target>
+	</text>
+</xneol>

@@ -118,6 +118,29 @@ namespace fizznib
         return true;
     }
 
+    bool editor::reload()
+    {
+        finish_loading();
+        std::error_code ec;
+        auto const modified = fs::last_write_time(iPath, ec);
+        auto const contents = read_file(iPath);
+        if (!contents) return false;
+        auto const now = normalized(*contents, iCrLf);
+        // only what's different is replaced
+        auto const limit = std::min(now.size(), iText.size());
+        std::size_t head = 0, tail = 0;
+        while (head < limit && now[head] == iText[head]) ++head;
+        while (tail < limit - head && now[now.size() - 1 - tail] == iText[iText.size() - 1 - tail]) ++tail;
+        if (now != iText)
+        {
+            auto const at = std::min(selected().first, now.size());
+            apply({ head, iText.size() - tail, now.substr(head, now.size() - tail - head), { at, at } });
+        }
+        iModified = modified;
+        iSavedText = iText;
+        return true;
+    }
+
     void editor::save_copy(fs::path const& aPath) const
     {
         auto contents = to_utf8(iText);
@@ -1010,6 +1033,17 @@ namespace fizznib
                     return true;
                 }
         return ng::text_edit::key_pressed(aScanCode, aKeyCode, aKeyModifier);
+    }
+
+    void editor::mouse_button_double_clicked(ng::mouse_button aButton, ng::point const& aPosition, ng::key_modifier aKeyModifier)
+    {
+        // (not the text under the tools: the first click has done what the tool does)
+        if (iTools && tools_area().contains(aPosition))
+        {
+            iToolPressed = true;
+            return;
+        }
+        ng::text_edit::mouse_button_double_clicked(aButton, aPosition, aKeyModifier);
     }
 
     void editor::mouse_button_released(ng::mouse_button aButton, ng::point const& aPosition)

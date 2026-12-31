@@ -6,9 +6,18 @@
             fizznib-icon.svg
             fizznib-logo.svg
             fizznib-logo-dark.svg
+            translations/FizzNib.da.xneol
             translations/FizzNib.de.xneol
             translations/FizzNib.es.xneol
+            translations/FizzNib.fi.xneol
             translations/FizzNib.fr.xneol
+            translations/FizzNib.ja.xneol
+            translations/FizzNib.nb.xneol
+            translations/FizzNib.pl.xneol
+            translations/FizzNib.pt.xneol
+            translations/FizzNib.sv.xneol
+            translations/FizzNib.uk.xneol
+            translations/FizzNib.zh-CN.xneol
         ]
     }
 }

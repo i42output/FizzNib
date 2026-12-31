@@ -1,0 +1,2076 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xneol xmlns="https://neogfx.org/xneol" version="1.0"
+	srcLang="en-GB" trgLang="sv">
+	<text>
+		<source>Files</source>
+		<target>Filer</target>
+	</text>
+	<text>
+		<source>Search</source>
+		<target>Sök</target>
+	</text>
+	<text>
+		<source>Tags</source>
+		<target>Taggar</target>
+	</text>
+	<text>
+		<source>Contents</source>
+		<target>Innehåll</target>
+	</text>
+	<text>
+		<source>Links</source>
+		<target>Länkar</target>
+	</text>
+	<text>
+		<source>References</source>
+		<target>Referenser</target>
+	</text>
+	<text>
+		<source>&amp;File</source>
+		<target>&amp;Arkiv</target>
+	</text>
+	<text>
+		<source>&amp;New Note</source>
+		<target>Ny ante&amp;ckning</target>
+	</text>
+	<text>
+		<source>&amp;Open File...</source>
+		<target>Öppna &amp;fil...</target>
+	</text>
+	<text>
+		<source>New Note from Tem&amp;plate...</source>
+		<target>Ny &amp;anteckning från mall...</target>
+	</text>
+	<text>
+		<source>Open &amp;Recent...</source>
+		<target>Öppna &amp;senaste...</target>
+	</text>
+	<text>
+		<source>Open &amp;Workspace...</source>
+		<target>Ö&amp;ppna arbetsyta...</target>
+	</text>
+	<text>
+		<source>Open Workspace</source>
+		<target>Öppna arbetsyta</target>
+	</text>
+	<text>
+		<source>Close Wor&amp;kspace</source>
+		<target>S&amp;täng arbetsyta</target>
+	</text>
+	<text>
+		<source>&amp;Save</source>
+		<target>Spa&amp;ra</target>
+	</text>
+	<text>
+		<source>Save A&amp;ll</source>
+		<target>Spara a&amp;lla</target>
+	</text>
+	<text>
+		<source>&amp;Close Tab</source>
+		<target>St&amp;äng flik</target>
+	</text>
+	<text>
+		<source>&amp;Export</source>
+		<target>&amp;Exportera</target>
+	</text>
+	<text>
+		<source>With Profile...</source>
+		<target>Med profil...</target>
+	</text>
+	<text>
+		<source>&amp;Import...</source>
+		<target>&amp;Importera...</target>
+	</text>
+	<text>
+		<source>Import Te&amp;xtbundle...</source>
+		<target>Importera Te&amp;xtbundle...</target>
+	</text>
+	<text>
+		<source>&amp;Print...</source>
+		<target>Skriv &amp;ut...</target>
+	</text>
+	<text>
+		<source>Open &amp;Bibliography...</source>
+		<target>&amp;Öppna litteraturlista...</target>
+	</text>
+	<text>
+		<source>Rena&amp;me...</source>
+		<target>&amp;Byt namn...</target>
+	</text>
+	<text>
+		<source>Mo&amp;ve to Folder...</source>
+		<target>Fl&amp;ytta till mapp...</target>
+	</text>
+	<text>
+		<source>D&amp;uplicate</source>
+		<target>&amp;Duplicera</target>
+	</text>
+	<text>
+		<source>Move to T&amp;rash</source>
+		<target>Flytta till pappers&amp;korgen</target>
+	</text>
+	<text>
+		<source>New &amp;Folder...</source>
+		<target>Ny &amp;mapp...</target>
+	</text>
+	<text>
+		<source>Pro&amp;ject</source>
+		<target>Pr&amp;ojekt</target>
+	</text>
+	<text>
+		<source>Edit Project...</source>
+		<target>Redigera projekt...</target>
+	</text>
+	<text>
+		<source>Export Project...</source>
+		<target>Exportera projekt...</target>
+	</text>
+	<text>
+		<source>Ne&amp;w Window</source>
+		<target>&amp;Nytt fönster</target>
+	</text>
+	<text>
+		<source>Close W&amp;indow</source>
+		<target>Stän&amp;g fönster</target>
+	</text>
+	<text>
+		<source>E&amp;xit</source>
+		<target>A&amp;vsluta</target>
+	</text>
+	<text>
+		<source>&amp;Go</source>
+		<target>&amp;Gå till</target>
+	</text>
+	<text>
+		<source>&amp;Find in Document</source>
+		<target>&amp;Sök i dokumentet</target>
+	</text>
+	<text>
+		<source>Find &amp;Next</source>
+		<target>Sök &amp;nästa</target>
+	</text>
+	<text>
+		<source>Find &amp;Previous</source>
+		<target>Sök &amp;föregående</target>
+	</text>
+	<text>
+		<source>Search &amp;Workspace</source>
+		<target>Sök &amp;i arbetsytan</target>
+	</text>
+	<text>
+		<source>Search This &amp;Folder</source>
+		<target>Sök i &amp;den här mappen</target>
+	</text>
+	<text>
+		<source>&amp;Replace in Results...</source>
+		<target>&amp;Ersätt i resultaten...</target>
+	</text>
+	<text>
+		<source>F&amp;ilter Files</source>
+		<target>Fi&amp;ltrera filer</target>
+	</text>
+	<text>
+		<source>&amp;Links between Documents...</source>
+		<target>Länkar &amp;mellan dokument...</target>
+	</text>
+	<text>
+		<source>&amp;Command...</source>
+		<target>&amp;Kommando...</target>
+	</text>
+	<text>
+		<source>Next Tab</source>
+		<target>Nästa flik</target>
+	</text>
+	<text>
+		<source>Previous Tab</source>
+		<target>Föregående flik</target>
+	</text>
+	<text>
+		<source>F&amp;ormat</source>
+		<target>&amp;Format</target>
+	</text>
+	<text>
+		<source>&amp;Bold</source>
+		<target>&amp;Fet</target>
+	</text>
+	<text>
+		<source>&amp;Italic</source>
+		<target>&amp;Kursiv</target>
+	</text>
+	<text>
+		<source>&amp;Code</source>
+		<target>K&amp;od</target>
+	</text>
+	<text>
+		<source>&amp;Highlight</source>
+		<target>&amp;Markering</target>
+	</text>
+	<text>
+		<source>&amp;Strikethrough</source>
+		<target>&amp;Genomstruken</target>
+	</text>
+	<text>
+		<source>H&amp;eading</source>
+		<target>&amp;Rubrik</target>
+	</text>
+	<text>
+		<source>None</source>
+		<target>Ingen</target>
+	</text>
+	<text>
+		<source>Heading 1</source>
+		<target>Rubrik 1</target>
+	</text>
+	<text>
+		<source>Heading 2</source>
+		<target>Rubrik 2</target>
+	</text>
+	<text>
+		<source>Heading 3</source>
+		<target>Rubrik 3</target>
+	</text>
+	<text>
+		<source>Heading 4</source>
+		<target>Rubrik 4</target>
+	</text>
+	<text>
+		<source>Heading 5</source>
+		<target>Rubrik 5</target>
+	</text>
+	<text>
+		<source>Heading 6</source>
+		<target>Rubrik 6</target>
+	</text>
+	<text>
+		<source>Bulleted &amp;List</source>
+		<target>&amp;Punktlista</target>
+	</text>
+	<text>
+		<source>&amp;Task List</source>
+		<target>&amp;Uppgiftslista</target>
+	</text>
+	<text>
+		<source>Block &amp;Quote</source>
+		<target>&amp;Blockcitat</target>
+	</text>
+	<text>
+		<source>Lin&amp;k</source>
+		<target>&amp;Länk</target>
+	</text>
+	<text>
+		<source>Ima&amp;ge...</source>
+		<target>B&amp;ild...</target>
+	</text>
+	<text>
+		<source>Foot&amp;note</source>
+		<target>Fo&amp;tnot</target>
+	</text>
+	<text>
+		<source>Insert I&amp;D</source>
+		<target>I&amp;nfoga ID</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Up</source>
+		<target>Flytta &amp;avsnitt upp</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Down</source>
+		<target>Fl&amp;ytta avsnitt ned</target>
+	</text>
+	<text>
+		<source>&amp;Table</source>
+		<target>&amp;Tabell</target>
+	</text>
+	<text>
+		<source>&amp;Insert Table</source>
+		<target>&amp;Infoga tabell</target>
+	</text>
+	<text>
+		<source>&amp;Tidy</source>
+		<target>&amp;Snygga till</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Above</source>
+		<target>Infoga &amp;rad ovanför</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Below</source>
+		<target>Infoga rad &amp;nedanför</target>
+	</text>
+	<text>
+		<source>&amp;Delete Row</source>
+		<target>&amp;Ta bort rad</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Left</source>
+		<target>Infoga &amp;kolumn till vänster</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Right</source>
+		<target>Infoga kolumn till &amp;höger</target>
+	</text>
+	<text>
+		<source>Delete &amp;Column</source>
+		<target>Ta &amp;bort kolumn</target>
+	</text>
+	<text>
+		<source>Align Left</source>
+		<target>Vänsterjustera</target>
+	</text>
+	<text>
+		<source>Align Centre</source>
+		<target>Centrera</target>
+	</text>
+	<text>
+		<source>Align Right</source>
+		<target>Högerjustera</target>
+	</text>
+	<text>
+		<source>T&amp;ools</source>
+		<target>&amp;Verktyg</target>
+	</text>
+	<text>
+		<source>&amp;Transform</source>
+		<target>&amp;Omvandla</target>
+	</text>
+	<text>
+		<source>Title Case</source>
+		<target>Stor Begynnelsebokstav</target>
+	</text>
+	<text>
+		<source>Sentence case</source>
+		<target>Som i en mening</target>
+	</text>
+	<text>
+		<source>Remove Line Breaks</source>
+		<target>Ta bort radbrytningar</target>
+	</text>
+	<text>
+		<source>Remove Repeated Spaces</source>
+		<target>Ta bort upprepade blanksteg</target>
+	</text>
+	<text>
+		<source>Straighten Quotes</source>
+		<target>Gör citattecken raka</target>
+	</text>
+	<text>
+		<source>Curl Quotes</source>
+		<target>Gör citattecken typografiska</target>
+	</text>
+	<text>
+		<source>Double to Single Quotes</source>
+		<target>Dubbla till enkla citattecken</target>
+	</text>
+	<text>
+		<source>Single to Double Quotes</source>
+		<target>Enkla till dubbla citattecken</target>
+	</text>
+	<text>
+		<source>Quotes to Italics</source>
+		<target>Citattecken till kursiv</target>
+	</text>
+	<text>
+		<source>Italics to Quotes</source>
+		<target>Kursiv till citattecken</target>
+	</text>
+	<text>
+		<source>Add Spaces Around Em Dashes</source>
+		<target>Lägg till blanksteg runt långa tankstreck</target>
+	</text>
+	<text>
+		<source>Remove Spaces Around Em Dashes</source>
+		<target>Ta bort blanksteg runt långa tankstreck</target>
+	</text>
+	<text>
+		<source>Remove Invisible Characters</source>
+		<target>Ta bort osynliga tecken</target>
+	</text>
+	<text>
+		<source>Pre&amp;ferences...</source>
+		<target>&amp;Inställningar...</target>
+	</text>
+	<text>
+		<source>Preferences</source>
+		<target>Inställningar</target>
+	</text>
+	<text>
+		<source>Shortc&amp;uts...</source>
+		<target>&amp;Kortkommandon...</target>
+	</text>
+	<text>
+		<source>Te&amp;mplates, Snippets, Profiles and Commands...</source>
+		<target>&amp;Mallar, textsnuttar, profiler och kommandon...</target>
+	</text>
+	<text>
+		<source>R&amp;un a Command on This Document...</source>
+		<target>Kör &amp;ett kommando på det här dokumentet...</target>
+	</text>
+	<text>
+		<source>Formatted &amp;References</source>
+		<target>&amp;Formaterade referenser</target>
+	</text>
+	<text>
+		<source>&amp;Complete</source>
+		<target>Kom&amp;plettera</target>
+	</text>
+	<text>
+		<source>Rename Ta&amp;g...</source>
+		<target>&amp;Byt namn på tagg...</target>
+	</text>
+	<text>
+		<source>Open &amp;Dictionary...</source>
+		<target>&amp;Öppna ordlista...</target>
+	</text>
+	<text>
+		<source>Check &amp;Spelling On/Off</source>
+		<target>Stav&amp;ningskontroll på/av</target>
+	</text>
+	<text>
+		<source>&amp;Add Word to Dictionary</source>
+		<target>&amp;Lägg till ord i ordlistan</target>
+	</text>
+	<text>
+		<source>&amp;Look for Problems...</source>
+		<target>Le&amp;ta efter problem...</target>
+	</text>
+	<text>
+		<source>Check Gramma&amp;r...</source>
+		<target>Kontrollera &amp;grammatik...</target>
+	</text>
+	<text>
+		<source>Show &amp;Problems On/Off</source>
+		<target>&amp;Visa problem på/av</target>
+	</text>
+	<text>
+		<source>Readabilit&amp;y On/Off</source>
+		<target>Läsbarhet på/&amp;av</target>
+	</text>
+	<text>
+		<source>Auto&amp;correct On/Off</source>
+		<target>A&amp;utokorrigering på/av</target>
+	</text>
+	<text>
+		<source>Writing Tar&amp;get...</source>
+		<target>Sk&amp;rivmål...</target>
+	</text>
+	<text>
+		<source>S&amp;tatistics</source>
+		<target>&amp;Statistik</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Start/Stop</source>
+		<target>Pomo&amp;doro starta/stoppa</target>
+	</text>
+	<text>
+		<source>&amp;View</source>
+		<target>V&amp;isa</target>
+	</text>
+	<text>
+		<source>&amp;Rendered View</source>
+		<target>Färdi&amp;g vy</target>
+	</text>
+	<text>
+		<source>Rendered View St&amp;yle...</source>
+		<target>Den färdiga vyns &amp;stil...</target>
+	</text>
+	<text>
+		<source>&amp;Split</source>
+		<target>D&amp;ela</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane on the &amp;Right</source>
+		<target>Flytta fliken till ny ruta till &amp;höger</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane &amp;Below</source>
+		<target>Flytta fliken &amp;till ny ruta nedanför</target>
+	</text>
+	<text>
+		<source>Move Tab to Ne&amp;xt Pane</source>
+		<target>Flytta fli&amp;ken till nästa ruta</target>
+	</text>
+	<text>
+		<source>Move Tab to New &amp;Window</source>
+		<target>Fl&amp;ytta fliken till nytt fönster</target>
+	</text>
+	<text>
+		<source>Fold &amp;Section</source>
+		<target>Fäll ihop &amp;avsnitt</target>
+	</text>
+	<text>
+		<source>U&amp;nfold Section</source>
+		<target>&amp;Fäll ut avsnitt</target>
+	</text>
+	<text>
+		<source>Fold &amp;All Sections</source>
+		<target>F&amp;äll ihop alla avsnitt</target>
+	</text>
+	<text>
+		<source>Unfold All Sec&amp;tions</source>
+		<target>Fä&amp;ll ut alla avsnitt</target>
+	</text>
+	<text>
+		<source>&amp;Zoom In</source>
+		<target>&amp;Zooma in</target>
+	</text>
+	<text>
+		<source>Zoom &amp;Out</source>
+		<target>Z&amp;ooma ut</target>
+	</text>
+	<text>
+		<source>Act&amp;ual Size</source>
+		<target>Ve&amp;rklig storlek</target>
+	</text>
+	<text>
+		<source>&amp;Dark Mode</source>
+		<target>M&amp;örkt läge</target>
+	</text>
+	<text>
+		<source>&amp;Line Numbers</source>
+		<target>Rad&amp;nummer</target>
+	</text>
+	<text>
+		<source>Fo&amp;cus on Paragraph</source>
+		<target>Fokus &amp;på stycke</target>
+	</text>
+	<text>
+		<source>T&amp;ypewriter Mode</source>
+		<target>Skriv&amp;maskinsläge</target>
+	</text>
+	<text>
+		<source>Spaces and Ta&amp;bs</source>
+		<target>&amp;Blanksteg och tabbar</target>
+	</text>
+	<text>
+		<source>Previe&amp;ws in the Text</source>
+		<target>Förhandsvisning i te&amp;xten</target>
+	</text>
+	<text>
+		<source>Formatting Toolbar for Selections</source>
+		<target>Formateringsfält vid markeringar</target>
+	</text>
+	<text>
+		<source>Tool&amp;bar</source>
+		<target>&amp;Verktygsfält</target>
+	</text>
+	<text>
+		<source>Distraction-&amp;Free</source>
+		<target>&amp;Utan distraktioner</target>
+	</text>
+	<text>
+		<source>&amp;Files Panel</source>
+		<target>F&amp;ilpanel</target>
+	</text>
+	<text>
+		<source>&amp;Document Panel</source>
+		<target>&amp;Dokumentpanel</target>
+	</text>
+	<text>
+		<source>&amp;Autosave On/Off</source>
+		<target>Spara automatiskt p&amp;å/av</target>
+	</text>
+	<text>
+		<source>&amp;Help</source>
+		<target>&amp;Hjälp</target>
+	</text>
+	<text>
+		<source>&amp;Welcome...</source>
+		<target>&amp;Välkommen...</target>
+	</text>
+	<text>
+		<source>Look for a &amp;New Version...</source>
+		<target>&amp;Leta efter en ny version...</target>
+	</text>
+	<text>
+		<source>La&amp;nguage...</source>
+		<target>&amp;Språk...</target>
+	</text>
+	<text>
+		<source>Language</source>
+		<target>Språk</target>
+	</text>
+	<text>
+		<source>&amp;Log...</source>
+		<target>L&amp;ogg...</target>
+	</text>
+	<text>
+		<source>Log</source>
+		<target>Logg</target>
+	</text>
+	<text>
+		<source>&amp;About FizzNib</source>
+		<target>Om &amp;FizzNib</target>
+	</text>
+	<text>
+		<source>About FizzNib</source>
+		<target>Om FizzNib</target>
+	</text>
+	<text>
+		<source>Save</source>
+		<target>Spara</target>
+	</text>
+	<text>
+		<source>Replace the other program's changes with yours?</source>
+		<target>Ska det andra programmets ändringar ersättas med dina?</target>
+	</text>
+	<text>
+		<source>Folder for the New Note</source>
+		<target>Mapp för den nya anteckningen</target>
+	</text>
+	<text>
+		<source>New Note</source>
+		<target>Ny anteckning</target>
+	</text>
+	<text>
+		<source>An export is still running</source>
+		<target>En export pågår fortfarande</target>
+	</text>
+	<text>
+		<source>A document can't be exported over itself.</source>
+		<target>Ett dokument kan inte exporteras över sig självt.</target>
+	</text>
+	<text>
+		<source>Exporting...</source>
+		<target>Exporterar...</target>
+	</text>
+	<text>
+		<source>Nothing to complete</source>
+		<target>Inget att komplettera</target>
+	</text>
+	<text>
+		<source>Rename</source>
+		<target>Byt namn</target>
+	</text>
+	<text>
+		<source>New name</source>
+		<target>Nytt namn</target>
+	</text>
+	<text>
+		<source>Move to Folder</source>
+		<target>Flytta till mapp</target>
+	</text>
+	<text>
+		<source>Move to Trash</source>
+		<target>Flytta till papperskorgen</target>
+	</text>
+	<text>
+		<source>New Folder</source>
+		<target>Ny mapp</target>
+	</text>
+	<text>
+		<source>Name</source>
+		<target>Namn</target>
+	</text>
+	<text>
+		<source>Rename Tag</source>
+		<target>Byt namn på tagg</target>
+	</text>
+	<text>
+		<source>Tag to rename</source>
+		<target>Tagg att byta namn på</target>
+	</text>
+	<text>
+		<source>A tag can't have spaces, commas, quotes or brackets in it.</source>
+		<target>En tagg kan inte innehålla blanksteg, kommatecken, citattecken eller parenteser.</target>
+	</text>
+	<text>
+		<source>No document has that tag</source>
+		<target>Inget dokument har den taggen</target>
+	</text>
+	<text>
+		<source>This document isn't in a project.</source>
+		<target>Det här dokumentet ingår inte i något projekt.</target>
+	</text>
+	<text>
+		<source>A project can't be exported over one of its documents.</source>
+		<target>Ett projekt kan inte exporteras över ett av sina dokument.</target>
+	</text>
+	<text>
+		<source>Writing Target</source>
+		<target>Skrivmål</target>
+	</text>
+	<text>
+		<source>Words (0: none)</source>
+		<target>Ord (0: inget)</target>
+	</text>
+	<text>
+		<source>That isn't a number of words.</source>
+		<target>Det är inte ett antal ord.</target>
+	</text>
+	<text>
+		<source>Statistics</source>
+		<target>Statistik</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the imported files to go in.</source>
+		<target>Öppna först en arbetsyta som de importerade filerna kan läggas i.</target>
+	</text>
+	<text>
+		<source>An export or import is still running</source>
+		<target>En export eller import pågår fortfarande</target>
+	</text>
+	<text>
+		<source>Rendered View Style</source>
+		<target>Den färdiga vyns stil</target>
+	</text>
+	<text>
+		<source>Nothing like that</source>
+		<target>Inget som liknar det</target>
+	</text>
+	<text>
+		<source>Commands</source>
+		<target>Kommandon</target>
+	</text>
+	<text>
+		<source>Shortcuts</source>
+		<target>Kortkommandon</target>
+	</text>
+	<text>
+		<source>Shortcut</source>
+		<target>Kortkommando</target>
+	</text>
+	<text>
+		<source>Choose a command to change its shortcut</source>
+		<target>Välj ett kommando för att ändra dess kortkommando</target>
+	</text>
+	<text>
+		<source>No documents have been opened yet</source>
+		<target>Inga dokument har öppnats än</target>
+	</text>
+	<text>
+		<source>Recent Documents</source>
+		<target>Senaste dokument</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the note to go in.</source>
+		<target>Öppna först en arbetsyta som anteckningen kan läggas i.</target>
+	</text>
+	<text>
+		<source>Templates</source>
+		<target>Mallar</target>
+	</text>
+	<text>
+		<source>There are no templates yet. Make one?</source>
+		<target>Det finns inga mallar än. Vill du skapa en?</target>
+	</text>
+	<text>
+		<source>New Note from Template</source>
+		<target>Ny anteckning från mall</target>
+	</text>
+	<text>
+		<source>Templates, Snippets, Profiles and Commands</source>
+		<target>Mallar, textsnuttar, profiler och kommandon</target>
+	</text>
+	<text>
+		<source>New...</source>
+		<target>Ny...</target>
+	</text>
+	<text>
+		<source>Delete</source>
+		<target>Ta bort</target>
+	</text>
+	<text>
+		<source>New</source>
+		<target>Ny</target>
+	</text>
+	<text>
+		<source>Paste Image</source>
+		<target>Klistra in bild</target>
+	</text>
+	<text>
+		<source>What is the picture called?</source>
+		<target>Vad heter bilden?</target>
+	</text>
+	<text>
+		<source>Icon</source>
+		<target>Ikon</target>
+	</text>
+	<text>
+		<source>Sort by</source>
+		<target>Sortera efter</target>
+	</text>
+	<text>
+		<source>Colour</source>
+		<target>Färg</target>
+	</text>
+	<text>
+		<source>Search for what to replace first</source>
+		<target>Sök först efter det som ska ersättas</target>
+	</text>
+	<text>
+		<source>Replace in Results</source>
+		<target>Ersätt i resultaten</target>
+	</text>
+	<text>
+		<source>Nothing to replace</source>
+		<target>Inget att ersätta</target>
+	</text>
+	<text>
+		<source>There are no documents to show</source>
+		<target>Det finns inga dokument att visa</target>
+	</text>
+	<text>
+		<source>Links between Documents</source>
+		<target>Länkar mellan dokument</target>
+	</text>
+	<text>
+		<source>Click a document to open it. Drag to move, and use the wheel to zoom.</source>
+		<target>Klicka på ett dokument för att öppna det. Dra för att flytta och använd hjulet för att zooma.</target>
+	</text>
+	<text>
+		<source>No mistakes found in the Markdown</source>
+		<target>Inga fel hittades i Markdown-texten</target>
+	</text>
+	<text>
+		<source>Problems</source>
+		<target>Problem</target>
+	</text>
+	<text>
+		<source>A command is still running</source>
+		<target>Ett kommando körs fortfarande</target>
+	</text>
+	<text>
+		<source>There are no commands of yours yet. Make one?</source>
+		<target>Du har inga kommandon än. Vill du skapa ett?</target>
+	</text>
+	<text>
+		<source>Run a Command on This Document</source>
+		<target>Kör ett kommando på det här dokumentet</target>
+	</text>
+	<text>
+		<source>There's nothing in that command.</source>
+		<target>Det finns inget i det kommandot.</target>
+	</text>
+	<text>
+		<source>Export Profiles</source>
+		<target>Exportprofiler</target>
+	</text>
+	<text>
+		<source>There are no export profiles yet. Make one?</source>
+		<target>Det finns inga exportprofiler än. Vill du skapa en?</target>
+	</text>
+	<text>
+		<source>Export with Profile</source>
+		<target>Exportera med profil</target>
+	</text>
+	<text>
+		<source>Import</source>
+		<target>Importera</target>
+	</text>
+	<text>
+		<source>Import a Textbundle</source>
+		<target>Importera en Textbundle</target>
+	</text>
+	<text>
+		<source>This document cites nothing</source>
+		<target>Det här dokumentet citerar inget</target>
+	</text>
+	<text>
+		<source>Choose a bibliography first: File &gt; Open Bibliography.</source>
+		<target>Välj först en litteraturlista: Arkiv &gt; Öppna litteraturlista.</target>
+	</text>
+	<text>
+		<source>None of this document's citations are in the bibliography</source>
+		<target>Ingen av dokumentets hänvisningar finns i litteraturlistan</target>
+	</text>
+	<text>
+		<source>Open</source>
+		<target>Öppna</target>
+	</text>
+	<text>
+		<source>Open in New Window</source>
+		<target>Öppna i nytt fönster</target>
+	</text>
+	<text>
+		<source>Rename...</source>
+		<target>Byt namn...</target>
+	</text>
+	<text>
+		<source>Move to Folder...</source>
+		<target>Flytta till mapp...</target>
+	</text>
+	<text>
+		<source>Duplicate</source>
+		<target>Duplicera</target>
+	</text>
+	<text>
+		<source>Copy Link</source>
+		<target>Kopiera länk</target>
+	</text>
+	<text>
+		<source>Show in File Manager</source>
+		<target>Visa i filhanteraren</target>
+	</text>
+	<text>
+		<source>New Note Here</source>
+		<target>Ny anteckning här</target>
+	</text>
+	<text>
+		<source>New Folder Here...</source>
+		<target>Ny mapp här...</target>
+	</text>
+	<text>
+		<source>Search in This Folder</source>
+		<target>Sök i den här mappen</target>
+	</text>
+	<text>
+		<source>Icon...</source>
+		<target>Ikon...</target>
+	</text>
+	<text>
+		<source>Colour...</source>
+		<target>Färg...</target>
+	</text>
+	<text>
+		<source>Sort by...</source>
+		<target>Sortera efter...</target>
+	</text>
+	<text>
+		<source>Close Workspace</source>
+		<target>Stäng arbetsyta</target>
+	</text>
+	<text>
+		<source>Find Documents</source>
+		<target>Hitta dokument</target>
+	</text>
+	<text>
+		<source>Snippets</source>
+		<target>Textsnuttar</target>
+	</text>
+	<text>
+		<source>As the other folders are</source>
+		<target>Som de andra mapparna</target>
+	</text>
+	<text>
+		<source>File name</source>
+		<target>Filnamn</target>
+	</text>
+	<text>
+		<source>Title</source>
+		<target>Titel</target>
+	</text>
+	<text>
+		<source>Newest first</source>
+		<target>Nyast först</target>
+	</text>
+	<text>
+		<source>Oldest first</source>
+		<target>Äldst först</target>
+	</text>
+	<text>
+		<source>Choose a colour...</source>
+		<target>Välj en färg...</target>
+	</text>
+	<text>
+		<source>No colour</source>
+		<target>Ingen färg</target>
+	</text>
+	<text>
+		<source>A .textpack file...</source>
+		<target>En .textpack-fil...</target>
+	</text>
+	<text>
+		<source>A .textbundle folder...</source>
+		<target>En .textbundle-mapp...</target>
+	</text>
+	<text>
+		<source>Welcome to FizzNib</source>
+		<target>Välkommen till FizzNib</target>
+	</text>
+	<text>
+		<source>FizzNib works on folders of Markdown files. Open one that you have, or start with an example that shows you around.</source>
+		<target>FizzNib arbetar med mappar med Markdown-filer. Öppna en som du har, eller börja med ett exempel som visar dig runt.</target>
+	</text>
+	<text>
+		<source>Open a Folder...</source>
+		<target>Öppna en mapp...</target>
+	</text>
+	<text>
+		<source>Make an Example Folder</source>
+		<target>Skapa en exempelmapp</target>
+	</text>
+	<text>
+		<source>Dark mode</source>
+		<target>Mörkt läge</target>
+	</text>
+	<text>
+		<source>Save changes automatically</source>
+		<target>Spara ändringar automatiskt</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read</source>
+		<target>Visa bilder, matematik och länkar i texten som de kommer att se ut</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what I select</source>
+		<target>Visa ett formateringsfält vid det jag markerar</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub)</source>
+		<target>Leta efter nya versioner en gång om dagen (frågar GitHub)</target>
+	</text>
+	<text>
+		<source>All of these, and a lot more, are in Tools &gt; Preferences. This is in the Help menu.</source>
+		<target>Allt detta och mycket mer finns under Verktyg &gt; Inställningar. Det här fönstret finns i menyn Hjälp.</target>
+	</text>
+	<text>
+		<source>Looking for a new version...</source>
+		<target>Letar efter en ny version...</target>
+	</text>
+	<text>
+		<source>New Version</source>
+		<target>Ny version</target>
+	</text>
+	<text>
+		<source>Open its page?</source>
+		<target>Vill du öppna dess sida?</target>
+	</text>
+	<text>
+		<source>This is the latest version.</source>
+		<target>Det här är den senaste versionen.</target>
+	</text>
+	<text>
+		<source>No version has been released yet.</source>
+		<target>Ingen version har släppts än.</target>
+	</text>
+	<text>
+		<source>The grammar is still being checked</source>
+		<target>Grammatiken kontrolleras fortfarande</target>
+	</text>
+	<text>
+		<source>Check Grammar</source>
+		<target>Kontrollera grammatik</target>
+	</text>
+	<text>
+		<source>FizzNib's grammar checking is done by a LanguageTool server. It's sent the whole document.</source>
+		<target>FizzNibs grammatikkontroll görs av en LanguageTool-server. Hela dokumentet skickas till den.</target>
+	</text>
+	<text>
+		<source>The server's address</source>
+		<target>Serverns adress</target>
+	</text>
+	<text>
+		<source>Checking the grammar...</source>
+		<target>Kontrollerar grammatiken...</target>
+	</text>
+	<text>
+		<source>The document has changed since: check its grammar again</source>
+		<target>Dokumentet har ändrats sedan dess: kontrollera grammatiken igen</target>
+	</text>
+	<text>
+		<source>LanguageTool found nothing wrong</source>
+		<target>LanguageTool hittade inga fel</target>
+	</text>
+	<text>
+		<source>Grammar</source>
+		<target>Grammatik</target>
+	</text>
+	<text>
+		<source>Choose one to go to it and see what's suggested</source>
+		<target>Välj ett för att gå till det och se förslagen</target>
+	</text>
+	<text>
+		<source>(Leave it as it is)</source>
+		<target>(Låt det vara som det är)</target>
+	</text>
+	<text>
+		<source>Open a document in the folder first.</source>
+		<target>Öppna först ett dokument i mappen.</target>
+	</text>
+	<text>
+		<source>Project</source>
+		<target>Projekt</target>
+	</text>
+	<text>
+		<source>Its documents, in the order that they're put together:</source>
+		<target>Dess dokument, i den ordning de sätts ihop:</target>
+	</text>
+	<text>
+		<source>Up</source>
+		<target>Upp</target>
+	</text>
+	<text>
+		<source>Down</source>
+		<target>Ned</target>
+	</text>
+	<text>
+		<source>Add...</source>
+		<target>Lägg till...</target>
+	</text>
+	<text>
+		<source>Leave Out</source>
+		<target>Uteslut</target>
+	</text>
+	<text>
+		<source>(missing)</source>
+		<target>(saknas)</target>
+	</text>
+	<text>
+		<source>(none)</source>
+		<target>(inget)</target>
+	</text>
+	<text>
+		<source>All of the folder's documents are in the project.</source>
+		<target>Alla mappens dokument ingår i projektet.</target>
+	</text>
+	<text>
+		<source>Export Project</source>
+		<target>Exportera projekt</target>
+	</text>
+	<text>
+		<source>Export Project As</source>
+		<target>Exportera projekt som</target>
+	</text>
+	<text>
+		<source>Not a Project</source>
+		<target>Inte ett projekt</target>
+	</text>
+	<text>
+		<source>It's no longer a project. Its documents are as they were.</source>
+		<target>Det är inte längre ett projekt. Dess dokument är som de var.</target>
+	</text>
+	<text>
+		<source>Open FizzNib</source>
+		<target>Öppna FizzNib</target>
+	</text>
+	<text>
+		<source>Exit</source>
+		<target>Avsluta</target>
+	</text>
+	<text>
+		<source>Use LanguageTool's public server: what you check is sent to languagetool.org</source>
+		<target>Använd LanguageTools offentliga server: det du kontrollerar skickas till languagetool.org</target>
+	</text>
+	<text>
+		<source>Use a server on this computer: http://localhost:8081</source>
+		<target>Använd en server på den här datorn: http://localhost:8081</target>
+	</text>
+	<text>
+		<source>Use another server...</source>
+		<target>Använd en annan server...</target>
+	</text>
+	<text>
+		<source>This is the pane's only document</source>
+		<target>Det här är rutans enda dokument</target>
+	</text>
+	<text>
+		<source>Find</source>
+		<target>Sök</target>
+	</text>
+	<text>
+		<source>Next</source>
+		<target>Nästa</target>
+	</text>
+	<text>
+		<source>Previous</source>
+		<target>Föregående</target>
+	</text>
+	<text>
+		<source>All</source>
+		<target>Alla</target>
+	</text>
+	<text>
+		<source>Match case</source>
+		<target>Skilj på stora och små bokstäver</target>
+	</text>
+	<text>
+		<source>Regexp</source>
+		<target>Reguljärt uttryck</target>
+	</text>
+	<text>
+		<source>By word</source>
+		<target>Hela ord</target>
+	</text>
+	<text>
+		<source>Replace</source>
+		<target>Ersätt</target>
+	</text>
+	<text>
+		<source>Replace All</source>
+		<target>Ersätt alla</target>
+	</text>
+	<text>
+		<source>General</source>
+		<target>Allmänt</target>
+	</text>
+	<text>
+		<source>Appearance</source>
+		<target>Utseende</target>
+	</text>
+	<text>
+		<source>New Versions</source>
+		<target>Nya versioner</target>
+	</text>
+	<text>
+		<source>Editor</source>
+		<target>Redigerare</target>
+	</text>
+	<text>
+		<source>Text</source>
+		<target>Text</target>
+	</text>
+	<text>
+		<source>Writing</source>
+		<target>Skrivande</target>
+	</text>
+	<text>
+		<source>Colours</source>
+		<target>Färger</target>
+	</text>
+	<text>
+		<source>Dark Mode</source>
+		<target>Mörkt läge</target>
+	</text>
+	<text>
+		<source>Light Mode</source>
+		<target>Ljust läge</target>
+	</text>
+	<text>
+		<source>Export</source>
+		<target>Export</target>
+	</text>
+	<text>
+		<source>Documents</source>
+		<target>Dokument</target>
+	</text>
+	<text>
+		<source>Pandoc and References</source>
+		<target>Pandoc och referenser</target>
+	</text>
+	<text>
+		<source>Dark mode: %?%</source>
+		<target>Mörkt läge: %?%</target>
+	</text>
+	<text>
+		<source>Change to and from dark mode: %?%</source>
+		<target>Växla till och från mörkt läge: %?%</target>
+	</text>
+	<text>
+		<source>Dark from: %?nnnnnnn%  until: %general.appearance.dark_until:?nnnnnnn%</source>
+		<target>Mörkt från: %?nnnnnnn%  till: %general.appearance.dark_until:?nnnnnnn%</target>
+	</text>
+	<text>
+		<source>Theme (choosing one changes all of the colours): %?%</source>
+		<target>Tema (att välja ett ändrar alla färger): %?%</target>
+	</text>
+	<text>
+		<source>Toolbar: %?%</source>
+		<target>Verktygsfält: %?%</target>
+	</text>
+	<text>
+		<source>Toolbar buttons to leave out (such as: footnote, table):</source>
+		<target>Knappar att utelämna från verktygsfältet (t.ex. footnote, table):</target>
+	</text>
+	<text>
+		<source>Line numbers: %?%</source>
+		<target>Radnummer: %?%</target>
+	</text>
+	<text>
+		<source>Save changes automatically: %?% after %general.files.autosave_delay:?% seconds without an edit</source>
+		<target>Spara ändringar automatiskt: %?% efter %general.files.autosave_delay:?% sekunder utan redigering</target>
+	</text>
+	<text>
+		<source>Sort files by: %?%   folders among them: %general.files.mix_folders:?%</source>
+		<target>Sortera filer efter: %?%   mappar bland dem: %general.files.mix_folders:?%</target>
+	</text>
+	<text>
+		<source>Show documents' titles rather than their file names: %?%</source>
+		<target>Visa dokumentens titlar i stället för filnamn: %?%</target>
+	</text>
+	<text>
+		<source>Folder for pasted images (empty: the document's own):</source>
+		<target>Mapp för inklistrade bilder (tom: dokumentets egen):</target>
+	</text>
+	<text>
+		<source>New files' names (%%id %%title %%Y %%M %%D %%h %%m %%s):</source>
+		<target>Nya filers namn (%%id %%title %%Y %%M %%D %%h %%m %%s):</target>
+	</text>
+	<text>
+		<source>Open .md files with FizzNib: %?%</source>
+		<target>Öppna .md-filer med FizzNib: %?%</target>
+	</text>
+	<text>
+		<source>Keep running, with an icon in the notification area, when the last window is closed: %?%</source>
+		<target>Fortsätt köra, med en ikon i meddelandefältet, när det sista fönstret stängs: %?%</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub): %?%</source>
+		<target>Leta efter nya versioner en gång om dagen (frågar GitHub): %?%</target>
+	</text>
+	<text>
+		<source>Font: %?%</source>
+		<target>Teckensnitt: %?%</target>
+	</text>
+	<text>
+		<source>Show spaces and tabs: %?%</source>
+		<target>Visa blanksteg och tabbar: %?%</target>
+	</text>
+	<text>
+		<source>Keep the line that you're typing on in the middle: %?%</source>
+		<target>Håll raden du skriver på i mitten: %?%</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read, except where you're typing: %?%</source>
+		<target>Visa bilder, matematik och länkar i texten som de kommer att se ut, utom där du skriver: %?%</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what you select with the mouse: %?%</source>
+		<target>Visa ett formateringsfält vid det du markerar med musen: %?%</target>
+	</text>
+	<text>
+		<source>Keys: %?%</source>
+		<target>Tangenter: %?%</target>
+	</text>
+	<text>
+		<source>Close brackets and quotes as you type them: %?%</source>
+		<target>Stäng parenteser och citattecken medan du skriver dem: %?%</target>
+	</text>
+	<text>
+		<source>Look for mistakes in the Markdown and front matter: %?%</source>
+		<target>Leta efter fel i Markdown och metadata: %?%</target>
+	</text>
+	<text>
+		<source>Show how hard each sentence is to read: %?%  by %editor.writing.readability_formula:?%</source>
+		<target>Visa hur svår varje mening är att läsa: %?%  enligt %editor.writing.readability_formula:?%</target>
+	</text>
+	<text>
+		<source>Correct arrows, dashes and ellipses as you type: %?%</source>
+		<target>Rätta pilar, tankstreck och uteslutningstecken medan du skriver: %?%</target>
+	</text>
+	<text>
+		<source>Quotation marks (four: double, then single; empty: straight): %?nnnnnnnn%</source>
+		<target>Citattecken (fyra: dubbla, sedan enkla; tomt: raka): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Dictionary (a Hunspell .dic file):</source>
+		<target>Ordlista (en Hunspell .dic-fil):</target>
+	</text>
+	<text>
+		<source>LanguageTool server, which is sent what you check the grammar of:</source>
+		<target>LanguageTool-server, som får det du kontrollerar grammatiken i:</target>
+	</text>
+	<text>
+		<source>Its language (auto, en-GB, de-DE...): %?nnnnnnnn%</source>
+		<target>Dess språk (auto, sv, en-GB...): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Leave tags out: %?%</source>
+		<target>Utelämna taggar: %?%</target>
+	</text>
+	<text>
+		<source>Turn [[links]] into plain text: %?%</source>
+		<target>Gör [[länkar]] till vanlig text: %?%</target>
+	</text>
+	<text>
+		<source>Open files once they are exported: %?%</source>
+		<target>Öppna filer när de har exporterats: %?%</target>
+	</text>
+	<text>
+		<source>Bibliography (.bib or CSL .json):</source>
+		<target>Litteraturlista (.bib eller CSL .json):</target>
+	</text>
+	<text>
+		<source>Citation style (.csl):</source>
+		<target>Hänvisningsstil (.csl):</target>
+	</text>
+	<text>
+		<source>Headings</source>
+		<target>Rubriker</target>
+	</text>
+	<text>
+		<source>List markers</source>
+		<target>Listmarkörer</target>
+	</text>
+	<text>
+		<source>Markup and comments</source>
+		<target>Uppmärkning och kommentarer</target>
+	</text>
+	<text>
+		<source>Citations, footnotes and math</source>
+		<target>Hänvisningar, fotnoter och matematik</target>
+	</text>
+	<text>
+		<source>Inline code</source>
+		<target>Kod i texten</target>
+	</text>
+	<text>
+		<source>Quotes</source>
+		<target>Citat</target>
+	</text>
+	<text>
+		<source>Highlight (behind the text)</source>
+		<target>Markering (bakom texten)</target>
+	</text>
+	<text>
+		<source>Code (behind the text)</source>
+		<target>Kod (bakom texten)</target>
+	</text>
+	<text>
+		<source>Standard Colours</source>
+		<target>Standardfärger</target>
+	</text>
+	<text>
+		<source>&amp;Edit</source>
+		<target>&amp;Redigera</target>
+	</text>
+	<text>
+		<source>&amp;Undo</source>
+		<target>&amp;Ångra</target>
+	</text>
+	<text>
+		<source>&amp;Redo</source>
+		<target>&amp;Gör om</target>
+	</text>
+	<text>
+		<source>Cu&amp;t</source>
+		<target>&amp;Klipp ut</target>
+	</text>
+	<text>
+		<source>&amp;Copy</source>
+		<target>K&amp;opiera</target>
+	</text>
+	<text>
+		<source>&amp;Paste</source>
+		<target>Klistra &amp;in</target>
+	</text>
+	<text>
+		<source>&amp;Delete</source>
+		<target>&amp;Ta bort</target>
+	</text>
+	<text>
+		<source>Select &amp;All</source>
+		<target>&amp;Markera allt</target>
+	</text>
+	<text>
+		<source>OK</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Ok</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Cancel</source>
+		<target>Avbryt</target>
+	</text>
+	<text>
+		<source>Close</source>
+		<target>Stäng</target>
+	</text>
+	<text>
+		<source>&amp;Close</source>
+		<target>&amp;Stäng</target>
+	</text>
+	<text>
+		<source>Yes</source>
+		<target>Ja</target>
+	</text>
+	<text>
+		<source>No</source>
+		<target>Nej</target>
+	</text>
+	<text>
+		<source>&amp;Yes</source>
+		<target>&amp;Ja</target>
+	</text>
+	<text>
+		<source>&amp;No</source>
+		<target>&amp;Nej</target>
+	</text>
+	<text>
+		<source>Apply</source>
+		<target>Verkställ</target>
+	</text>
+	<text>
+		<source>Browse...</source>
+		<target>Bläddra...</target>
+	</text>
+	<text>
+		<source>Restore Defaults</source>
+		<target>Återställ standardinställningar</target>
+	</text>
+	<text>
+		<source>Restore Default</source>
+		<target>Återställ standard</target>
+	</text>
+	<text>
+		<source>Undo</source>
+		<target>Ångra</target>
+	</text>
+	<text>
+		<source>Redo</source>
+		<target>Gör om</target>
+	</text>
+	<text>
+		<source>Cut</source>
+		<target>Klipp ut</target>
+	</text>
+	<text>
+		<source>Copy</source>
+		<target>Kopiera</target>
+	</text>
+	<text>
+		<source>Paste</source>
+		<target>Klistra in</target>
+	</text>
+	<text>
+		<source>Paste As</source>
+		<target>Klistra in som</target>
+	</text>
+	<text>
+		<source>Plain Text</source>
+		<target>Vanlig text</target>
+	</text>
+	<text>
+		<source>Select All</source>
+		<target>Markera allt</target>
+	</text>
+	<text>
+		<source>Discard</source>
+		<target>Kasta</target>
+	</text>
+	<text>
+		<source>Reset</source>
+		<target>Återställ</target>
+	</text>
+	<text>
+		<source>Select Font</source>
+		<target>Välj teckensnitt</target>
+	</text>
+	<text>
+		<source>Select Color</source>
+		<target>Välj färg</target>
+	</text>
+	<text>
+		<source>Family:</source>
+		<target>Familj:</target>
+	</text>
+	<text>
+		<source>Style:</source>
+		<target>Stil:</target>
+	</text>
+	<text>
+		<source>Size:</source>
+		<target>Storlek:</target>
+	</text>
+	<text>
+		<source>Choose the language of the user interface:</source>
+		<target>Välj språk för användargränssnittet:</target>
+	</text>
+	<text>
+		<source>Ln</source>
+		<target>Rad</target>
+	</text>
+	<text>
+		<source>Col</source>
+		<target>Kol</target>
+	</text>
+	<text>
+		<source>selected of</source>
+		<target>markerade av</target>
+	</text>
+	<text>
+		<source>words</source>
+		<target>ord</target>
+	</text>
+	<text>
+		<source>characters</source>
+		<target>tecken</target>
+	</text>
+	<text>
+		<source>Preferences will be in this language once FizzNib is started again</source>
+		<target>Inställningarna visas på det här språket när FizzNib har startats om</target>
+	</text>
+	<text>
+		<source>Open PDFs with an external viewer: %?%</source>
+		<target>Öppna PDF-filer med ett annat program: %?%</target>
+	</text>
+	<text>
+		<source>Fit Width</source>
+		<target>Anpassa till bredden</target>
+	</text>
+	<text>
+		<source>This PDF has a password</source>
+		<target>Den här PDF-filen har ett lösenord</target>
+	</text>
+	<text>
+		<source>Open a workspace: Ctrl+Shift+O</source>
+		<target>Öppna en arbetsyta: Ctrl+Shift+O</target>
+	</text>
+	<text>
+		<source>No documents</source>
+		<target>Inga dokument</target>
+	</text>
+	<text>
+		<source>Nothing found</source>
+		<target>Inget hittades</target>
+	</text>
+	<text>
+		<source>No headings</source>
+		<target>Inga rubriker</target>
+	</text>
+	<text>
+		<source>No links</source>
+		<target>Inga länkar</target>
+	</text>
+	<text>
+		<source>No citations</source>
+		<target>Inga hänvisningar</target>
+	</text>
+	<text>
+		<source>Nothing has happened yet.</source>
+		<target>Inget har hänt än.</target>
+	</text>
+	<text>
+		<source>Exported {1}</source>
+		<target>Exporterade {1}</target>
+	</text>
+	<text>
+		<source>The export failed.</source>
+		<target>Exporten misslyckades.</target>
+	</text>
+	<text>
+		<source>Back to work.</source>
+		<target>Tillbaka till arbetet.</target>
+	</text>
+	<text>
+		<source>Time for a break.</source>
+		<target>Dags för en paus.</target>
+	</text>
+	<text>
+		<source>Open File</source>
+		<target>Öppna fil</target>
+	</text>
+	<text>
+		<source>Markdown Files</source>
+		<target>Markdown-filer</target>
+	</text>
+	<text>
+		<source>Open Bibliography</source>
+		<target>Öppna litteraturlista</target>
+	</text>
+	<text>
+		<source>BibTeX and CSL JSON Files</source>
+		<target>BibTeX- och CSL JSON-filer</target>
+	</text>
+	<text>
+		<source>{1}: on</source>
+		<target>{1}: på</target>
+	</text>
+	<text>
+		<source>{1}: off</source>
+		<target>{1}: av</target>
+	</text>
+	<text>
+		<source>Autocorrect</source>
+		<target>Autokorrigering</target>
+	</text>
+	<text>
+		<source>Autosave</source>
+		<target>Spara automatiskt</target>
+	</text>
+	<text>
+		<source>Could not read {1}</source>
+		<target>Kunde inte läsa {1}</target>
+	</text>
+	<text>
+		<source>Not opened: {1}</source>
+		<target>Öppnades inte: {1}</target>
+	</text>
+	<text>
+		<source>{1} was changed by another program: not autosaved</source>
+		<target>{1} ändrades av ett annat program: sparades inte automatiskt</target>
+	</text>
+	<text>
+		<source>{1} has been changed by another program since it was opened here.</source>
+		<target>{1} har ändrats av ett annat program sedan den öppnades här.</target>
+	</text>
+	<text>
+		<source>Not saved: {1}</source>
+		<target>Inte sparat: {1}</target>
+	</text>
+	<text>
+		<source>it was changed by another program</source>
+		<target>det ändrades av ett annat program</target>
+	</text>
+	<text>
+		<source>The document could not be saved ({1}).</source>
+		<target>Dokumentet kunde inte sparas ({1}).</target>
+	</text>
+	<text>
+		<source>Your text is in {1}</source>
+		<target>Din text finns i {1}</target>
+	</text>
+	<text>
+		<source>Your text should be in {1}</source>
+		<target>Din text bör finnas i {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}</source>
+		<target>Det finns inget dokument som heter {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}. Create it?</source>
+		<target>Det finns inget dokument som heter {1}. Vill du skapa det?</target>
+	</text>
+	<text>
+		<source>{1} already exists</source>
+		<target>{1} finns redan</target>
+	</text>
+	<text>
+		<source>Not a document: {1}</source>
+		<target>Inte ett dokument: {1}</target>
+	</text>
+	<text>
+		<source>Not in the bibliography: {1}</source>
+		<target>Finns inte i litteraturlistan: {1}</target>
+	</text>
+	<text>
+		<source>The bibliography has no PDF of {1}</source>
+		<target>Litteraturlistan har ingen PDF av {1}</target>
+	</text>
+	<text>
+		<source>Search for words, "phrases" or #tags</source>
+		<target>Sök efter ord, "fraser" eller #taggar</target>
+	</text>
+	<text>
+		<source>Searched for before</source>
+		<target>Tidigare sökningar</target>
+	</text>
+	<text>
+		<source>Only in {1} (click to search everywhere)</source>
+		<target>Endast i {1} (klicka för att söka överallt)</target>
+	</text>
+	<text>
+		<source>More documents match: narrow the search</source>
+		<target>Fler dokument matchar: begränsa sökningen</target>
+	</text>
+	<text>
+		<source>(untitled)</source>
+		<target>(utan titel)</target>
+	</text>
+	<text>
+		<source>Links to</source>
+		<target>Länkar till</target>
+	</text>
+	<text>
+		<source>Linked from</source>
+		<target>Länkas från</target>
+	</text>
+	<text>
+		<source>Shares tags with</source>
+		<target>Delar taggar med</target>
+	</text>
+	<text>
+		<source>{1} (not found)</source>
+		<target>{1} (hittades inte)</target>
+	</text>
+	<text>
+		<source>Other files in the folder</source>
+		<target>Andra filer i mappen</target>
+	</text>
+	<text>
+		<source>{1} (not in the bibliography)</source>
+		<target>{1} (finns inte i litteraturlistan)</target>
+	</text>
+	<text>
+		<source>Insert a citation</source>
+		<target>Infoga en hänvisning</target>
+	</text>
+	<text>
+		<source>{1}% of {2}</source>
+		<target>{1} % av {2}</target>
+	</text>
+	<text>
+		<source>Work</source>
+		<target>Arbete</target>
+	</text>
+	<text>
+		<source>Break</source>
+		<target>Paus</target>
+	</text>
+	<text>
+		<source>Not found: {1}</source>
+		<target>Hittades inte: {1}</target>
+	</text>
+	<text>
+		<source>A file can't be called {1}</source>
+		<target>En fil kan inte heta {1}</target>
+	</text>
+	<text>
+		<source>Move {1} to the trash?</source>
+		<target>Flytta {1} till papperskorgen?</target>
+	</text>
+	<text>
+		<source>A folder can't be called {1}</source>
+		<target>En mapp kan inte heta {1}</target>
+	</text>
+	<text>
+		<source>Documents to change: {1}. Change them?</source>
+		<target>Dokument att ändra: {1}. Vill du ändra dem?</target>
+	</text>
+	<text>
+		<source>Words written today: {1}</source>
+		<target>Ord skrivna i dag: {1}</target>
+	</text>
+	<text>
+		<source>Words on an average day: {1}</source>
+		<target>Ord en genomsnittlig dag: {1}</target>
+	</text>
+	<text>
+		<source>Documents: {1}</source>
+		<target>Dokument: {1}</target>
+	</text>
+	<text>
+		<source>Words: {1}</source>
+		<target>Ord: {1}</target>
+	</text>
+	<text>
+		<source>Characters: {1}</source>
+		<target>Tecken: {1}</target>
+	</text>
+	<text>
+		<source>Tags: {1}</source>
+		<target>Taggar: {1}</target>
+	</text>
+	<text>
+		<source>Open Dictionary</source>
+		<target>Öppna ordlista</target>
+	</text>
+	<text>
+		<source>Hunspell Dictionaries</source>
+		<target>Hunspell-ordlistor</target>
+	</text>
+	<text>
+		<source>The document couldn't be printed.</source>
+		<target>Dokumentet kunde inte skrivas ut.</target>
+	</text>
+	<text>
+		<source>Printed</source>
+		<target>Utskrivet</target>
+	</text>
+	<text>
+		<source>Saved {1}</source>
+		<target>Sparade {1}</target>
+	</text>
+	<text>
+		<source>Readability</source>
+		<target>Läsbarhet</target>
+	</text>
+	<text>
+		<source>Typewriter mode</source>
+		<target>Skrivmaskinsläge</target>
+	</text>
+	<text>
+		<source>Spaces and tabs</source>
+		<target>Blanksteg och tabbar</target>
+	</text>
+	<text>
+		<source>Previews in the text</source>
+		<target>Förhandsvisning i texten</target>
+	</text>
+	<text>
+		<source>Formatting toolbar</source>
+		<target>Formateringsfält</target>
+	</text>
+	<text>
+		<source>Toolbar</source>
+		<target>Verktygsfält</target>
+	</text>
+	<text>
+		<source>changed</source>
+		<target>ändrad</target>
+	</text>
+	<text>
+		<source>The keys, such as Ctrl+Shift+K or F9; "none" for no shortcut, or "standard" for {1}</source>
+		<target>Tangenterna, t.ex. Ctrl+Shift+K eller F9; "none" för inget kortkommando eller "standard" för {1}</target>
+	</text>
+	<text>
+		<source>There are no such keys as {1}</source>
+		<target>Det finns inga tangenter som {1}</target>
+	</text>
+	<text>
+		<source>{1} is for {2}. Use it for {3} instead?</source>
+		<target>{1} används för {2}. Vill du använda det för {3} i stället?</target>
+	</text>
+	<text>
+		<source>(Forget all of these)</source>
+		<target>(Glöm alla dessa)</target>
+	</text>
+	<text>
+		<source>It can't be called {1}</source>
+		<target>Det kan inte heta {1}</target>
+	</text>
+	<text>
+		<source>Delete {1}?</source>
+		<target>Ta bort {1}?</target>
+	</text>
+	<text>
+		<source>Insert Image</source>
+		<target>Infoga bild</target>
+	</text>
+	<text>
+		<source>Images</source>
+		<target>Bilder</target>
+	</text>
+	<text>
+		<source>Replace everything that "{1}" finds with ("nothing" to delete it):</source>
+		<target>Ersätt allt som "{1}" hittar med ("nothing" för att ta bort det):</target>
+	</text>
+	<text>
+		<source>Places to replace: {1}, in documents: {2}. Replace them?</source>
+		<target>Ställen att ersätta: {1}, i dokument: {2}. Vill du ersätta dem?</target>
+	</text>
+	<text>
+		<source>Places replaced: {1}, in documents: {2}</source>
+		<target>Ställen ersatta: {1}, i dokument: {2}</target>
+	</text>
+	<text>
+		<source>{1}: finished</source>
+		<target>{1}: klart</target>
+	</text>
+	<text>
+		<source>{1}: failed</source>
+		<target>{1}: misslyckades</target>
+	</text>
+	<text>
+		<source>What is it called?</source>
+		<target>Vad ska det heta?</target>
+	</text>
+	<text>
+		<source>Version {1}</source>
+		<target>Version {1}</target>
+	</text>
+	<text>
+		<source>A Markdown workbench, inspired by Zettlr (zettlr.com).</source>
+		<target>En Markdown-verkstad, inspirerad av Zettlr (zettlr.com).</target>
+	</text>
+	<text>
+		<source>Free software: GNU GPL version 3 or later.</source>
+		<target>Fri programvara: GNU GPL version 3 eller senare.</target>
+	</text>
+	<text>
+		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib är ett fristående projekt som varken görs eller stöds av Zettlrs upphovspersoner.</target>
+	</text>
+	<text>
+		<source>Couldn't find out whether there's a new version.</source>
+		<target>Det gick inte att ta reda på om det finns en ny version.</target>
+	</text>
+	<text>
+		<source>FizzNib {1} is available. You have {2}.</source>
+		<target>FizzNib {1} finns tillgänglig. Du har {2}.</target>
+	</text>
+	<text>
+		<source>The grammar couldn't be checked.</source>
+		<target>Grammatiken kunde inte kontrolleras.</target>
+	</text>
+	<text>
+		<source>FizzNib can't open {1}</source>
+		<target>FizzNib kan inte öppna {1}</target>
+	</text>
+	<text>
+		<source>Open .md files</source>
+		<target>Öppna .md-filer</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose FizzNib for .md files.</source>
+		<target>Windows låter bara dig ändra detta. Välj FizzNib för .md-filer i inställningarna som öppnas härnäst.</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose another app for .md files.</source>
+		<target>Windows låter bara dig ändra detta. Välj en annan app för .md-filer i inställningarna som öppnas härnäst.</target>
+	</text>
+	<text>
+		<source>YAML can't be indented with tabs</source>
+		<target>YAML kan inte dras in med tabbar</target>
+	</text>
+	<text>
+		<source>This isn't a setting: there is no colon</source>
+		<target>Det här är ingen inställning: kolon saknas</target>
+	</text>
+	<text>
+		<source>There must be a space after the colon</source>
+		<target>Det måste finnas ett blanksteg efter kolonet</target>
+	</text>
+	<text>
+		<source>This has been set already</source>
+		<target>Det här har redan angetts</target>
+	</text>
+	<text>
+		<source>This quote isn't closed</source>
+		<target>Det här citattecknet är inte stängt</target>
+	</text>
+	<text>
+		<source>This list isn't closed</source>
+		<target>Den här listan är inte stängd</target>
+	</text>
+	<text>
+		<source>The front matter isn't closed: it ends with --- or ...</source>
+		<target>Metadatan är inte stängd: den slutar med --- eller ...</target>
+	</text>
+	<text>
+		<source>More than one empty line</source>
+		<target>Mer än en tom rad</target>
+	</text>
+	<text>
+		<source>Spaces at the end of the line (two make a line break)</source>
+		<target>Blanksteg i slutet av raden (två ger en radbrytning)</target>
+	</text>
+	<text>
+		<source>A heading needs a space after its #s</source>
+		<target>En rubrik behöver ett blanksteg efter sina #</target>
+	</text>
+	<text>
+		<source>This link leads nowhere</source>
+		<target>Den här länken leder ingenstans</target>
+	</text>
+	<text>
+		<source>This image has no description</source>
+		<target>Den här bilden har ingen beskrivning</target>
+	</text>
+	<text>
+		<source>This code block isn't closed</source>
+		<target>Det här kodblocket är inte stängt</target>
+	</text>
+	<text>
+		<source>There is no footnote {1}</source>
+		<target>Det finns ingen fotnot {1}</target>
+	</text>
+	<text>
+		<source>There is already a footnote {1}</source>
+		<target>Det finns redan en fotnot {1}</target>
+	</text>
+	<text>
+		<source>This document's other lists use {1}</source>
+		<target>Dokumentets andra listor använder {1}</target>
+	</text>
+	<text>
+		<source>This heading is {1} levels below the one before</source>
+		<target>Den här rubriken är {1} nivåer under den föregående</target>
+	</text>
+	<text>
+		<source>&amp;Undo Replace in Results</source>
+		<target>Å&amp;ngra Ersätt i resultaten</target>
+	</text>
+	<text>
+		<source>Go &gt; Undo Replace in Results can undo this until FizzNib is closed.</source>
+		<target>Gå till &gt; Ångra Ersätt i resultaten kan ångra detta tills FizzNib stängs.</target>
+	</text>
+	<text>
+		<source>Documents put back as they were: {1}</source>
+		<target>Återställda dokument: {1}</target>
+	</text>
+	<text>
+		<source>Not put back, as they have been changed since:</source>
+		<target>Inte återställda, eftersom de har ändrats sedan dess:</target>
+	</text>
+	<text>
+		<source>Replaced: {1}</source>
+		<target>Ersatta: {1}</target>
+	</text>
+	<text>
+		<source>Found: {1}</source>
+		<target>Hittade: {1}</target>
+	</text>
+</xneol>

@@ -110,9 +110,9 @@ namespace fizznib
         ng::image_widget picture{ layout, logo(width) };
         picture.set_fixed_size(ng::size{ width, std::ceil(width * 256.0 / 1016.0) });
         auto const text = [&](ng::label& aLabel) { aLabel.text_widget().set_alignment(ng::alignment::Centre); };
-        ng::label version{ layout, ng::string{ "Version " FIZZNIB_VERSION } }, what{ layout, ng::string{ "A Markdown workbench, inspired by Zettlr (zettlr.com)." } },
-            who{ layout, ng::string{ "Copyright (C) 2026 Leigh Johnston (i42 Software)\nFree software: GNU GPL version 3 or later." } },
-            separate{ layout, ng::string{ "FizzNib is a separate project, not made or endorsed by Zettlr's authors." } };
+        ng::label version{ layout, ng::string{ say("Version {1}", { FIZZNIB_VERSION }) } }, what{ layout, tr("A Markdown workbench, inspired by Zettlr (zettlr.com).") },
+            who{ layout, ng::string{ "Copyright (C) 2026 Leigh Johnston (i42 Software)\n" + say("Free software: GNU GPL version 3 or later.") } },
+            separate{ layout, tr("FizzNib is a separate project, not made or endorsed by Zettlr's authors.") };
         version.text_widget().set_font(font().with_style(ng::font_style::Bold));
         for (auto* l : { &version, &what, &who, &separate }) text(*l);
         dialog.button_box().add_button(ng::standard_button::Ok);
@@ -161,15 +161,15 @@ namespace fizznib
         auto const found = iSession.update.get();
         if (!found.error.empty())
         {
-            if (iSession.updateAsked) error("Couldn't find out whether there's a new version.\n\n" + found.error);
-            else note("Couldn't look for a new version: " + found.error);
+            if (iSession.updateAsked) error(say("Couldn't find out whether there's a new version.") + "\n\n" + found.error);
+            else note(say("Couldn't find out whether there's a new version.") + " " + found.error);
         }
         else if (found.latest && newer_version(found.latest->version, FIZZNIB_VERSION))
         {
             if (!iSession.updateAsked && iSettings.get("update-skipped") == found.latest->version) return;
             iStatus.clear_message();
             auto const notes = trim(found.latest->notes);
-            if (ng::message_box::question(top(), tr("New Version"), ng::string{ "FizzNib " + found.latest->version + " is available. You have " FIZZNIB_VERSION ".\n\n" + (notes.size() > 600 ? to_utf8(to_utf32(notes).substr(0, 600)) + "\xE2\x80\xA6" : notes) }, tr("Open its page?")) == ng::standard_button::Yes) open_externally(found.latest->address);
+            if (ng::message_box::question(top(), tr("New Version"), ng::string{ say("FizzNib {1} is available. You have {2}.", { found.latest->version, FIZZNIB_VERSION }) + "\n\n" + (notes.size() > 600 ? to_utf8(to_utf32(notes).substr(0, 600)) + "\xE2\x80\xA6" : notes) }, tr("Open its page?")) == ng::standard_button::Yes) open_externally(found.latest->address);
             else iSettings.set("update-skipped", found.latest->version); // (it isn't asked about again unless you ask)
         }
         else if (iSession.updateAsked) ng::message_box::information(top(), "FizzNib", tr(found.latest ? "This is the latest version." : "No version has been released yet."));
@@ -214,7 +214,7 @@ namespace fizznib
     {
         auto const found = iGrammar.get();
         iStatus.clear_message();
-        if (!found.error.empty()) { error("The grammar couldn't be checked.\n\n" + found.error); return; }
+        if (!found.error.empty()) { error(say("The grammar couldn't be checked.") + "\n\n" + found.error); return; }
         auto const d = find(iGrammarPath);
         if (!d) return;
         if (d->view.contents() != iGrammarText) { tell("The document has changed since: check its grammar again"); return; }
@@ -357,7 +357,7 @@ namespace fizznib
             {
                 if (auto const t = trim(title.text().to_std_string()); !t.empty()) p.title = t;
                 save_project(folder, p);
-                tell(p.title + ": " + std::to_string(p.files.size()) + " documents");
+                tell(p.title + ": " + say("Documents: {1}", { std::to_string(p.files.size()) }));
             }
         }
         catch (std::exception const& e) { error(e.what()); }
@@ -440,7 +440,7 @@ namespace fizznib
                 add_image_file(f);
             }
             else if (is_document(f) || is_pdf(f)) open(f);
-            else tell("FizzNib can't open " + path_to_utf8(f.filename()));
+            else tell(say("FizzNib can't open {1}", { path_to_utf8(f.filename()) }));
     }
 
     // --- keeping it running

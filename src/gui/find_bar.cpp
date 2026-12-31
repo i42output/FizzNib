@@ -59,6 +59,7 @@ namespace fizznib
             field->set_focus_policy(field->focus_policy() | ng::focus_policy::ConsumeReturnKey);
             iEvents += field->CanAcceptText([](ng::i_string const&, bool& aCan) { aCan = true; });
             iEvents += field->AcceptText([this, enter](ng::i_string const&) { if (on_command) on_command(enter); });
+            iEvents += field->TextChanged([this] { iFind.document = iReplace.document = nullptr; });
             // what it's for, while there's nothing in it
             iEvents += field->Painted([field, what](ng::i_graphics_context& aGc)
                 {
@@ -94,6 +95,12 @@ namespace fizznib
             to.add_at(at++, *box);
         }
         update_layout();
+    }
+
+    void find_bar::replaced(ng::i_clipboard_sink& aDocument)
+    {
+        iFind.document = iReplace.document = &aDocument;
+        if (!has_keyboard()) iReplace.set_focus(); // (a button that was clicked has it, and can't undo anything)
     }
 
     find_query find_bar::query() const

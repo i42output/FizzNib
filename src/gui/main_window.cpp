@@ -21,6 +21,7 @@
 #include <set>
 #include <sstream>
 #include <tuple>
+#include <utility>
 
 #ifdef _WIN32
 #include <windows.h>
@@ -262,10 +263,10 @@ namespace fizznib
             if (!iExportCopy.empty()) { std::error_code ec; fs::remove(std::exchange(iExportCopy, {}), ec); }
             if (problem.empty())
             {
-                tell("Exported " + path_to_utf8(iExportTarget));
+                tell(say("Exported {1}", { path_to_utf8(iExportTarget) }));
                 if (iPreferences.flag("export.documents.open")) try { open_externally(path_to_utf8(iExportTarget)); } catch (std::exception const&) {}
             }
-            else { iStatus.clear_message(); error("The export failed.\n\n" + problem); }
+            else { iStatus.clear_message(); error(say("The export failed.") + "\n\n" + problem); }
         }
         if (iProgram.valid() && iProgram.wait_for(std::chrono::seconds{ 0 }) == std::future_status::ready)
         {
@@ -295,7 +296,7 @@ namespace fizznib
             if (iClosing) return;
             check_update();
             if (iClosing) return;
-            if (iPomodoro.update(now)) ng::message_box::information(top(), tr("Pomodoro"), ng::string{ iPomodoro.current() == pomodoro::phase::Work ? "Back to work." : "Time for a break." });
+            if (iPomodoro.update(now)) ng::message_box::information(top(), tr("Pomodoro"), tr(iPomodoro.current() == pomodoro::phase::Work ? "Back to work." : "Time for a break."));
             if (iPomodoro.current() != pomodoro::phase::Stopped) show_status();
         }
         if (iAutoSave && now >= iNextSave)
@@ -322,10 +323,10 @@ namespace fizznib
                 if (window == nullptr || !window->iDialogs.empty()) return;
                 // (unless it's one of Vim's or Emacs' keys, and those are wanted)
                 if (auto const d = window->current(); d && d->view.wants(window->shortcut(aText, window->iCommands.at(aText).standard))) return;
-                window->later(window->iCommands.at(aText).function);
+                if (window->iCommands.at(aText).action->is_enabled()) window->later(window->iCommands.at(aText).function);
             });
         aMenu.add_action(*action);
-        iCommands[aText] = { action, aFunction, aShortcut };
+        iCommands[aText] = { action, aFunction, aShortcut, iNeeds };
         return *action;
     }
 
@@ -336,25 +337,33 @@ namespace fizznib
             &iApp.action_file_save(), &iApp.action_file_save_all(), &iApp.action_file_exit() })
             action->disable();
 
+        // (what those that follow need: the others are disabled until it's there)
+        auto const need = [this](needs aNeeds) { iNeeds = aNeeds; };
         auto& file = iMenus.add_sub_menu(tr("&File"));
         command(file, "&New Note", "Ctrl+N", [this] { new_document(); });
         command(file, "&Open File...", "Ctrl+O", [this]
             {
-                if (auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ "Open File", {}, { "*.md", "*.markdown", "*.txt", "*.qmd", "*.rmd" }, "Markdown Files" }))
+                if (auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ say("Open File"), {}, { "*.md", "*.markdown", "*.txt", "*.qmd", "*.rmd" }, say("Markdown Files") }))
                     for (auto const& p : *paths) open(path_from_utf8(p));
             });
+        need(needs::Folder);
         command(file, "New Note from Tem&plate...", "Ctrl+Alt+N", [this] { new_from_template(); });
+        need(needs::Nothing);
         command(file, "Open &Recent...", "Ctrl+R", [this] { open_recent(); });
         command(file, "Open &Workspace...", "Ctrl+Shift+O", [this]
             {
                 if (auto const folder = ng::select_folder_dialog(*this, tr("Open Workspace"))) open_folder(path_from_utf8(*folder));
             });
+        need(needs::Workspace);
         command(file, "Close Wor&kspace", "", [this] { close_folder(); });
         file.add_separator();
+        need(needs::Document);
         command(file, "&Save", "Ctrl+S", [this] { if (auto const d = current()) save(*d, true); });
         command(file, "Save A&ll", "Ctrl+Shift+S", [this] { save_all(); });
+        need(needs::Tab);
         command(file, "&Close Tab", "Ctrl+W", [this] { if (auto const d = current()) close_tab(*d); else if (auto const p = current_pdf()) close_tab(*p); });
         file.add_separator();
+        need(needs::Document);
         auto& exports = file.add_sub_menu(tr("&Export"));
         for (auto const& f : export_formats())
             command(exports, f.name + "...", "", [this, f] { export_document(f); });
@@ -363,25 +372,32 @@ namespace fizznib
         command(exports, "Textpack...", "", [this] { export_bundle(true); });
         exports.add_separator();
         command(exports, "With Profile...", "", [this] { export_with_profile(); });
+        need(needs::Folder);
         command(file, "&Import...", "", [this] { import_document(); });
         command(file, "Import Te&xtbundle...", "", [this] { import_bundle(); });
+        need(needs::Document);
         command(file, "&Print...", "Ctrl+Alt+Shift+P", [this] { print_document(); });
+        need(needs::Nothing);
         command(file, "Open &Bibliography...", "", [this]
             {
-                auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ "Open Bibliography", {}, { "*.bib", "*.json" }, "BibTeX and CSL JSON Files" });
+                auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ say("Open Bibliography"), {}, { "*.bib", "*.json" }, say("BibTeX and CSL JSON Files") });
                 if (paths && !paths->empty()) open_bibliography(path_from_utf8(paths->front()));
             });
         file.add_separator();
+        need(needs::Document);
         command(file, "Rena&me...", "F2", [this] { rename_document(); });
         command(file, "Mo&ve to Folder...", "", [this] { move_document(); });
         command(file, "D&uplicate", "", [this] { duplicate_document(); });
         command(file, "Move to T&rash", "", [this] { delete_document(); });
+        need(needs::Folder);
         command(file, "New &Folder...", "", [this] { new_folder(); });
         file.add_separator();
         auto& projects = file.add_sub_menu(tr("Pro&ject"));
         command(projects, "Edit Project...", "", [this] { edit_project(); });
+        need(needs::Document);
         command(projects, "Export Project...", "", [this] { export_project(); });
         file.add_separator();
+        need(needs::Nothing);
         command(file, "Ne&w Window", "Ctrl+Shift+N", [this] { iSession.new_window(); });
         command(file, "Close W&indow", "Alt+F4", [this] { close(); });
         command(file, "E&xit", "Ctrl+Q", [this] { iSession.exit(); });
@@ -389,20 +405,30 @@ namespace fizznib
         iApp.add_standard_menu(iMenus, ng::standard_menu::Edit);
 
         auto& go = iMenus.add_sub_menu(tr("&Go"));
+        need(needs::Tab);
         command(go, "&Find in Document", "Ctrl+F", [this] { toggle_find(); });
         command(go, "Find &Next", "F3", [this] { find_text(true); });
         command(go, "Find &Previous", "Shift+F3", [this] { find_text(false); });
+        need(needs::Workspace);
         command(go, "Search &Workspace", "Ctrl+Shift+F", [this] { iSearchIn.clear(); show_left(1); iQuery.set_focus(); iQuery.select_all(); });
+        need(needs::Folder);
         command(go, "Search This &Folder", "", [this] { iSearchIn = current_folder(); show_left(1); iQuery.set_focus(); iQuery.select_all(); });
+        need(needs::Workspace);
         command(go, "&Replace in Results...", "Ctrl+Shift+R", [this] { replace_in_results(); });
+        auto const needed = std::exchange(iNeeds, needs::Replaced);
+        command(go, "&Undo Replace in Results", "", [this] { undo_replace_in_results(); });
+        iNeeds = needed;
         command(go, "F&ilter Files", "Ctrl+P", [this] { show_left(0); iFilter.set_focus(); iFilter.select_all(); });
         go.add_separator();
         command(go, "&Links between Documents...", "Ctrl+Alt+G", [this] { show_graph(); });
+        need(needs::Nothing);
         command(go, "&Command...", "Ctrl+Shift+P", [this] { run_a_command(); });
         go.add_separator();
+        need(needs::Tabs);
         command(go, "Next Tab", "Ctrl+Tab", [this] { if (iActive->tabs->has_tabs()) iActive->tabs->select_next_tab(); });
         command(go, "Previous Tab", "Ctrl+Shift+Tab", [this] { if (iActive->tabs->has_tabs()) iActive->tabs->select_previous_tab(); });
 
+        need(needs::Document);
         auto& form = iMenus.add_sub_menu(tr("F&ormat"));
         auto const mark = [&](std::string const& aText, std::string const& aShortcut, std::u32string const& aMark)
             { command(form, aText, aShortcut, [this, aMark] { format([&](std::u32string_view t, selection s) { return toggle_inline(t, s, aMark); }); }); };
@@ -471,6 +497,7 @@ namespace fizznib
                 auto const caret = s.first + text.find(U'|') + 2;
                 return edit{ s.first, s.last, text, { caret, caret } };
             }); });
+        need(needs::Table);
         command(tableMenu, "&Tidy", "", change([](table&, std::size_t, std::size_t) {}));
         tableMenu.add_separator();
         command(tableMenu, "Insert Row &Above", "", change([](table& t, std::size_t r, std::size_t) { insert_row(t, r); }));
@@ -485,18 +512,23 @@ namespace fizznib
         command(tableMenu, "Align Right", "", change([](table& t, std::size_t, std::size_t c) { t.alignments[c] = column_alignment::Right; }));
 
         auto& tools = iMenus.add_sub_menu(tr("T&ools"));
+        need(needs::Document);
         auto& changes = tools.add_sub_menu(tr("&Transform"));
         for (auto const& t : transforms())
             command(changes, t.name, "", [this, which = t.which] { if (auto const d = current()) d->view.transform_selection(which); });
+        need(needs::Nothing);
         command(tools, "Pre&ferences...", "Ctrl+Alt+S", [this] { iPreferences.show(*this); });
         command(tools, "Shortc&uts...", "", [this] { change_shortcuts(); });
         command(tools, "Te&mplates, Snippets, Profiles and Commands...", "", [this] { edit_assets(); });
+        need(needs::Document);
         command(tools, "R&un a Command on This Document...", "", [this] { run_custom_command(); });
         command(tools, "Formatted &References", "", [this] { format_references(); });
         tools.add_separator();
         command(tools, "&Complete", "", [this] { complete_here(); });
+        need(needs::Workspace);
         command(tools, "Rename Ta&g...", "", [this] { rename_a_tag(); });
         tools.add_separator();
+        need(needs::Nothing);
         command(tools, "Open &Dictionary...", "", [this] { open_dictionary(); });
         command(tools, "Check &Spelling On/Off", "F7", [this]
             {
@@ -504,6 +536,7 @@ namespace fizznib
                 iSpelling = !iSpelling;
                 each([this](document& d) { d.view.check_spelling(iSpelling ? &iDictionary : nullptr); });
             });
+        need(needs::Dictionary);
         command(tools, "&Add Word to Dictionary", "", [this]
             {
                 auto const d = current();
@@ -522,19 +555,23 @@ namespace fizznib
                         return;
                     }
             });
+        need(needs::Document);
         command(tools, "&Look for Problems...", "F8", [this] { show_problems(); });
         command(tools, "Check Gramma&r...", "Shift+F7", [this] { check_grammar_here(); });
-        command(tools, "Show &Problems On/Off", "", [this] { toggle("editor.writing.problems", "Looking for problems is"); });
-        command(tools, "Readabilit&y On/Off", "", [this] { toggle("editor.writing.readability", "Readability is"); });
+        need(needs::Nothing);
+        command(tools, "Show &Problems On/Off", "", [this] { toggle("editor.writing.problems", "Problems"); });
+        command(tools, "Readabilit&y On/Off", "", [this] { toggle("editor.writing.readability", "Readability"); });
         command(tools, "Auto&correct On/Off", "", [this]
             {
                 iAutocorrect = !iAutocorrect;
                 iPreferences.change("editor.writing.autocorrect", iAutocorrect);
                 each([this](document& d) { d.view.set_autocorrect(iAutocorrect ? std::optional{ correction_options(iPreferences) } : std::nullopt); });
-                tell(iAutocorrect ? "Autocorrect is on" : "Autocorrect is off");
+                tell(say(iAutocorrect ? "{1}: on" : "{1}: off", { say("Autocorrect") }));
             });
         tools.add_separator();
+        need(needs::Document);
         command(tools, "Writing Tar&get...", "", [this] { set_target(); });
+        need(needs::Nothing);
         command(tools, "S&tatistics", "", [this] { show_statistics(); });
         command(tools, "&Pomodoro Start/Stop", "", [this]
             {
@@ -544,25 +581,34 @@ namespace fizznib
             });
 
         auto& view = iMenus.add_sub_menu(tr("&View"));
+        need(needs::Document);
         command(view, "&Rendered View", "Ctrl+Alt+P", [this]
             {
                 iRendered = !iRendered;
                 for (auto const& d : iDocuments) { d->rendered.show(iRendered); d->renderPending = true; }
             });
+        need(needs::Nothing);
         command(view, "Rendered View St&yle...", "", [this] { edit_stylesheet(); });
         auto& splits = view.add_sub_menu(tr("&Split"));
+        need(needs::Tabs);
         command(splits, "Move Tab to New Pane on the &Right", "Ctrl+Alt+Right", [this] { move_to_new_pane(side::Right); });
         command(splits, "Move Tab to New Pane &Below", "", [this] { move_to_new_pane(side::Bottom); });
+        need(needs::OtherPane);
         command(splits, "Move Tab to Ne&xt Pane", "Ctrl+Alt+O", [this] { move_to_next_pane(); });
+        need(needs::Tab);
         command(splits, "Move Tab to New &Window", "", [this] { move_to_new_window(); });
+        need(needs::Document);
         command(view, "Fold &Section", "Ctrl+Shift+[", [this] { if (auto const d = current()) d->view.fold(true); });
         command(view, "U&nfold Section", "Ctrl+Shift+]", [this] { if (auto const d = current()) d->view.fold(false); });
         command(view, "Fold &All Sections", "", [this] { if (auto const d = current()) d->view.fold_all(true); });
         command(view, "Unfold All Sec&tions", "", [this] { if (auto const d = current()) d->view.fold_all(false); });
+        need(needs::Tab);
         command(view, "&Zoom In", "Ctrl+=", [this] { zoom(1); });
         command(view, "Zoom &Out", "Ctrl+-", [this] { zoom(-1); });
         command(view, "Act&ual Size", "", [this] { zoom(0); });
+        need(needs::Nothing);
         command(view, "&Dark Mode", "Ctrl+Alt+L", [this] { set_dark(!iDark); });
+        need(needs::Nothing);
         command(view, "&Line Numbers", "", [this]
             {
                 iLineNumbers = !iLineNumbers;
@@ -570,11 +616,11 @@ namespace fizznib
                 each([this](document& d) { d.view.set_line_numbers(iLineNumbers); });
             });
         command(view, "Fo&cus on Paragraph", "", [this] { iFocusMode = !iFocusMode; for (auto const& d : iDocuments) d->view.set_focus_mode(iFocusMode); });
-        command(view, "T&ypewriter Mode", "", [this] { toggle("editor.text.typewriter", "Typewriter mode is"); });
-        command(view, "Spaces and Ta&bs", "", [this] { toggle("editor.text.whitespace", "Showing spaces and tabs is"); });
-        command(view, "Previe&ws in the Text", "", [this] { toggle("editor.text.previews", "Showing images, math and links in the text is"); });
-        command(view, "Formatting Toolbar for Selections", "", [this] { toggle("editor.text.tools", "The selection's toolbar is"); });
-        command(view, "Tool&bar", "", [this] { toggle("general.appearance.toolbar", "The toolbar is"); });
+        command(view, "T&ypewriter Mode", "", [this] { toggle("editor.text.typewriter", "Typewriter mode"); });
+        command(view, "Spaces and Ta&bs", "", [this] { toggle("editor.text.whitespace", "Spaces and tabs"); });
+        command(view, "Previe&ws in the Text", "", [this] { toggle("editor.text.previews", "Previews in the text"); });
+        command(view, "Formatting Toolbar for Selections", "", [this] { toggle("editor.text.tools", "Formatting toolbar"); });
+        command(view, "Tool&bar", "", [this] { toggle("general.appearance.toolbar", "Toolbar"); });
         command(view, "Distraction-&Free", "F11", [this] { set_quiet(!iQuiet); });
         command(view, "&Files Panel", "Ctrl+Alt+1", [this] { show_panel(iLeft, iLeft.hidden()); });
         command(view, "&Document Panel", "Ctrl+Alt+2", [this] { show_panel(iRight, iRight.hidden()); });
@@ -582,7 +628,7 @@ namespace fizznib
             {
                 iAutoSave = !iAutoSave;
                 iPreferences.change("general.files.autosave", iAutoSave);
-                tell(iAutoSave ? "Autosave is on" : "Autosave is off");
+                tell(say(iAutoSave ? "{1}: on" : "{1}: off", { say("Autosave") }));
             });
 
         auto& help = iMenus.add_sub_menu(tr("&Help"));
@@ -591,10 +637,9 @@ namespace fizznib
         command(help, "La&nguage...", "", [this]
             {
                 // (each by its own name for itself)
-                static std::map<std::string, char const*> const names{ { "de", "Deutsch" }, { "es", "Espa\xC3\xB1ol" }, { "fr", "Fran\xC3\xA7" "ais" } };
                 std::vector<std::string> codes{ "" }, all{ "English" };
                 for (auto const& l : iApp.languages())
-                    if (auto const n = names.find(l.to_std_string()); n != names.end()) { codes.push_back(n->first); all.push_back(n->second); }
+                    if (!l.to_std_string().starts_with("en")) { codes.push_back(l.to_std_string()); all.push_back(ng::native_language_name(l).to_std_string()); }
                 auto const i = choose("Language", all);
                 if (!i) return;
                 iApp.set_language(codes[*i]);
@@ -726,7 +771,7 @@ namespace fizznib
             if (!loaded)
             {
                 close_tab(*d);
-                error("Could not read " + path_to_utf8(path));
+                error(say("Could not read {1}", { path_to_utf8(path) }));
                 return nullptr;
             }
             d->view.on_complete = [this] { later([this] { complete_here(); }); };
@@ -772,7 +817,7 @@ namespace fizznib
             catch (std::exception const& e) { abandon(); error(e.what()); return; }
         }
         p->panel.view.on_address = [this](std::string const& aAddress)
-            { if (aAddress.starts_with("https://") || aAddress.starts_with("http://") || aAddress.starts_with("mailto:")) open_externally(aAddress); else tell("Not opened: " + aAddress); };
+            { if (aAddress.starts_with("https://") || aAddress.starts_with("http://") || aAddress.starts_with("mailto:")) open_externally(aAddress); else tell(say("Not opened: {1}", { aAddress })); };
         p->panel.on_tell = [this](std::string const& aText) { tell(aText); };
         watch_tab(*p);
         remember_recent(aPath);
@@ -809,10 +854,10 @@ namespace fizznib
                 aDocument.conflict = true;
                 if (!aAsked)
                 {
-                    tell(name + " was changed by another program: not autosaved");
+                    tell(say("{1} was changed by another program: not autosaved", { name }));
                     return false;
                 }
-                if (ng::message_box::question(top(), tr("Save"), ng::string{ name + " has been changed by another program since it was opened here." },
+                if (ng::message_box::question(top(), tr("Save"), ng::string{ say("{1} has been changed by another program since it was opened here.", { name }) },
                     tr("Replace the other program's changes with yours?")) != ng::standard_button::Yes)
                     return false;
             }
@@ -824,7 +869,7 @@ namespace fizznib
         catch (std::exception const& e)
         {
             if (aAsked) error(e.what());
-            else tell(std::string{ "Not saved: " } + e.what());
+            else tell(say("Not saved: {1}", { e.what() }));
             return false;
         }
     }
@@ -847,7 +892,7 @@ namespace fizznib
             auto& d = **i;
             try
             {
-                if (d.view.changed_on_disk()) throw std::runtime_error{ "it was changed by another program" };
+                if (d.view.changed_on_disk()) throw std::runtime_error{ say("it was changed by another program") };
                 d.view.save();
             }
             catch (std::exception const& e)
@@ -858,13 +903,13 @@ namespace fizznib
                 try
                 {
                     d.view.save_copy(copy);
-                    later([this, copy, why] { error("The document could not be saved (" + why + ").\n\nYour text is in " + path_to_utf8(copy)); });
+                    later([this, copy, why] { error(say("The document could not be saved ({1}).", { why }) + "\n\n" + say("Your text is in {1}", { path_to_utf8(copy) })); });
                 }
                 catch (std::exception const&)
                 {
                     copy = fs::temp_directory_path() / copy.filename();
                     try { d.view.save_copy(copy); } catch (std::exception const&) {}
-                    later([this, copy, why] { error("The document could not be saved (" + why + ").\n\nYour text should be in " + path_to_utf8(copy)); });
+                    later([this, copy, why] { error(say("The document could not be saved ({1}).", { why }) + "\n\n" + say("Your text should be in {1}", { path_to_utf8(copy) })); });
                 }
             }
         }
@@ -911,12 +956,12 @@ namespace fizznib
             auto const d = current();
             if (!d) return;
             auto const name = trim(aTarget.substr(0, aTarget.find('#')));
-            if (!valid_file_name(name)) { tell("No document called " + aTarget); return; }
-            if (ng::message_box::question(top(), tr("New Note"), ng::string{ "There is no document called " + name + ". Create it?" }) != ng::standard_button::Yes) return;
+            if (!valid_file_name(name)) { tell(say("There is no document called {1}", { aTarget })); return; }
+            if (ng::message_box::question(top(), tr("New Note"), ng::string{ say("There is no document called {1}. Create it?", { name }) }) != ng::standard_button::Yes) return;
             auto const path = d->view.path().parent_path() / path_from_utf8(name + ".md");
             try
             {
-                if (fs::exists(path)) throw std::runtime_error{ path_to_utf8(path) + " already exists" };
+                if (fs::exists(path)) throw std::runtime_error{ say("{1} already exists", { path_to_utf8(path) }) };
                 write_file(path, "# " + name + "\n\n");
                 check_disk();
                 open(path, to_utf32(name).size() + 4);
@@ -935,15 +980,15 @@ namespace fizznib
         else if (static std::set<std::string> const images{ ".png", ".jpg", ".jpeg", ".svg" }; !file.empty() && fs::is_regular_file(path, ec) && images.contains(to_lower(path_to_utf8(path.extension())))) show_image(path);
         // (likewise only what other programs show, not what runs)
         else if (static std::set<std::string> const shown{ ".docx", ".odt", ".rtf", ".xlsx", ".ods", ".csv", ".pptx", ".odp", ".epub", ".gif", ".webp", ".bmp", ".tif", ".tiff", ".mp3", ".ogg", ".wav", ".flac", ".mp4", ".webm", ".mkv" }; !file.empty() && fs::is_regular_file(path, ec) && shown.contains(to_lower(path_to_utf8(path.extension())))) open_externally(path_to_utf8(path));
-        else tell("Not a document: " + aTarget);
+        else tell(say("Not a document: {1}", { aTarget }));
     }
 
     void main_window::open_source(std::string const& aKey)
     {
         auto const entry = iBibliography.find(aKey);
-        if (entry == iBibliography.end() || !iBibliographyPath) { tell("Not in the bibliography: " + aKey); return; }
+        if (entry == iBibliography.end() || !iBibliographyPath) { tell(say("Not in the bibliography: {1}", { aKey })); return; }
         auto const files = attachments(entry->second, *iBibliographyPath);
-        if (files.empty()) { tell("The bibliography has no PDF of " + entry->second.summary()); return; }
+        if (files.empty()) { tell(say("The bibliography has no PDF of {1}", { entry->second.summary() })); return; }
         std::vector<std::string> names;
         for (auto const& f : files) names.push_back(path_to_utf8(f.filename()));
         if (auto const i = files.size() == 1 ? std::optional<std::size_t>{ 0 } : choose("Open", names))
@@ -958,7 +1003,7 @@ namespace fizznib
         for (auto const& d : iDocuments)
             if (d->view.changed_on_disk())
             {
-                if (!d->view.dirty()) { auto const at = d->view.selected().first; if (d->view.load()) d->view.go_to(at); }
+                if (!d->view.dirty()) d->view.reload();
                 else d->conflict = true;
             }
         if (iWorkspace.refresh())
@@ -1036,7 +1081,7 @@ namespace fizznib
             };
             for (auto const& root : iWorkspace.tree()) entries.push_back(convert(convert, root, true));
         }
-        if (entries.empty()) entries.push_back({ iWorkspace.folders().empty() ? "Open a workspace: Ctrl+Shift+O" : "No documents", {}, {} });
+        if (entries.empty()) entries.push_back({ tr(iWorkspace.folders().empty() ? "Open a workspace: Ctrl+Shift+O" : "No documents").to_std_string(), {}, {} });
         iFiles.set_entries(std::move(entries));
 
         std::vector<std::pair<std::string, std::size_t>> tags;
@@ -1057,7 +1102,7 @@ namespace fizznib
         if (query.empty())
         {
             for (auto const& q : recent) entries.push_back({ q, [this, q] { iQuery.set_text(q); show_search(); }, {} });
-            iResults.set_entries({ { recent.empty() ? "Search for words, \"phrases\" or #tags" : "Searched for before", {}, std::move(entries) } });
+            iResults.set_entries({ { say(recent.empty() ? "Search for words, \"phrases\" or #tags" : "Searched for before"), {}, std::move(entries) } });
             return;
         }
         if (recent.empty() || recent.front() != query)
@@ -1067,12 +1112,12 @@ namespace fizznib
             if (recent.size() > 20) recent.resize(20);
             iSettings.set_all("search", recent);
         }
-        if (!iSearchIn.empty()) entries.push_back({ "Only in " + path_to_utf8(iSearchIn.filename()) + " (click to search everywhere)", [this] { iSearchIn.clear(); show_search(); }, {} });
+        if (!iSearchIn.empty()) entries.push_back({ say("Only in {1} (click to search everywhere)", { path_to_utf8(iSearchIn.filename()) }), [this] { iSearchIn.clear(); show_search(); }, {} });
         save_all(); // (it's the files that are searched)
         std::size_t shown = 0;
         for (auto const& r : search(iWorkspace, query, iSearchIn))
         {
-            if (++shown > 200) { entries.push_back({ "More documents match: narrow the search", {}, {} }); break; }
+            if (++shown > 200) { entries.push_back({ say("More documents match: narrow the search"), {}, {} }); break; }
             auto const path = r.path;
             list_entry e{ iWorkspace.documents().at(path).display_name(), [this, path] { open(path); }, {}, shown <= 20 };
             for (std::size_t i = 0; i < std::min<std::size_t>(r.hits.size(), 20); ++i)
@@ -1084,7 +1129,7 @@ namespace fizznib
             }
             entries.push_back(std::move(e));
         }
-        if (shown == 0) entries.push_back({ "Nothing found", {}, {} });
+        if (shown == 0) entries.push_back({ tr("Nothing found").to_std_string(), {}, {} });
         iResults.set_entries(std::move(entries));
     }
 
@@ -1101,36 +1146,36 @@ namespace fizznib
                 // under the last heading of a higher level
                 auto* list = &outline;
                 for (int level = 1; level < h.level && !list->empty(); ++level) list = &list->back().children;
-                list->push_back({ h.text.empty() ? "(untitled)" : h.text, go(h.position), {} });
+                list->push_back({ h.text.empty() ? say("(untitled)") : h.text, go(h.position), {} });
             }
             auto const document_entry = [&](fs::path const& p) { return list_entry{ iWorkspace.documents().at(p).display_name(), [this, p] { open(p); }, {} }; };
-            list_entry to{ "Links to", {}, {} }, from{ "Linked from", {}, {} }, tagged{ "Shares tags with", {}, {} };
+            list_entry to{ say("Links to"), {}, {} }, from{ say("Linked from"), {}, {} }, tagged{ say("Shares tags with"), {}, {} };
             for (auto const& l : content.wikiLinks)
                 if (auto const p = iWorkspace.resolve(l.target)) to.children.push_back(document_entry(*p));
-                else to.children.push_back({ l.target + " (not found)", go(l.first), {} });
+                else to.children.push_back({ say("{1} (not found)", { l.target }), go(l.first), {} });
             for (auto const& p : iWorkspace.backlinks(path)) from.children.push_back(document_entry(p));
             for (auto const& [p, count] : iWorkspace.related(path)) tagged.children.push_back(document_entry(p));
-            list_entry others{ "Other files in the folder", {}, {}, false };
+            list_entry others{ say("Other files in the folder"), {}, {}, false };
             for (auto const& f : other_files(path.parent_path()))
                 if (others.children.size() < 200) others.children.push_back({ path_to_utf8(f.filename()), [this, f] { if (is_pdf(f)) open_pdf(f); else open_externally(path_to_utf8(f)); }, {}, true, {}, path_to_utf8(f) });
             for (auto* e : { &to, &from, &tagged, &others }) if (!e->children.empty()) related.push_back(std::move(*e));
             for (auto const& key : content.citations)
                 if (auto const b = iBibliography.find(key); b != iBibliography.end()) references.push_back({ b->second.summary(), {}, {} });
-                else references.push_back({ "@" + key + (iBibliography.empty() ? "" : " (not in the bibliography)"), {}, {} });
+                else references.push_back({ iBibliography.empty() ? "@" + key : say("{1} (not in the bibliography)", { "@" + key }), {}, {} });
         }
         else if (auto const p = current_pdf())
             for (auto const& c : p->panel.view.content().contents())
             {
                 auto* list = &outline;
                 for (int depth = 0; depth < c.depth && !list->empty(); ++depth) list = &list->back().children;
-                list->push_back({ c.title.empty() ? "(untitled)" : c.title, c.page ? std::function<void()>{ [this, path = p->panel.view.path(), page = *c.page] { if (auto const x = find_pdf(path)) x->panel.view.go_to(page); } } : std::function<void()>{}, {}, c.depth < 1 });
+                list->push_back({ c.title.empty() ? say("(untitled)") : c.title, c.page ? std::function<void()>{ [this, path = p->panel.view.path(), page = *c.page] { if (auto const x = find_pdf(path)) x->panel.view.go_to(page); } } : std::function<void()>{}, {}, c.depth < 1 });
             }
-        if (outline.empty()) outline.push_back({ "No headings", {}, {} });
-        if (related.empty()) related.push_back({ "No links", {}, {} });
-        if (references.empty()) references.push_back({ "No citations", {}, {} });
+        if (outline.empty()) outline.push_back({ tr("No headings").to_std_string(), {}, {} });
+        if (related.empty()) related.push_back({ tr("No links").to_std_string(), {}, {} });
+        if (references.empty()) references.push_back({ tr("No citations").to_std_string(), {}, {} });
         if (!iBibliography.empty())
         {
-            list_entry all{ "Insert a citation", {}, {}, false };
+            list_entry all{ say("Insert a citation"), {}, {}, false };
             for (auto const& [key, b] : iBibliography)
                 all.children.push_back({ b.summary(), [this, key]
                     {
@@ -1165,7 +1210,7 @@ namespace fizznib
             text = tr("Ln").to_std_string() + " " + std::to_string(line) + ", " + tr("Col").to_std_string() + " " + std::to_string(column) + "    ";
             if (s.first != s.last) text += std::to_string(analyse(std::u32string_view{ t }.substr(s.first, s.last - s.first)).stats.words) + " " + tr("selected of").to_std_string() + " ";
             text += std::to_string(stats.words) + " " + tr("words").to_std_string() + "    " + std::to_string(stats.characters) + " " + tr("characters").to_std_string();
-            if (auto const target = iLog.target(d->view.path())) text += "    " + std::to_string(stats.words * 100 / *target) + "% of " + std::to_string(*target);
+            if (auto const target = iLog.target(d->view.path())) text += "    " + say("{1}% of {2}", { std::to_string(stats.words * 100 / *target), std::to_string(*target) });
             set_title_text(ng::string{ path_to_utf8(d->view.path().filename()) + " - FizzNib" });
         }
         else if (auto const p = current_pdf()) set_title_text(ng::string{ path_to_utf8(p->panel.view.path().filename()) + " - FizzNib" });
@@ -1175,7 +1220,7 @@ namespace fizznib
         if (iPomodoro.current() != pomodoro::phase::Stopped)
         {
             auto const left = iPomodoro.left(pomodoro::clock::now()).count();
-            text = std::string{ iPomodoro.current() == pomodoro::phase::Work ? "Work " : "Break " } + std::to_string(left / 60) + ":" + (left % 60 < 10 ? "0" : "") + std::to_string(left % 60) + "    " + text;
+            text = say(iPomodoro.current() == pomodoro::phase::Work ? "Work" : "Break") + " " + std::to_string(left / 60) + ":" + (left % 60 < 10 ? "0" : "") + std::to_string(left % 60) + "    " + text;
         }
         if (iCounts.text().to_std_string() != text) iCounts.set_text(ng::string{ text });
     }
@@ -1348,17 +1393,18 @@ namespace fizznib
             {
             case find_bar::command::Next: case find_bar::command::Previous:
                 if (view.find_next(query, aCommand == find_bar::command::Next)) iStatus.clear_message();
-                else iStatus.set_message(ng::string{ "Not found: " + query.what });
+                else iStatus.set_message(ng::string{ say("Not found: {1}", { query.what }) });
                 break;
             case find_bar::command::All:
-                iStatus.set_message(ng::string{ std::to_string(view.mark_all(query)) + " found" });
+                iStatus.set_message(ng::string{ say("Found: {1}", { std::to_string(view.mark_all(query)) }) });
                 break;
             case find_bar::command::Replace:
-                view.replace_found(query);
-                if (!view.find_next(query, true)) iStatus.set_message(ng::string{ "Not found: " + query.what });
+                if (view.replace_found(query)) aDocument.find.replaced(view);
+                if (!view.find_next(query, true)) iStatus.set_message(ng::string{ say("Not found: {1}", { query.what }) });
                 break;
             case find_bar::command::ReplaceAll:
-                tell(std::to_string(view.replace_all(query)) + " replaced");
+                if (auto const count = view.replace_all(query); count != 0) { tell(say("Replaced: {1}", { std::to_string(count) })); aDocument.find.replaced(view); }
+                else iStatus.set_message(ng::string{ say("Not found: {1}", { query.what }) });
                 break;
             case find_bar::command::Close:
                 break;
@@ -1377,7 +1423,7 @@ namespace fizznib
         auto const source = d->view.path();
         auto suggested = source;
         suggested.replace_extension(aFormat.extension);
-        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ "Export", path_to_utf8(suggested), { "*" + aFormat.extension }, aFormat.name });
+        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ say("Export"), path_to_utf8(suggested), { "*" + aFormat.extension }, aFormat.name });
         if (!chosen) return;
         auto target = path_from_utf8(*chosen);
         if (target.extension().empty()) target += aFormat.extension;
@@ -1494,7 +1540,7 @@ namespace fizznib
         auto const from = d->view.path();
         auto const name = ask("Rename", "New name", path_to_utf8(from.filename()));
         if (!name) return;
-        if (!valid_file_name(*name)) { error("A file can't be called " + *name); return; }
+        if (!valid_file_name(*name)) { error(say("A file can't be called {1}", { *name })); return; }
         auto to = from.parent_path() / path_from_utf8(*name);
         if (!is_document(to)) to += from.extension();
         if (to == from) return;
@@ -1539,7 +1585,7 @@ namespace fizznib
         auto const d = current();
         if (!d) return;
         auto const path = d->view.path();
-        if (ng::message_box::question(top(), tr("Move to Trash"), ng::string{ "Move " + path_to_utf8(path.filename()) + " to the trash?" }) != ng::standard_button::Yes) return;
+        if (ng::message_box::question(top(), tr("Move to Trash"), ng::string{ say("Move {1} to the trash?", { path_to_utf8(path.filename()) }) }) != ng::standard_button::Yes) return;
         if (!save(*d, true)) return; // (what goes to the trash is the text as it is here)
         try { move_to_trash(path); }
         catch (std::exception const& e) { error(e.what()); return; }
@@ -1556,9 +1602,9 @@ namespace fizznib
     {
         auto const name = ask("New Folder", "Name");
         if (!name) return;
-        if (!valid_file_name(*name)) { error("A folder can't be called " + *name); return; }
+        if (!valid_file_name(*name)) { error(say("A folder can't be called {1}", { *name })); return; }
         std::error_code ec;
-        if (!fs::create_directory(parent / path_from_utf8(*name), ec)) error(ec ? ec.message() : *name + " already exists");
+        if (!fs::create_directory(parent / path_from_utf8(*name), ec)) error(ec ? ec.message() : say("{1} already exists", { *name }));
         check_disk();
     }
 
@@ -1573,7 +1619,7 @@ namespace fizznib
         save_all();
         auto const changes = rename_tag(iWorkspace, plain(*from), plain(*to));
         if (changes.empty()) { tell("No document has that tag"); return; }
-        if (ng::message_box::question(top(), tr("Rename Tag"), ng::string{ "Change " + std::to_string(changes.size()) + " documents?" }) != ng::standard_button::Yes) return;
+        if (ng::message_box::question(top(), tr("Rename Tag"), ng::string{ say("Documents to change: {1}. Change them?", { std::to_string(changes.size()) }) }) != ng::standard_button::Yes) return;
         try { for (auto const& c : changes) write_file(c.path, c.contents); }
         catch (std::exception const& e) { error(e.what()); }
         check_disk();
@@ -1591,7 +1637,7 @@ namespace fizznib
         save_all();
         auto const format = std::find_if(export_formats().begin(), export_formats().end(), [&](export_format const& f) { return !p->formats.empty() && f.name == p->formats.front(); });
         auto const& f = format == export_formats().end() ? export_formats().front() : *format;
-        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ "Export Project", path_to_utf8(folder / path_from_utf8(expand_file_name(p->title, "") + f.extension)), { "*" + f.extension }, f.name });
+        auto const chosen = ng::save_file_dialog(*this, ng::file_dialog_spec{ say("Export Project"), path_to_utf8(folder / path_from_utf8(expand_file_name(p->title, "") + f.extension)), { "*" + f.extension }, f.name });
         if (!chosen) return;
         auto const target = path_from_utf8(*chosen);
         if (is_document(target) && iWorkspace.documents().contains(target)) { error("A project can't be exported over one of its documents."); return; }
@@ -1614,14 +1660,16 @@ namespace fizznib
     {
         std::size_t words = 0, characters = 0;
         for (auto const& [path, d] : iWorkspace.documents()) { words += d.content.stats.words; characters += d.content.stats.characters; }
-        auto const text = "Written today: " + std::to_string(iLog.today()) + " words\nAverage day: " + std::to_string(static_cast<long long>(iLog.average())) + " words\n\nDocuments: " +
-            std::to_string(iWorkspace.documents().size()) + "\nWords: " + std::to_string(words) + "\nCharacters: " + std::to_string(characters) + "\nTags: " + std::to_string(iWorkspace.tags().size());
-        ng::message_box::information(top(), tr("Statistics"), "Statistics", ng::string{ text });
+        auto const number = [](auto aNumber) { return std::to_string(aNumber); };
+        auto const text = say("Words written today: {1}", { number(iLog.today()) }) + "\n" + say("Words on an average day: {1}", { number(static_cast<long long>(iLog.average())) }) + "\n\n" +
+            say("Documents: {1}", { number(iWorkspace.documents().size()) }) + "\n" + say("Words: {1}", { number(words) }) + "\n" + say("Characters: {1}", { number(characters) }) + "\n" +
+            say("Tags: {1}", { number(iWorkspace.tags().size()) });
+        ng::message_box::information(top(), tr("Statistics"), tr("Statistics"), ng::string{ text });
     }
 
     void main_window::open_dictionary()
     {
-        auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ "Open Dictionary", {}, { "*.dic" }, "Hunspell Dictionaries" });
+        auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ say("Open Dictionary"), {}, { "*.dic" }, say("Hunspell Dictionaries") });
         if (!paths || paths->empty()) return;
         auto const dic = path_from_utf8(paths->front());
         try
@@ -1646,7 +1694,7 @@ namespace fizznib
         else if (!iWorkspace.folders().empty()) folder = iWorkspace.folders().front();
         else { error("Open a workspace first, for the imported files to go in."); return; }
         if (iExport.valid()) { tell("An export or import is still running"); return; }
-        auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ "Import", {}, { "*.docx", "*.odt", "*.html", "*.tex", "*.rst", "*.org", "*.epub", "*.rtf" }, "Documents" });
+        auto const paths = ng::open_file_dialog(*this, ng::file_dialog_spec{ say("Import"), {}, { "*.docx", "*.odt", "*.html", "*.tex", "*.rst", "*.org", "*.epub", "*.rtf" }, say("Documents") });
         if (!paths || paths->empty()) return;
         auto const source = path_from_utf8(paths->front());
         auto const target = unused_path(folder / (path_to_utf8(source.stem()) + ".md"));
@@ -1687,7 +1735,7 @@ namespace fizznib
             if (dialog.exec() != ng::dialog_result::Accepted) return;
             settings = dialog.settings();
         }
-        catch (std::exception const& e) { error(std::string{ "The document couldn't be printed.\n\n" } + e.what()); return; }
+        catch (std::exception const& e) { error(say("The document couldn't be printed.") + "\n\n" + e.what()); return; }
         iSettings.set("printer", settings.printer);
         iSettings.set("paper", settings.paper.name);
         iSettings.set("paper-width", std::to_string(settings.paper.extents.cx));
@@ -1697,7 +1745,7 @@ namespace fizznib
         iSettings.set("print-images", settings.method == ng::print_method::Images ? "true" : "false");
         iSettings.set("print-resolution", std::to_string(settings.resolution));
         iSettings.set("print-color", settings.color ? "true" : "false");
-        tell(settings.file.empty() ? std::string{ "Printed" } : "Saved " + settings.file);
+        tell(settings.file.empty() ? say("Printed") : say("Saved {1}", { settings.file }));
     }
 
     void main_window::edit_stylesheet()

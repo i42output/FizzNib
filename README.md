@@ -7,7 +7,7 @@
 
 A Markdown workbench for notes and academic writing, written in C++23 with [neoGFX](https://github.com/i42output/neoGFX).
 
-FizzNib sets out to do what [Zettlr](https://github.com/Zettlr/Zettlr) does, without Electron.
+FizzNib sets out to do what [Zettlr](https://github.com/Zettlr/Zettlr) does, without *Electron*.
 FizzNib is new code with its own design being a separate project, not made or endorsed by Zettlr's authors.
 
 ## Building
@@ -34,7 +34,7 @@ With [NSIS](https://nsis.sourceforge.io) installed, on Windows:
     cd ../fizznib-build
     cpack -C Release
 
-makes `FizzNib-1.0.0-setup.exe`, with the program, `emoji.zip`, and the DLLs from the Vulkan SDK that it needs (`shaderc_shared.dll` and
+makes `FizzNib-1.0.1-setup.exe`, with the program, `emoji.zip`, and the DLLs from the Vulkan SDK that it needs (`shaderc_shared.dll` and
 `spirv-cross-c-shared.dll`).
 
 ## Layout
@@ -56,7 +56,7 @@ makes `FizzNib-1.0.0-setup.exe`, with the program, `emoji.zip`, and the DLLs fro
 * Autosave (which never overwrites another program's changes), undo and redo, find and replace, light and dark modes, word counts
 
 * A rendered view beside the editor, with images and math, that CSS can restyle (View > Rendered View Style)
-* Images, math and links shown within the text as you write; Vim's and Emacs' keys; grammar, by a LanguageTool server that you choose; English, French, German and Spanish
+* Images, math and links shown within the text as you write; Vim's and Emacs' keys; grammar, by a LanguageTool server that you choose; English, Chinese, Danish, Finnish, French, German, Japanese, Norwegian, Polish, Portuguese, Spanish, Swedish and Ukrainian
 * Tables: inserting, tidying, rows, columns and alignment; text transforms; snippets; autocorrection; completion (Ctrl+Space)
 * Spelling with Hunspell dictionaries; writing targets, statistics and a Pomodoro timer
 * Renaming and moving files (links to them follow), duplicating, trashing, renaming tags, projects, import and printing with Pandoc

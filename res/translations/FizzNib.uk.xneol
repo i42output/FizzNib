@@ -1,0 +1,2076 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xneol xmlns="https://neogfx.org/xneol" version="1.0"
+	srcLang="en-GB" trgLang="uk">
+	<text>
+		<source>Files</source>
+		<target>Файли</target>
+	</text>
+	<text>
+		<source>Search</source>
+		<target>Пошук</target>
+	</text>
+	<text>
+		<source>Tags</source>
+		<target>Теги</target>
+	</text>
+	<text>
+		<source>Contents</source>
+		<target>Зміст</target>
+	</text>
+	<text>
+		<source>Links</source>
+		<target>Посилання</target>
+	</text>
+	<text>
+		<source>References</source>
+		<target>Джерела</target>
+	</text>
+	<text>
+		<source>&amp;File</source>
+		<target>&amp;Файл</target>
+	</text>
+	<text>
+		<source>&amp;New Note</source>
+		<target>Н&amp;ова нотатка</target>
+	</text>
+	<text>
+		<source>&amp;Open File...</source>
+		<target>Відкрити &amp;файл...</target>
+	</text>
+	<text>
+		<source>New Note from Tem&amp;plate...</source>
+		<target>Нова нотатка з &amp;шаблону...</target>
+	</text>
+	<text>
+		<source>Open &amp;Recent...</source>
+		<target>В&amp;ідкрити нещодавні...</target>
+	</text>
+	<text>
+		<source>Open &amp;Workspace...</source>
+		<target>Відкрити &amp;робочу область...</target>
+	</text>
+	<text>
+		<source>Open Workspace</source>
+		<target>Відкрити робочу область</target>
+	</text>
+	<text>
+		<source>Close Wor&amp;kspace</source>
+		<target>Закрити робо&amp;чу область</target>
+	</text>
+	<text>
+		<source>&amp;Save</source>
+		<target>З&amp;берегти</target>
+	</text>
+	<text>
+		<source>Save A&amp;ll</source>
+		<target>Зб&amp;ерегти все</target>
+	</text>
+	<text>
+		<source>&amp;Close Tab</source>
+		<target>З&amp;акрити вкладку</target>
+	</text>
+	<text>
+		<source>&amp;Export</source>
+		<target>Е&amp;кспортувати</target>
+	</text>
+	<text>
+		<source>With Profile...</source>
+		<target>З профілем...</target>
+	</text>
+	<text>
+		<source>&amp;Import...</source>
+		<target>І&amp;мпортувати...</target>
+	</text>
+	<text>
+		<source>Import Te&amp;xtbundle...</source>
+		<target>Імпортувати &amp;Textbundle...</target>
+	</text>
+	<text>
+		<source>&amp;Print...</source>
+		<target>&amp;Друк...</target>
+	</text>
+	<text>
+		<source>Open &amp;Bibliography...</source>
+		<target>Відкр&amp;ити бібліографію...</target>
+	</text>
+	<text>
+		<source>Rena&amp;me...</source>
+		<target>Пере&amp;йменувати...</target>
+	</text>
+	<text>
+		<source>Mo&amp;ve to Folder...</source>
+		<target>&amp;Перемістити до теки...</target>
+	</text>
+	<text>
+		<source>D&amp;uplicate</source>
+		<target>Д&amp;ублювати</target>
+	</text>
+	<text>
+		<source>Move to T&amp;rash</source>
+		<target>Перемістити до &amp;смітника</target>
+	</text>
+	<text>
+		<source>New &amp;Folder...</source>
+		<target>Нова &amp;тека...</target>
+	</text>
+	<text>
+		<source>Pro&amp;ject</source>
+		<target>Про&amp;єкт</target>
+	</text>
+	<text>
+		<source>Edit Project...</source>
+		<target>Редагувати проєкт...</target>
+	</text>
+	<text>
+		<source>Export Project...</source>
+		<target>Експортувати проєкт...</target>
+	</text>
+	<text>
+		<source>Ne&amp;w Window</source>
+		<target>&amp;Нове вікно</target>
+	</text>
+	<text>
+		<source>Close W&amp;indow</source>
+		<target>&amp;Закрити вікно</target>
+	</text>
+	<text>
+		<source>E&amp;xit</source>
+		<target>&amp;Вийти</target>
+	</text>
+	<text>
+		<source>&amp;Go</source>
+		<target>&amp;Перехід</target>
+	</text>
+	<text>
+		<source>&amp;Find in Document</source>
+		<target>&amp;Знайти в документі</target>
+	</text>
+	<text>
+		<source>Find &amp;Next</source>
+		<target>Знайти &amp;наступне</target>
+	</text>
+	<text>
+		<source>Find &amp;Previous</source>
+		<target>Знайти &amp;попереднє</target>
+	</text>
+	<text>
+		<source>Search &amp;Workspace</source>
+		<target>&amp;Шукати в робочій області</target>
+	</text>
+	<text>
+		<source>Search This &amp;Folder</source>
+		<target>Шукати &amp;в цій теці</target>
+	</text>
+	<text>
+		<source>&amp;Replace in Results...</source>
+		<target>Замінити в &amp;результатах...</target>
+	</text>
+	<text>
+		<source>F&amp;ilter Files</source>
+		<target>&amp;Фільтрувати файли</target>
+	</text>
+	<text>
+		<source>&amp;Links between Documents...</source>
+		<target>Посилання &amp;між документами...</target>
+	</text>
+	<text>
+		<source>&amp;Command...</source>
+		<target>&amp;Команда...</target>
+	</text>
+	<text>
+		<source>Next Tab</source>
+		<target>Наступна вкладка</target>
+	</text>
+	<text>
+		<source>Previous Tab</source>
+		<target>Попередня вкладка</target>
+	</text>
+	<text>
+		<source>F&amp;ormat</source>
+		<target>Ф&amp;ормат</target>
+	</text>
+	<text>
+		<source>&amp;Bold</source>
+		<target>&amp;Жирний</target>
+	</text>
+	<text>
+		<source>&amp;Italic</source>
+		<target>&amp;Курсив</target>
+	</text>
+	<text>
+		<source>&amp;Code</source>
+		<target>К&amp;од</target>
+	</text>
+	<text>
+		<source>&amp;Highlight</source>
+		<target>&amp;Виділення</target>
+	</text>
+	<text>
+		<source>&amp;Strikethrough</source>
+		<target>&amp;Закреслення</target>
+	</text>
+	<text>
+		<source>H&amp;eading</source>
+		<target>З&amp;аголовок</target>
+	</text>
+	<text>
+		<source>None</source>
+		<target>Немає</target>
+	</text>
+	<text>
+		<source>Heading 1</source>
+		<target>Заголовок 1</target>
+	</text>
+	<text>
+		<source>Heading 2</source>
+		<target>Заголовок 2</target>
+	</text>
+	<text>
+		<source>Heading 3</source>
+		<target>Заголовок 3</target>
+	</text>
+	<text>
+		<source>Heading 4</source>
+		<target>Заголовок 4</target>
+	</text>
+	<text>
+		<source>Heading 5</source>
+		<target>Заголовок 5</target>
+	</text>
+	<text>
+		<source>Heading 6</source>
+		<target>Заголовок 6</target>
+	</text>
+	<text>
+		<source>Bulleted &amp;List</source>
+		<target>&amp;Маркований список</target>
+	</text>
+	<text>
+		<source>&amp;Task List</source>
+		<target>&amp;Список завдань</target>
+	</text>
+	<text>
+		<source>Block &amp;Quote</source>
+		<target>&amp;Блок цитати</target>
+	</text>
+	<text>
+		<source>Lin&amp;k</source>
+		<target>&amp;Посилання</target>
+	</text>
+	<text>
+		<source>Ima&amp;ge...</source>
+		<target>Зоб&amp;раження...</target>
+	</text>
+	<text>
+		<source>Foot&amp;note</source>
+		<target>В&amp;иноска</target>
+	</text>
+	<text>
+		<source>Insert I&amp;D</source>
+		<target>Вставити &amp;ідентифікатор</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Up</source>
+		<target>П&amp;еремістити розділ вгору</target>
+	</text>
+	<text>
+		<source>Move Section &amp;Down</source>
+		<target>Переміс&amp;тити розділ вниз</target>
+	</text>
+	<text>
+		<source>&amp;Table</source>
+		<target>&amp;Таблиця</target>
+	</text>
+	<text>
+		<source>&amp;Insert Table</source>
+		<target>&amp;Вставити таблицю</target>
+	</text>
+	<text>
+		<source>&amp;Tidy</source>
+		<target>&amp;Упорядкувати</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Above</source>
+		<target>Вставити &amp;рядок вище</target>
+	</text>
+	<text>
+		<source>Insert Row &amp;Below</source>
+		<target>Вставити рядок &amp;нижче</target>
+	</text>
+	<text>
+		<source>&amp;Delete Row</source>
+		<target>В&amp;идалити рядок</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Left</source>
+		<target>Вставити &amp;стовпець ліворуч</target>
+	</text>
+	<text>
+		<source>Insert Column to the &amp;Right</source>
+		<target>Вставити стовпець &amp;праворуч</target>
+	</text>
+	<text>
+		<source>Delete &amp;Column</source>
+		<target>Ви&amp;далити стовпець</target>
+	</text>
+	<text>
+		<source>Align Left</source>
+		<target>Вирівняти ліворуч</target>
+	</text>
+	<text>
+		<source>Align Centre</source>
+		<target>Вирівняти по центру</target>
+	</text>
+	<text>
+		<source>Align Right</source>
+		<target>Вирівняти праворуч</target>
+	</text>
+	<text>
+		<source>T&amp;ools</source>
+		<target>&amp;Інструменти</target>
+	</text>
+	<text>
+		<source>&amp;Transform</source>
+		<target>&amp;Перетворити</target>
+	</text>
+	<text>
+		<source>Title Case</source>
+		<target>Кожне Слово З Великої Літери</target>
+	</text>
+	<text>
+		<source>Sentence case</source>
+		<target>Як у реченні</target>
+	</text>
+	<text>
+		<source>Remove Line Breaks</source>
+		<target>Вилучити розриви рядків</target>
+	</text>
+	<text>
+		<source>Remove Repeated Spaces</source>
+		<target>Вилучити повторні пробіли</target>
+	</text>
+	<text>
+		<source>Straighten Quotes</source>
+		<target>Зробити лапки прямими</target>
+	</text>
+	<text>
+		<source>Curl Quotes</source>
+		<target>Зробити лапки друкарськими</target>
+	</text>
+	<text>
+		<source>Double to Single Quotes</source>
+		<target>Подвійні лапки на одинарні</target>
+	</text>
+	<text>
+		<source>Single to Double Quotes</source>
+		<target>Одинарні лапки на подвійні</target>
+	</text>
+	<text>
+		<source>Quotes to Italics</source>
+		<target>Лапки на курсив</target>
+	</text>
+	<text>
+		<source>Italics to Quotes</source>
+		<target>Курсив на лапки</target>
+	</text>
+	<text>
+		<source>Add Spaces Around Em Dashes</source>
+		<target>Додати пробіли навколо довгих тире</target>
+	</text>
+	<text>
+		<source>Remove Spaces Around Em Dashes</source>
+		<target>Вилучити пробіли навколо довгих тире</target>
+	</text>
+	<text>
+		<source>Remove Invisible Characters</source>
+		<target>Вилучити невидимі символи</target>
+	</text>
+	<text>
+		<source>Pre&amp;ferences...</source>
+		<target>&amp;Налаштування...</target>
+	</text>
+	<text>
+		<source>Preferences</source>
+		<target>Налаштування</target>
+	</text>
+	<text>
+		<source>Shortc&amp;uts...</source>
+		<target>Спо&amp;лучення клавіш...</target>
+	</text>
+	<text>
+		<source>Te&amp;mplates, Snippets, Profiles and Commands...</source>
+		<target>&amp;Шаблони, фрагменти, профілі та команди...</target>
+	</text>
+	<text>
+		<source>R&amp;un a Command on This Document...</source>
+		<target>&amp;Виконати команду для цього документа...</target>
+	</text>
+	<text>
+		<source>Formatted &amp;References</source>
+		<target>&amp;Оформлені джерела</target>
+	</text>
+	<text>
+		<source>&amp;Complete</source>
+		<target>&amp;Доповнити</target>
+	</text>
+	<text>
+		<source>Rename Ta&amp;g...</source>
+		<target>Перейменувати &amp;тег...</target>
+	</text>
+	<text>
+		<source>Open &amp;Dictionary...</source>
+		<target>В&amp;ідкрити словник...</target>
+	</text>
+	<text>
+		<source>Check &amp;Spelling On/Off</source>
+		<target>Перевірка орфографії &amp;увімк./вимк.</target>
+	</text>
+	<text>
+		<source>&amp;Add Word to Dictionary</source>
+		<target>Дод&amp;ати слово до словника</target>
+	</text>
+	<text>
+		<source>&amp;Look for Problems...</source>
+		<target>Шу&amp;кати проблеми...</target>
+	</text>
+	<text>
+		<source>Check Gramma&amp;r...</source>
+		<target>Перевірити &amp;граматику...</target>
+	</text>
+	<text>
+		<source>Show &amp;Problems On/Off</source>
+		<target>Пока&amp;з проблем увімк./вимк.</target>
+	</text>
+	<text>
+		<source>Readabilit&amp;y On/Off</source>
+		<target>&amp;Читабельність увімк./вимк.</target>
+	</text>
+	<text>
+		<source>Auto&amp;correct On/Off</source>
+		<target>Автов&amp;иправлення увімк./вимк.</target>
+	</text>
+	<text>
+		<source>Writing Tar&amp;get...</source>
+		<target>&amp;Мета письма...</target>
+	</text>
+	<text>
+		<source>S&amp;tatistics</source>
+		<target>&amp;Статистика</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Start/Stop</source>
+		<target>&amp;Pomodoro старт/стоп</target>
+	</text>
+	<text>
+		<source>&amp;View</source>
+		<target>&amp;Вигляд</target>
+	</text>
+	<text>
+		<source>&amp;Rendered View</source>
+		<target>&amp;Готовий вигляд</target>
+	</text>
+	<text>
+		<source>Rendered View St&amp;yle...</source>
+		<target>&amp;Стиль готового вигляду...</target>
+	</text>
+	<text>
+		<source>&amp;Split</source>
+		<target>&amp;Розділити</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane on the &amp;Right</source>
+		<target>Перемістити вкладку на нову панель правору&amp;ч</target>
+	</text>
+	<text>
+		<source>Move Tab to New Pane &amp;Below</source>
+		<target>Перемістити &amp;вкладку на нову панель унизу</target>
+	</text>
+	<text>
+		<source>Move Tab to Ne&amp;xt Pane</source>
+		<target>Перемістити вкладку &amp;на наступну панель</target>
+	</text>
+	<text>
+		<source>Move Tab to New &amp;Window</source>
+		<target>Перемістити вкладку &amp;до нового вікна</target>
+	</text>
+	<text>
+		<source>Fold &amp;Section</source>
+		<target>&amp;Згорнути розділ</target>
+	</text>
+	<text>
+		<source>U&amp;nfold Section</source>
+		<target>Р&amp;озгорнути розділ</target>
+	</text>
+	<text>
+		<source>Fold &amp;All Sections</source>
+		<target>Згорн&amp;ути всі розділи</target>
+	</text>
+	<text>
+		<source>Unfold All Sec&amp;tions</source>
+		<target>Розгорну&amp;ти всі розділи</target>
+	</text>
+	<text>
+		<source>&amp;Zoom In</source>
+		<target>З&amp;більшити</target>
+	</text>
+	<text>
+		<source>Zoom &amp;Out</source>
+		<target>З&amp;меншити</target>
+	</text>
+	<text>
+		<source>Act&amp;ual Size</source>
+		<target>&amp;Фактичний розмір</target>
+	</text>
+	<text>
+		<source>&amp;Dark Mode</source>
+		<target>Т&amp;емний режим</target>
+	</text>
+	<text>
+		<source>&amp;Line Numbers</source>
+		<target>Номер&amp;и рядків</target>
+	</text>
+	<text>
+		<source>Fo&amp;cus on Paragraph</source>
+		<target>Зосередитися на &amp;абзаці</target>
+	</text>
+	<text>
+		<source>T&amp;ypewriter Mode</source>
+		<target>Ре&amp;жим друкарської машинки</target>
+	</text>
+	<text>
+		<source>Spaces and Ta&amp;bs</source>
+		<target>Пробіли &amp;й табуляції</target>
+	</text>
+	<text>
+		<source>Previe&amp;ws in the Text</source>
+		<target>Попередн&amp;ій перегляд у тексті</target>
+	</text>
+	<text>
+		<source>Formatting Toolbar for Selections</source>
+		<target>Панель форматування для виділеного</target>
+	</text>
+	<text>
+		<source>Tool&amp;bar</source>
+		<target>Пане&amp;ль інструментів</target>
+	</text>
+	<text>
+		<source>Distraction-&amp;Free</source>
+		<target>Без відволі&amp;кань</target>
+	</text>
+	<text>
+		<source>&amp;Files Panel</source>
+		<target>Панел&amp;ь файлів</target>
+	</text>
+	<text>
+		<source>&amp;Document Panel</source>
+		<target>&amp;Панель документа</target>
+	</text>
+	<text>
+		<source>&amp;Autosave On/Off</source>
+		<target>Автозбереженн&amp;я увімк./вимк.</target>
+	</text>
+	<text>
+		<source>&amp;Help</source>
+		<target>&amp;Довідка</target>
+	</text>
+	<text>
+		<source>&amp;Welcome...</source>
+		<target>&amp;Вітаємо...</target>
+	</text>
+	<text>
+		<source>Look for a &amp;New Version...</source>
+		<target>&amp;Шукати нову версію...</target>
+	</text>
+	<text>
+		<source>La&amp;nguage...</source>
+		<target>&amp;Мова...</target>
+	</text>
+	<text>
+		<source>Language</source>
+		<target>Мова</target>
+	</text>
+	<text>
+		<source>&amp;Log...</source>
+		<target>&amp;Журнал...</target>
+	</text>
+	<text>
+		<source>Log</source>
+		<target>Журнал</target>
+	</text>
+	<text>
+		<source>&amp;About FizzNib</source>
+		<target>&amp;Про FizzNib</target>
+	</text>
+	<text>
+		<source>About FizzNib</source>
+		<target>Про FizzNib</target>
+	</text>
+	<text>
+		<source>Save</source>
+		<target>Зберегти</target>
+	</text>
+	<text>
+		<source>Replace the other program's changes with yours?</source>
+		<target>Замінити зміни іншої програми вашими?</target>
+	</text>
+	<text>
+		<source>Folder for the New Note</source>
+		<target>Тека для нової нотатки</target>
+	</text>
+	<text>
+		<source>New Note</source>
+		<target>Нова нотатка</target>
+	</text>
+	<text>
+		<source>An export is still running</source>
+		<target>Експорт іще триває</target>
+	</text>
+	<text>
+		<source>A document can't be exported over itself.</source>
+		<target>Документ не можна експортувати поверх нього самого.</target>
+	</text>
+	<text>
+		<source>Exporting...</source>
+		<target>Експортування...</target>
+	</text>
+	<text>
+		<source>Nothing to complete</source>
+		<target>Немає чого доповнювати</target>
+	</text>
+	<text>
+		<source>Rename</source>
+		<target>Перейменувати</target>
+	</text>
+	<text>
+		<source>New name</source>
+		<target>Нова назва</target>
+	</text>
+	<text>
+		<source>Move to Folder</source>
+		<target>Перемістити до теки</target>
+	</text>
+	<text>
+		<source>Move to Trash</source>
+		<target>Перемістити до смітника</target>
+	</text>
+	<text>
+		<source>New Folder</source>
+		<target>Нова тека</target>
+	</text>
+	<text>
+		<source>Name</source>
+		<target>Назва</target>
+	</text>
+	<text>
+		<source>Rename Tag</source>
+		<target>Перейменувати тег</target>
+	</text>
+	<text>
+		<source>Tag to rename</source>
+		<target>Тег, який слід перейменувати</target>
+	</text>
+	<text>
+		<source>A tag can't have spaces, commas, quotes or brackets in it.</source>
+		<target>Тег не може містити пробілів, ком, лапок або дужок.</target>
+	</text>
+	<text>
+		<source>No document has that tag</source>
+		<target>Жоден документ не має цього тегу</target>
+	</text>
+	<text>
+		<source>This document isn't in a project.</source>
+		<target>Цей документ не належить до проєкту.</target>
+	</text>
+	<text>
+		<source>A project can't be exported over one of its documents.</source>
+		<target>Проєкт не можна експортувати поверх одного з його документів.</target>
+	</text>
+	<text>
+		<source>Writing Target</source>
+		<target>Мета письма</target>
+	</text>
+	<text>
+		<source>Words (0: none)</source>
+		<target>Слова (0: немає)</target>
+	</text>
+	<text>
+		<source>That isn't a number of words.</source>
+		<target>Це не кількість слів.</target>
+	</text>
+	<text>
+		<source>Statistics</source>
+		<target>Статистика</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the imported files to go in.</source>
+		<target>Спочатку відкрийте робочу область, куди потраплять імпортовані файли.</target>
+	</text>
+	<text>
+		<source>An export or import is still running</source>
+		<target>Експорт або імпорт іще триває</target>
+	</text>
+	<text>
+		<source>Rendered View Style</source>
+		<target>Стиль готового вигляду</target>
+	</text>
+	<text>
+		<source>Nothing like that</source>
+		<target>Нічого схожого</target>
+	</text>
+	<text>
+		<source>Commands</source>
+		<target>Команди</target>
+	</text>
+	<text>
+		<source>Shortcuts</source>
+		<target>Сполучення клавіш</target>
+	</text>
+	<text>
+		<source>Shortcut</source>
+		<target>Сполучення клавіш</target>
+	</text>
+	<text>
+		<source>Choose a command to change its shortcut</source>
+		<target>Виберіть команду, щоб змінити її сполучення клавіш</target>
+	</text>
+	<text>
+		<source>No documents have been opened yet</source>
+		<target>Жодного документа ще не відкрито</target>
+	</text>
+	<text>
+		<source>Recent Documents</source>
+		<target>Нещодавні документи</target>
+	</text>
+	<text>
+		<source>Open a workspace first, for the note to go in.</source>
+		<target>Спочатку відкрийте робочу область, куди потрапить нотатка.</target>
+	</text>
+	<text>
+		<source>Templates</source>
+		<target>Шаблони</target>
+	</text>
+	<text>
+		<source>There are no templates yet. Make one?</source>
+		<target>Шаблонів ще немає. Створити?</target>
+	</text>
+	<text>
+		<source>New Note from Template</source>
+		<target>Нова нотатка з шаблону</target>
+	</text>
+	<text>
+		<source>Templates, Snippets, Profiles and Commands</source>
+		<target>Шаблони, фрагменти, профілі та команди</target>
+	</text>
+	<text>
+		<source>New...</source>
+		<target>Створити...</target>
+	</text>
+	<text>
+		<source>Delete</source>
+		<target>Видалити</target>
+	</text>
+	<text>
+		<source>New</source>
+		<target>Створити</target>
+	</text>
+	<text>
+		<source>Paste Image</source>
+		<target>Вставити зображення</target>
+	</text>
+	<text>
+		<source>What is the picture called?</source>
+		<target>Як назвати зображення?</target>
+	</text>
+	<text>
+		<source>Icon</source>
+		<target>Значок</target>
+	</text>
+	<text>
+		<source>Sort by</source>
+		<target>Сортувати за</target>
+	</text>
+	<text>
+		<source>Colour</source>
+		<target>Колір</target>
+	</text>
+	<text>
+		<source>Search for what to replace first</source>
+		<target>Спочатку знайдіть те, що слід замінити</target>
+	</text>
+	<text>
+		<source>Replace in Results</source>
+		<target>Замінити в результатах</target>
+	</text>
+	<text>
+		<source>Nothing to replace</source>
+		<target>Немає чого замінювати</target>
+	</text>
+	<text>
+		<source>There are no documents to show</source>
+		<target>Немає документів для показу</target>
+	</text>
+	<text>
+		<source>Links between Documents</source>
+		<target>Посилання між документами</target>
+	</text>
+	<text>
+		<source>Click a document to open it. Drag to move, and use the wheel to zoom.</source>
+		<target>Клацніть документ, щоб відкрити його. Перетягуйте, щоб рухати, і масштабуйте коліщатком.</target>
+	</text>
+	<text>
+		<source>No mistakes found in the Markdown</source>
+		<target>Помилок у Markdown не знайдено</target>
+	</text>
+	<text>
+		<source>Problems</source>
+		<target>Проблеми</target>
+	</text>
+	<text>
+		<source>A command is still running</source>
+		<target>Команда ще виконується</target>
+	</text>
+	<text>
+		<source>There are no commands of yours yet. Make one?</source>
+		<target>У вас ще немає команд. Створити?</target>
+	</text>
+	<text>
+		<source>Run a Command on This Document</source>
+		<target>Виконати команду для цього документа</target>
+	</text>
+	<text>
+		<source>There's nothing in that command.</source>
+		<target>Ця команда порожня.</target>
+	</text>
+	<text>
+		<source>Export Profiles</source>
+		<target>Профілі експорту</target>
+	</text>
+	<text>
+		<source>There are no export profiles yet. Make one?</source>
+		<target>Профілів експорту ще немає. Створити?</target>
+	</text>
+	<text>
+		<source>Export with Profile</source>
+		<target>Експортувати з профілем</target>
+	</text>
+	<text>
+		<source>Import</source>
+		<target>Імпортувати</target>
+	</text>
+	<text>
+		<source>Import a Textbundle</source>
+		<target>Імпортувати Textbundle</target>
+	</text>
+	<text>
+		<source>This document cites nothing</source>
+		<target>Цей документ нічого не цитує</target>
+	</text>
+	<text>
+		<source>Choose a bibliography first: File &gt; Open Bibliography.</source>
+		<target>Спочатку виберіть бібліографію: Файл &gt; Відкрити бібліографію.</target>
+	</text>
+	<text>
+		<source>None of this document's citations are in the bibliography</source>
+		<target>Жодного цитування з цього документа немає в бібліографії</target>
+	</text>
+	<text>
+		<source>Open</source>
+		<target>Відкрити</target>
+	</text>
+	<text>
+		<source>Open in New Window</source>
+		<target>Відкрити в новому вікні</target>
+	</text>
+	<text>
+		<source>Rename...</source>
+		<target>Перейменувати...</target>
+	</text>
+	<text>
+		<source>Move to Folder...</source>
+		<target>Перемістити до теки...</target>
+	</text>
+	<text>
+		<source>Duplicate</source>
+		<target>Дублювати</target>
+	</text>
+	<text>
+		<source>Copy Link</source>
+		<target>Копіювати посилання</target>
+	</text>
+	<text>
+		<source>Show in File Manager</source>
+		<target>Показати у файловому менеджері</target>
+	</text>
+	<text>
+		<source>New Note Here</source>
+		<target>Нова нотатка тут</target>
+	</text>
+	<text>
+		<source>New Folder Here...</source>
+		<target>Нова тека тут...</target>
+	</text>
+	<text>
+		<source>Search in This Folder</source>
+		<target>Шукати в цій теці</target>
+	</text>
+	<text>
+		<source>Icon...</source>
+		<target>Значок...</target>
+	</text>
+	<text>
+		<source>Colour...</source>
+		<target>Колір...</target>
+	</text>
+	<text>
+		<source>Sort by...</source>
+		<target>Сортувати за...</target>
+	</text>
+	<text>
+		<source>Close Workspace</source>
+		<target>Закрити робочу область</target>
+	</text>
+	<text>
+		<source>Find Documents</source>
+		<target>Знайти документи</target>
+	</text>
+	<text>
+		<source>Snippets</source>
+		<target>Фрагменти</target>
+	</text>
+	<text>
+		<source>As the other folders are</source>
+		<target>Як інші теки</target>
+	</text>
+	<text>
+		<source>File name</source>
+		<target>Ім’я файлу</target>
+	</text>
+	<text>
+		<source>Title</source>
+		<target>Назва</target>
+	</text>
+	<text>
+		<source>Newest first</source>
+		<target>Спочатку новіші</target>
+	</text>
+	<text>
+		<source>Oldest first</source>
+		<target>Спочатку старіші</target>
+	</text>
+	<text>
+		<source>Choose a colour...</source>
+		<target>Вибрати колір...</target>
+	</text>
+	<text>
+		<source>No colour</source>
+		<target>Без кольору</target>
+	</text>
+	<text>
+		<source>A .textpack file...</source>
+		<target>Файл .textpack...</target>
+	</text>
+	<text>
+		<source>A .textbundle folder...</source>
+		<target>Тека .textbundle...</target>
+	</text>
+	<text>
+		<source>Welcome to FizzNib</source>
+		<target>Вітаємо у FizzNib</target>
+	</text>
+	<text>
+		<source>FizzNib works on folders of Markdown files. Open one that you have, or start with an example that shows you around.</source>
+		<target>FizzNib працює з теками файлів Markdown. Відкрийте свою або почніть із прикладу, який усе покаже.</target>
+	</text>
+	<text>
+		<source>Open a Folder...</source>
+		<target>Відкрити теку...</target>
+	</text>
+	<text>
+		<source>Make an Example Folder</source>
+		<target>Створити теку з прикладом</target>
+	</text>
+	<text>
+		<source>Dark mode</source>
+		<target>Темний режим</target>
+	</text>
+	<text>
+		<source>Save changes automatically</source>
+		<target>Зберігати зміни автоматично</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read</source>
+		<target>Показувати в тексті зображення, формули й посилання такими, як їх читатимуть</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what I select</source>
+		<target>Показувати панель форматування біля виділеного</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub)</source>
+		<target>Шукати нові версії раз на день (запит до GitHub)</target>
+	</text>
+	<text>
+		<source>All of these, and a lot more, are in Tools &gt; Preferences. This is in the Help menu.</source>
+		<target>Усе це та багато іншого є в меню Інструменти &gt; Налаштування. Це вікно є в меню Довідка.</target>
+	</text>
+	<text>
+		<source>Looking for a new version...</source>
+		<target>Пошук нової версії...</target>
+	</text>
+	<text>
+		<source>New Version</source>
+		<target>Нова версія</target>
+	</text>
+	<text>
+		<source>Open its page?</source>
+		<target>Відкрити її сторінку?</target>
+	</text>
+	<text>
+		<source>This is the latest version.</source>
+		<target>Це найновіша версія.</target>
+	</text>
+	<text>
+		<source>No version has been released yet.</source>
+		<target>Жодної версії ще не випущено.</target>
+	</text>
+	<text>
+		<source>The grammar is still being checked</source>
+		<target>Граматика ще перевіряється</target>
+	</text>
+	<text>
+		<source>Check Grammar</source>
+		<target>Перевірити граматику</target>
+	</text>
+	<text>
+		<source>FizzNib's grammar checking is done by a LanguageTool server. It's sent the whole document.</source>
+		<target>Граматику для FizzNib перевіряє сервер LanguageTool. Йому надсилається весь документ.</target>
+	</text>
+	<text>
+		<source>The server's address</source>
+		<target>Адреса сервера</target>
+	</text>
+	<text>
+		<source>Checking the grammar...</source>
+		<target>Перевірка граматики...</target>
+	</text>
+	<text>
+		<source>The document has changed since: check its grammar again</source>
+		<target>Відтоді документ змінився: перевірте граматику ще раз</target>
+	</text>
+	<text>
+		<source>LanguageTool found nothing wrong</source>
+		<target>LanguageTool не знайшов помилок</target>
+	</text>
+	<text>
+		<source>Grammar</source>
+		<target>Граматика</target>
+	</text>
+	<text>
+		<source>Choose one to go to it and see what's suggested</source>
+		<target>Виберіть пункт, щоб перейти до нього й побачити пропозиції</target>
+	</text>
+	<text>
+		<source>(Leave it as it is)</source>
+		<target>(Залишити як є)</target>
+	</text>
+	<text>
+		<source>Open a document in the folder first.</source>
+		<target>Спочатку відкрийте документ із цієї теки.</target>
+	</text>
+	<text>
+		<source>Project</source>
+		<target>Проєкт</target>
+	</text>
+	<text>
+		<source>Its documents, in the order that they're put together:</source>
+		<target>Його документи в тому порядку, у якому їх об’єднують:</target>
+	</text>
+	<text>
+		<source>Up</source>
+		<target>Вгору</target>
+	</text>
+	<text>
+		<source>Down</source>
+		<target>Вниз</target>
+	</text>
+	<text>
+		<source>Add...</source>
+		<target>Додати...</target>
+	</text>
+	<text>
+		<source>Leave Out</source>
+		<target>Не включати</target>
+	</text>
+	<text>
+		<source>(missing)</source>
+		<target>(відсутній)</target>
+	</text>
+	<text>
+		<source>(none)</source>
+		<target>(немає)</target>
+	</text>
+	<text>
+		<source>All of the folder's documents are in the project.</source>
+		<target>Усі документи теки вже в проєкті.</target>
+	</text>
+	<text>
+		<source>Export Project</source>
+		<target>Експортувати проєкт</target>
+	</text>
+	<text>
+		<source>Export Project As</source>
+		<target>Експортувати проєкт як</target>
+	</text>
+	<text>
+		<source>Not a Project</source>
+		<target>Не проєкт</target>
+	</text>
+	<text>
+		<source>It's no longer a project. Its documents are as they were.</source>
+		<target>Це більше не проєкт. Його документи не змінилися.</target>
+	</text>
+	<text>
+		<source>Open FizzNib</source>
+		<target>Відкрити FizzNib</target>
+	</text>
+	<text>
+		<source>Exit</source>
+		<target>Вийти</target>
+	</text>
+	<text>
+		<source>Use LanguageTool's public server: what you check is sent to languagetool.org</source>
+		<target>Використовувати публічний сервер LanguageTool: те, що ви перевіряєте, надсилається на languagetool.org</target>
+	</text>
+	<text>
+		<source>Use a server on this computer: http://localhost:8081</source>
+		<target>Використовувати сервер на цьому комп’ютері: http://localhost:8081</target>
+	</text>
+	<text>
+		<source>Use another server...</source>
+		<target>Використовувати інший сервер...</target>
+	</text>
+	<text>
+		<source>This is the pane's only document</source>
+		<target>Це єдиний документ на панелі</target>
+	</text>
+	<text>
+		<source>Find</source>
+		<target>Знайти</target>
+	</text>
+	<text>
+		<source>Next</source>
+		<target>Наступне</target>
+	</text>
+	<text>
+		<source>Previous</source>
+		<target>Попереднє</target>
+	</text>
+	<text>
+		<source>All</source>
+		<target>Усе</target>
+	</text>
+	<text>
+		<source>Match case</source>
+		<target>Враховувати регістр</target>
+	</text>
+	<text>
+		<source>Regexp</source>
+		<target>Регулярний вираз</target>
+	</text>
+	<text>
+		<source>By word</source>
+		<target>Цілі слова</target>
+	</text>
+	<text>
+		<source>Replace</source>
+		<target>Замінити</target>
+	</text>
+	<text>
+		<source>Replace All</source>
+		<target>Замінити все</target>
+	</text>
+	<text>
+		<source>General</source>
+		<target>Загальні</target>
+	</text>
+	<text>
+		<source>Appearance</source>
+		<target>Вигляд</target>
+	</text>
+	<text>
+		<source>New Versions</source>
+		<target>Нові версії</target>
+	</text>
+	<text>
+		<source>Editor</source>
+		<target>Редактор</target>
+	</text>
+	<text>
+		<source>Text</source>
+		<target>Текст</target>
+	</text>
+	<text>
+		<source>Writing</source>
+		<target>Письмо</target>
+	</text>
+	<text>
+		<source>Colours</source>
+		<target>Кольори</target>
+	</text>
+	<text>
+		<source>Dark Mode</source>
+		<target>Темний режим</target>
+	</text>
+	<text>
+		<source>Light Mode</source>
+		<target>Світлий режим</target>
+	</text>
+	<text>
+		<source>Export</source>
+		<target>Експорт</target>
+	</text>
+	<text>
+		<source>Documents</source>
+		<target>Документи</target>
+	</text>
+	<text>
+		<source>Pandoc and References</source>
+		<target>Pandoc і джерела</target>
+	</text>
+	<text>
+		<source>Dark mode: %?%</source>
+		<target>Темний режим: %?%</target>
+	</text>
+	<text>
+		<source>Change to and from dark mode: %?%</source>
+		<target>Перемикати темний режим: %?%</target>
+	</text>
+	<text>
+		<source>Dark from: %?nnnnnnn%  until: %general.appearance.dark_until:?nnnnnnn%</source>
+		<target>Темний від: %?nnnnnnn%  до: %general.appearance.dark_until:?nnnnnnn%</target>
+	</text>
+	<text>
+		<source>Theme (choosing one changes all of the colours): %?%</source>
+		<target>Тема (вибір змінює всі кольори): %?%</target>
+	</text>
+	<text>
+		<source>Toolbar: %?%</source>
+		<target>Панель інструментів: %?%</target>
+	</text>
+	<text>
+		<source>Toolbar buttons to leave out (such as: footnote, table):</source>
+		<target>Кнопки, яких не показувати на панелі інструментів (наприклад: footnote, table):</target>
+	</text>
+	<text>
+		<source>Line numbers: %?%</source>
+		<target>Номери рядків: %?%</target>
+	</text>
+	<text>
+		<source>Save changes automatically: %?% after %general.files.autosave_delay:?% seconds without an edit</source>
+		<target>Зберігати зміни автоматично: %?% через %general.files.autosave_delay:?% секунд без редагування</target>
+	</text>
+	<text>
+		<source>Sort files by: %?%   folders among them: %general.files.mix_folders:?%</source>
+		<target>Сортувати файли за: %?%   теки серед них: %general.files.mix_folders:?%</target>
+	</text>
+	<text>
+		<source>Show documents' titles rather than their file names: %?%</source>
+		<target>Показувати назви документів замість імен файлів: %?%</target>
+	</text>
+	<text>
+		<source>Folder for pasted images (empty: the document's own):</source>
+		<target>Тека для вставлених зображень (порожньо: тека документа):</target>
+	</text>
+	<text>
+		<source>New files' names (%%id %%title %%Y %%M %%D %%h %%m %%s):</source>
+		<target>Імена нових файлів (%%id %%title %%Y %%M %%D %%h %%m %%s):</target>
+	</text>
+	<text>
+		<source>Open .md files with FizzNib: %?%</source>
+		<target>Відкривати файли .md у FizzNib: %?%</target>
+	</text>
+	<text>
+		<source>Keep running, with an icon in the notification area, when the last window is closed: %?%</source>
+		<target>Працювати далі зі значком в області сповіщень, коли закрито останнє вікно: %?%</target>
+	</text>
+	<text>
+		<source>Look for new versions once a day (this asks GitHub): %?%</source>
+		<target>Шукати нові версії раз на день (запит до GitHub): %?%</target>
+	</text>
+	<text>
+		<source>Font: %?%</source>
+		<target>Шрифт: %?%</target>
+	</text>
+	<text>
+		<source>Show spaces and tabs: %?%</source>
+		<target>Показувати пробіли й табуляції: %?%</target>
+	</text>
+	<text>
+		<source>Keep the line that you're typing on in the middle: %?%</source>
+		<target>Тримати рядок, у якому ви пишете, посередині: %?%</target>
+	</text>
+	<text>
+		<source>Show images, math and links in the text as they'll read, except where you're typing: %?%</source>
+		<target>Показувати в тексті зображення, формули й посилання такими, як їх читатимуть, крім місця, де ви пишете: %?%</target>
+	</text>
+	<text>
+		<source>Show a formatting toolbar beside what you select with the mouse: %?%</source>
+		<target>Показувати панель форматування біля виділеного мишею: %?%</target>
+	</text>
+	<text>
+		<source>Keys: %?%</source>
+		<target>Клавіші: %?%</target>
+	</text>
+	<text>
+		<source>Close brackets and quotes as you type them: %?%</source>
+		<target>Закривати дужки й лапки під час набору: %?%</target>
+	</text>
+	<text>
+		<source>Look for mistakes in the Markdown and front matter: %?%</source>
+		<target>Шукати помилки в Markdown і метаданих: %?%</target>
+	</text>
+	<text>
+		<source>Show how hard each sentence is to read: %?%  by %editor.writing.readability_formula:?%</source>
+		<target>Показувати, наскільки важко читати кожне речення: %?%  за %editor.writing.readability_formula:?%</target>
+	</text>
+	<text>
+		<source>Correct arrows, dashes and ellipses as you type: %?%</source>
+		<target>Виправляти стрілки, тире й три крапки під час набору: %?%</target>
+	</text>
+	<text>
+		<source>Quotation marks (four: double, then single; empty: straight): %?nnnnnnnn%</source>
+		<target>Лапки (чотири: подвійні, потім одинарні; порожньо: прямі): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Dictionary (a Hunspell .dic file):</source>
+		<target>Словник (файл .dic для Hunspell):</target>
+	</text>
+	<text>
+		<source>LanguageTool server, which is sent what you check the grammar of:</source>
+		<target>Сервер LanguageTool, якому надсилається текст для перевірки граматики:</target>
+	</text>
+	<text>
+		<source>Its language (auto, en-GB, de-DE...): %?nnnnnnnn%</source>
+		<target>Його мова (auto, uk-UA, en-GB...): %?nnnnnnnn%</target>
+	</text>
+	<text>
+		<source>Leave tags out: %?%</source>
+		<target>Не включати теги: %?%</target>
+	</text>
+	<text>
+		<source>Turn [[links]] into plain text: %?%</source>
+		<target>Перетворювати [[посилання]] на звичайний текст: %?%</target>
+	</text>
+	<text>
+		<source>Open files once they are exported: %?%</source>
+		<target>Відкривати файли після експорту: %?%</target>
+	</text>
+	<text>
+		<source>Bibliography (.bib or CSL .json):</source>
+		<target>Бібліографія (.bib або CSL .json):</target>
+	</text>
+	<text>
+		<source>Citation style (.csl):</source>
+		<target>Стиль цитування (.csl):</target>
+	</text>
+	<text>
+		<source>Headings</source>
+		<target>Заголовки</target>
+	</text>
+	<text>
+		<source>List markers</source>
+		<target>Маркери списків</target>
+	</text>
+	<text>
+		<source>Markup and comments</source>
+		<target>Розмітка й коментарі</target>
+	</text>
+	<text>
+		<source>Citations, footnotes and math</source>
+		<target>Цитування, виноски й формули</target>
+	</text>
+	<text>
+		<source>Inline code</source>
+		<target>Код у тексті</target>
+	</text>
+	<text>
+		<source>Quotes</source>
+		<target>Цитати</target>
+	</text>
+	<text>
+		<source>Highlight (behind the text)</source>
+		<target>Виділення (за текстом)</target>
+	</text>
+	<text>
+		<source>Code (behind the text)</source>
+		<target>Код (за текстом)</target>
+	</text>
+	<text>
+		<source>Standard Colours</source>
+		<target>Стандартні кольори</target>
+	</text>
+	<text>
+		<source>&amp;Edit</source>
+		<target>&amp;Редагування</target>
+	</text>
+	<text>
+		<source>&amp;Undo</source>
+		<target>&amp;Скасувати</target>
+	</text>
+	<text>
+		<source>&amp;Redo</source>
+		<target>&amp;Повторити</target>
+	</text>
+	<text>
+		<source>Cu&amp;t</source>
+		<target>&amp;Вирізати</target>
+	</text>
+	<text>
+		<source>&amp;Copy</source>
+		<target>&amp;Копіювати</target>
+	</text>
+	<text>
+		<source>&amp;Paste</source>
+		<target>Вс&amp;тавити</target>
+	</text>
+	<text>
+		<source>&amp;Delete</source>
+		<target>В&amp;идалити</target>
+	</text>
+	<text>
+		<source>Select &amp;All</source>
+		<target>Ви&amp;ділити все</target>
+	</text>
+	<text>
+		<source>OK</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Ok</source>
+		<target>OK</target>
+	</text>
+	<text>
+		<source>Cancel</source>
+		<target>Скасувати</target>
+	</text>
+	<text>
+		<source>Close</source>
+		<target>Закрити</target>
+	</text>
+	<text>
+		<source>&amp;Close</source>
+		<target>&amp;Закрити</target>
+	</text>
+	<text>
+		<source>Yes</source>
+		<target>Так</target>
+	</text>
+	<text>
+		<source>No</source>
+		<target>Ні</target>
+	</text>
+	<text>
+		<source>&amp;Yes</source>
+		<target>&amp;Так</target>
+	</text>
+	<text>
+		<source>&amp;No</source>
+		<target>&amp;Ні</target>
+	</text>
+	<text>
+		<source>Apply</source>
+		<target>Застосувати</target>
+	</text>
+	<text>
+		<source>Browse...</source>
+		<target>Огляд...</target>
+	</text>
+	<text>
+		<source>Restore Defaults</source>
+		<target>Відновити стандартні</target>
+	</text>
+	<text>
+		<source>Restore Default</source>
+		<target>Відновити стандартне</target>
+	</text>
+	<text>
+		<source>Undo</source>
+		<target>Скасувати</target>
+	</text>
+	<text>
+		<source>Redo</source>
+		<target>Повторити</target>
+	</text>
+	<text>
+		<source>Cut</source>
+		<target>Вирізати</target>
+	</text>
+	<text>
+		<source>Copy</source>
+		<target>Копіювати</target>
+	</text>
+	<text>
+		<source>Paste</source>
+		<target>Вставити</target>
+	</text>
+	<text>
+		<source>Paste As</source>
+		<target>Вставити як</target>
+	</text>
+	<text>
+		<source>Plain Text</source>
+		<target>Звичайний текст</target>
+	</text>
+	<text>
+		<source>Select All</source>
+		<target>Виділити все</target>
+	</text>
+	<text>
+		<source>Discard</source>
+		<target>Відкинути</target>
+	</text>
+	<text>
+		<source>Reset</source>
+		<target>Скинути</target>
+	</text>
+	<text>
+		<source>Select Font</source>
+		<target>Вибрати шрифт</target>
+	</text>
+	<text>
+		<source>Select Color</source>
+		<target>Вибрати колір</target>
+	</text>
+	<text>
+		<source>Family:</source>
+		<target>Гарнітура:</target>
+	</text>
+	<text>
+		<source>Style:</source>
+		<target>Стиль:</target>
+	</text>
+	<text>
+		<source>Size:</source>
+		<target>Розмір:</target>
+	</text>
+	<text>
+		<source>Choose the language of the user interface:</source>
+		<target>Виберіть мову інтерфейсу:</target>
+	</text>
+	<text>
+		<source>Ln</source>
+		<target>Рд</target>
+	</text>
+	<text>
+		<source>Col</source>
+		<target>Ст</target>
+	</text>
+	<text>
+		<source>selected of</source>
+		<target>виділено з</target>
+	</text>
+	<text>
+		<source>words</source>
+		<target>слів</target>
+	</text>
+	<text>
+		<source>characters</source>
+		<target>символів</target>
+	</text>
+	<text>
+		<source>Preferences will be in this language once FizzNib is started again</source>
+		<target>Налаштування будуть цією мовою після перезапуску FizzNib</target>
+	</text>
+	<text>
+		<source>Open PDFs with an external viewer: %?%</source>
+		<target>Відкривати PDF у зовнішній програмі: %?%</target>
+	</text>
+	<text>
+		<source>Fit Width</source>
+		<target>За шириною</target>
+	</text>
+	<text>
+		<source>This PDF has a password</source>
+		<target>Цей PDF захищено паролем</target>
+	</text>
+	<text>
+		<source>Open a workspace: Ctrl+Shift+O</source>
+		<target>Відкрийте робочу область: Ctrl+Shift+O</target>
+	</text>
+	<text>
+		<source>No documents</source>
+		<target>Немає документів</target>
+	</text>
+	<text>
+		<source>Nothing found</source>
+		<target>Нічого не знайдено</target>
+	</text>
+	<text>
+		<source>No headings</source>
+		<target>Немає заголовків</target>
+	</text>
+	<text>
+		<source>No links</source>
+		<target>Немає посилань</target>
+	</text>
+	<text>
+		<source>No citations</source>
+		<target>Немає цитувань</target>
+	</text>
+	<text>
+		<source>Nothing has happened yet.</source>
+		<target>Ще нічого не сталося.</target>
+	</text>
+	<text>
+		<source>Exported {1}</source>
+		<target>Експортовано {1}</target>
+	</text>
+	<text>
+		<source>The export failed.</source>
+		<target>Не вдалося експортувати.</target>
+	</text>
+	<text>
+		<source>Back to work.</source>
+		<target>Повертаймося до роботи.</target>
+	</text>
+	<text>
+		<source>Time for a break.</source>
+		<target>Час для перерви.</target>
+	</text>
+	<text>
+		<source>Open File</source>
+		<target>Відкрити файл</target>
+	</text>
+	<text>
+		<source>Markdown Files</source>
+		<target>Файли Markdown</target>
+	</text>
+	<text>
+		<source>Open Bibliography</source>
+		<target>Відкрити бібліографію</target>
+	</text>
+	<text>
+		<source>BibTeX and CSL JSON Files</source>
+		<target>Файли BibTeX і CSL JSON</target>
+	</text>
+	<text>
+		<source>{1}: on</source>
+		<target>{1}: увімк.</target>
+	</text>
+	<text>
+		<source>{1}: off</source>
+		<target>{1}: вимк.</target>
+	</text>
+	<text>
+		<source>Autocorrect</source>
+		<target>Автовиправлення</target>
+	</text>
+	<text>
+		<source>Autosave</source>
+		<target>Автозбереження</target>
+	</text>
+	<text>
+		<source>Could not read {1}</source>
+		<target>Не вдалося прочитати {1}</target>
+	</text>
+	<text>
+		<source>Not opened: {1}</source>
+		<target>Не відкрито: {1}</target>
+	</text>
+	<text>
+		<source>{1} was changed by another program: not autosaved</source>
+		<target>Файл {1} змінила інша програма: не збережено автоматично</target>
+	</text>
+	<text>
+		<source>{1} has been changed by another program since it was opened here.</source>
+		<target>Файл {1} змінила інша програма, відколи його тут відкрито.</target>
+	</text>
+	<text>
+		<source>Not saved: {1}</source>
+		<target>Не збережено: {1}</target>
+	</text>
+	<text>
+		<source>it was changed by another program</source>
+		<target>його змінила інша програма</target>
+	</text>
+	<text>
+		<source>The document could not be saved ({1}).</source>
+		<target>Не вдалося зберегти документ ({1}).</target>
+	</text>
+	<text>
+		<source>Your text is in {1}</source>
+		<target>Ваш текст у {1}</target>
+	</text>
+	<text>
+		<source>Your text should be in {1}</source>
+		<target>Ваш текст має бути в {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}</source>
+		<target>Немає документа з назвою {1}</target>
+	</text>
+	<text>
+		<source>There is no document called {1}. Create it?</source>
+		<target>Немає документа з назвою {1}. Створити його?</target>
+	</text>
+	<text>
+		<source>{1} already exists</source>
+		<target>{1} уже існує</target>
+	</text>
+	<text>
+		<source>Not a document: {1}</source>
+		<target>Це не документ: {1}</target>
+	</text>
+	<text>
+		<source>Not in the bibliography: {1}</source>
+		<target>Немає в бібліографії: {1}</target>
+	</text>
+	<text>
+		<source>The bibliography has no PDF of {1}</source>
+		<target>У бібліографії немає PDF для {1}</target>
+	</text>
+	<text>
+		<source>Search for words, "phrases" or #tags</source>
+		<target>Шукайте слова, "фрази" або #теги</target>
+	</text>
+	<text>
+		<source>Searched for before</source>
+		<target>Попередні пошуки</target>
+	</text>
+	<text>
+		<source>Only in {1} (click to search everywhere)</source>
+		<target>Лише в {1} (клацніть, щоб шукати всюди)</target>
+	</text>
+	<text>
+		<source>More documents match: narrow the search</source>
+		<target>Збігів більше: уточніть пошук</target>
+	</text>
+	<text>
+		<source>(untitled)</source>
+		<target>(без назви)</target>
+	</text>
+	<text>
+		<source>Links to</source>
+		<target>Посилається на</target>
+	</text>
+	<text>
+		<source>Linked from</source>
+		<target>Сюди посилаються</target>
+	</text>
+	<text>
+		<source>Shares tags with</source>
+		<target>Спільні теги з</target>
+	</text>
+	<text>
+		<source>{1} (not found)</source>
+		<target>{1} (не знайдено)</target>
+	</text>
+	<text>
+		<source>Other files in the folder</source>
+		<target>Інші файли в теці</target>
+	</text>
+	<text>
+		<source>{1} (not in the bibliography)</source>
+		<target>{1} (немає в бібліографії)</target>
+	</text>
+	<text>
+		<source>Insert a citation</source>
+		<target>Вставити цитування</target>
+	</text>
+	<text>
+		<source>{1}% of {2}</source>
+		<target>{1}% з {2}</target>
+	</text>
+	<text>
+		<source>Work</source>
+		<target>Робота</target>
+	</text>
+	<text>
+		<source>Break</source>
+		<target>Перерва</target>
+	</text>
+	<text>
+		<source>Not found: {1}</source>
+		<target>Не знайдено: {1}</target>
+	</text>
+	<text>
+		<source>A file can't be called {1}</source>
+		<target>Файл не може мати назву {1}</target>
+	</text>
+	<text>
+		<source>Move {1} to the trash?</source>
+		<target>Перемістити {1} до смітника?</target>
+	</text>
+	<text>
+		<source>A folder can't be called {1}</source>
+		<target>Тека не може мати назву {1}</target>
+	</text>
+	<text>
+		<source>Documents to change: {1}. Change them?</source>
+		<target>Документів для зміни: {1}. Змінити їх?</target>
+	</text>
+	<text>
+		<source>Words written today: {1}</source>
+		<target>Слів написано сьогодні: {1}</target>
+	</text>
+	<text>
+		<source>Words on an average day: {1}</source>
+		<target>Слів у середньому за день: {1}</target>
+	</text>
+	<text>
+		<source>Documents: {1}</source>
+		<target>Документи: {1}</target>
+	</text>
+	<text>
+		<source>Words: {1}</source>
+		<target>Слова: {1}</target>
+	</text>
+	<text>
+		<source>Characters: {1}</source>
+		<target>Символи: {1}</target>
+	</text>
+	<text>
+		<source>Tags: {1}</source>
+		<target>Теги: {1}</target>
+	</text>
+	<text>
+		<source>Open Dictionary</source>
+		<target>Відкрити словник</target>
+	</text>
+	<text>
+		<source>Hunspell Dictionaries</source>
+		<target>Словники Hunspell</target>
+	</text>
+	<text>
+		<source>The document couldn't be printed.</source>
+		<target>Не вдалося надрукувати документ.</target>
+	</text>
+	<text>
+		<source>Printed</source>
+		<target>Надруковано</target>
+	</text>
+	<text>
+		<source>Saved {1}</source>
+		<target>Збережено {1}</target>
+	</text>
+	<text>
+		<source>Readability</source>
+		<target>Читабельність</target>
+	</text>
+	<text>
+		<source>Typewriter mode</source>
+		<target>Режим друкарської машинки</target>
+	</text>
+	<text>
+		<source>Spaces and tabs</source>
+		<target>Пробіли й табуляції</target>
+	</text>
+	<text>
+		<source>Previews in the text</source>
+		<target>Попередній перегляд у тексті</target>
+	</text>
+	<text>
+		<source>Formatting toolbar</source>
+		<target>Панель форматування</target>
+	</text>
+	<text>
+		<source>Toolbar</source>
+		<target>Панель інструментів</target>
+	</text>
+	<text>
+		<source>changed</source>
+		<target>змінено</target>
+	</text>
+	<text>
+		<source>The keys, such as Ctrl+Shift+K or F9; "none" for no shortcut, or "standard" for {1}</source>
+		<target>Клавіші, наприклад Ctrl+Shift+K або F9; "none", щоб не було сполучення, або "standard" для {1}</target>
+	</text>
+	<text>
+		<source>There are no such keys as {1}</source>
+		<target>Немає таких клавіш: {1}</target>
+	</text>
+	<text>
+		<source>{1} is for {2}. Use it for {3} instead?</source>
+		<target>{1} уже призначено для: {2}. Використати натомість для: {3}?</target>
+	</text>
+	<text>
+		<source>(Forget all of these)</source>
+		<target>(Забути їх усі)</target>
+	</text>
+	<text>
+		<source>It can't be called {1}</source>
+		<target>Назва не може бути {1}</target>
+	</text>
+	<text>
+		<source>Delete {1}?</source>
+		<target>Видалити {1}?</target>
+	</text>
+	<text>
+		<source>Insert Image</source>
+		<target>Вставити зображення</target>
+	</text>
+	<text>
+		<source>Images</source>
+		<target>Зображення</target>
+	</text>
+	<text>
+		<source>Replace everything that "{1}" finds with ("nothing" to delete it):</source>
+		<target>Замінити все, що знаходить "{1}", на ("nothing", щоб видалити):</target>
+	</text>
+	<text>
+		<source>Places to replace: {1}, in documents: {2}. Replace them?</source>
+		<target>Місць для заміни: {1}, у документах: {2}. Замінити їх?</target>
+	</text>
+	<text>
+		<source>Places replaced: {1}, in documents: {2}</source>
+		<target>Замінено місць: {1}, у документах: {2}</target>
+	</text>
+	<text>
+		<source>{1}: finished</source>
+		<target>{1}: завершено</target>
+	</text>
+	<text>
+		<source>{1}: failed</source>
+		<target>{1}: помилка</target>
+	</text>
+	<text>
+		<source>What is it called?</source>
+		<target>Як це назвати?</target>
+	</text>
+	<text>
+		<source>Version {1}</source>
+		<target>Версія {1}</target>
+	</text>
+	<text>
+		<source>A Markdown workbench, inspired by Zettlr (zettlr.com).</source>
+		<target>Майстерня для Markdown, натхнена Zettlr (zettlr.com).</target>
+	</text>
+	<text>
+		<source>Free software: GNU GPL version 3 or later.</source>
+		<target>Вільне програмне забезпечення: GNU GPL версії 3 або новішої.</target>
+	</text>
+	<text>
+		<source>FizzNib is a separate project, not made or endorsed by Zettlr's authors.</source>
+		<target>FizzNib — окремий проєкт, який не створюють і не підтримують автори Zettlr.</target>
+	</text>
+	<text>
+		<source>Couldn't find out whether there's a new version.</source>
+		<target>Не вдалося дізнатися, чи є нова версія.</target>
+	</text>
+	<text>
+		<source>FizzNib {1} is available. You have {2}.</source>
+		<target>Доступна версія FizzNib {1}. У вас {2}.</target>
+	</text>
+	<text>
+		<source>The grammar couldn't be checked.</source>
+		<target>Не вдалося перевірити граматику.</target>
+	</text>
+	<text>
+		<source>FizzNib can't open {1}</source>
+		<target>FizzNib не може відкрити {1}</target>
+	</text>
+	<text>
+		<source>Open .md files</source>
+		<target>Відкривання файлів .md</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose FizzNib for .md files.</source>
+		<target>Windows дозволяє змінити це лише вам. У налаштуваннях, які зараз відкриються, виберіть FizzNib для файлів .md.</target>
+	</text>
+	<text>
+		<source>Windows only lets you change this. In the settings that open next, choose another app for .md files.</source>
+		<target>Windows дозволяє змінити це лише вам. У налаштуваннях, які зараз відкриються, виберіть іншу програму для файлів .md.</target>
+	</text>
+	<text>
+		<source>YAML can't be indented with tabs</source>
+		<target>У YAML не можна робити відступи табуляцією</target>
+	</text>
+	<text>
+		<source>This isn't a setting: there is no colon</source>
+		<target>Це не параметр: немає двокрапки</target>
+	</text>
+	<text>
+		<source>There must be a space after the colon</source>
+		<target>Після двокрапки має бути пробіл</target>
+	</text>
+	<text>
+		<source>This has been set already</source>
+		<target>Це вже задано</target>
+	</text>
+	<text>
+		<source>This quote isn't closed</source>
+		<target>Ці лапки не закрито</target>
+	</text>
+	<text>
+		<source>This list isn't closed</source>
+		<target>Цей список не закрито</target>
+	</text>
+	<text>
+		<source>The front matter isn't closed: it ends with --- or ...</source>
+		<target>Метадані не закрито: вони закінчуються на --- або ...</target>
+	</text>
+	<text>
+		<source>More than one empty line</source>
+		<target>Більше ніж один порожній рядок</target>
+	</text>
+	<text>
+		<source>Spaces at the end of the line (two make a line break)</source>
+		<target>Пробіли в кінці рядка (два дають розрив рядка)</target>
+	</text>
+	<text>
+		<source>A heading needs a space after its #s</source>
+		<target>У заголовку після знаків # має бути пробіл</target>
+	</text>
+	<text>
+		<source>This link leads nowhere</source>
+		<target>Це посилання нікуди не веде</target>
+	</text>
+	<text>
+		<source>This image has no description</source>
+		<target>Це зображення не має опису</target>
+	</text>
+	<text>
+		<source>This code block isn't closed</source>
+		<target>Цей блок коду не закрито</target>
+	</text>
+	<text>
+		<source>There is no footnote {1}</source>
+		<target>Немає виноски {1}</target>
+	</text>
+	<text>
+		<source>There is already a footnote {1}</source>
+		<target>Виноска {1} уже є</target>
+	</text>
+	<text>
+		<source>This document's other lists use {1}</source>
+		<target>Інші списки цього документа використовують {1}</target>
+	</text>
+	<text>
+		<source>This heading is {1} levels below the one before</source>
+		<target>Цей заголовок на {1} рівні нижчий за попередній</target>
+	</text>
+	<text>
+		<source>&amp;Undo Replace in Results</source>
+		<target>&amp;Скасувати заміну в результатах</target>
+	</text>
+	<text>
+		<source>Go &gt; Undo Replace in Results can undo this until FizzNib is closed.</source>
+		<target>Перехід &gt; Скасувати заміну в результатах скасує це, доки FizzNib не закрито.</target>
+	</text>
+	<text>
+		<source>Documents put back as they were: {1}</source>
+		<target>Відновлено документів: {1}</target>
+	</text>
+	<text>
+		<source>Not put back, as they have been changed since:</source>
+		<target>Не відновлено, бо відтоді їх змінено:</target>
+	</text>
+	<text>
+		<source>Replaced: {1}</source>
+		<target>Замінено: {1}</target>
+	</text>
+	<text>
+		<source>Found: {1}</source>
+		<target>Знайдено: {1}</target>
+	</text>
+</xneol>
