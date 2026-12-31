@@ -1,9 +1,0 @@
-{
-    namespace: fizzmd
-
-    resource: {
-        files: [
-            fizzmd-icon.svg
-        ]
-    }
-}
