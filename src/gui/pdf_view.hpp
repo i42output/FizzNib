@@ -37,6 +37,8 @@ namespace fizznib
         pdf_document const& content() const { return *iDocument; }
         std::size_t page() const; // the one in the middle
         void go_to(std::size_t aPage);
+        double scrolled() const; // how much of it is above, of 1
+        void set_scrolled(double aPlace); // (once it can be seen)
         double zoom() const; // 1: as large as it is on paper
         void zoom(int aBy); // 1: larger; -1: smaller; 0: as wide as this is
         bool find(std::string const& aWhat, bool aForward); // false: it isn't there
@@ -96,6 +98,7 @@ namespace fizznib
         std::vector<double> iTops; // of the pages, in points, without the gaps between them
         double iWidest = 1.0;
         std::optional<double> iZoom; // none: as wide as this is
+        std::optional<double> iScroll; // where to, once this can be seen
         std::vector<std::unique_ptr<picture>> iPictures; // the last few, the most recent first
         std::future<drawn> iDrawing;
         mutable std::vector<std::optional<std::u32string>> iTexts;

@@ -57,7 +57,7 @@ namespace fizznib
         ng::text_edit{ aLayout, ng::text_edit_caps::MultiLine | ng::text_edit_caps::AllowExternalResources /* images */, ng::frame_style::NoFrame },
         iPath{ aPath },
         iColors{ aPalette },
-        iStyler{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); if (std::exchange(iPreviewsPending, false) && !iStylePending) show_previews(); if (std::exchange(iCentrePending, false)) centre_caret(); check_hover(); if (iStylePending && !iLoading && !effectively_hidden() /* (it can wait until it's seen) */ && std::chrono::steady_clock::now() - iChanged >= iPause) restyle(); }, std::chrono::milliseconds{ 30 } },
+        iStyler{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); if (std::exchange(iPreviewsPending, false) && !iStylePending) show_previews(); if (std::exchange(iCentrePending, false)) centre_caret(); if (iScroll && !iLoading && !iStylePending && !effectively_hidden()) scroll_view_to(*this, *iScroll); check_hover(); if (iStylePending && !iLoading && !effectively_hidden() /* (it can wait until it's seen) */ && std::chrono::steady_clock::now() - iChanged >= iPause) restyle(); }, std::chrono::milliseconds{ 30 } },
         iLoader{ *this, [this](ng::widget_timer& aTimer)
             {
                 aTimer.again();
@@ -79,7 +79,7 @@ namespace fizznib
         set_undo_limit(0); // (the editor has its own, which leaves styling out)
         set_padding(ng::padding{ 24.0_dip, 16.0_dip });
         iEvents += TextChanged([this]() { if (!iBusy) text_changed(); });
-        iEvents += cursor().PositionChanged([this]() { if (iBusy) return; iCentrePending = iOptions.typewriter; reveal_caret(); if (iFocusMode && focused() != iFocused) iStylePending = true; iPreviewsPending = true; if (on_moved) on_moved(); });
+        iEvents += cursor().PositionChanged([this]() { if (iBusy) return; iScroll.reset(); iCentrePending = iOptions.typewriter; reveal_caret(); if (iFocusMode && focused() != iFocused) iStylePending = true; iPreviewsPending = true; if (on_moved) on_moved(); });
     }
 
     editor::~editor()
@@ -506,6 +506,7 @@ namespace fizznib
 
     bool editor::mouse_wheel_scrolled(ng::mouse_wheel aWheel, ng::point const& aPosition, ng::delta aDelta, ng::key_modifier aKeyModifier)
     {
+        iScroll.reset();
         if (on_zoom && aWheel == ng::mouse_wheel::Vertical && (aKeyModifier & ng::key_modifier::CTRL) != ng::key_modifier::None && aDelta.dy != 0.0)
         {
             on_zoom(aDelta.dy > 0.0 ? 1 : -1);
@@ -514,18 +515,52 @@ namespace fizznib
         return ng::text_edit::mouse_wheel_scrolled(aWheel, aPosition, aDelta, aKeyModifier);
     }
 
-    void editor::go_to(std::size_t aPosition, std::size_t aLength)
+    scroll_place scrolled_to(ng::text_edit const& aView)
     {
+        if (aView.vertical_scrollbar().position() <= 0.0) return {};
+        auto const area = aView.client_rect(false);
+        auto const at = aView.document_hit_test(area.top_left() + ng::point{ 1.0, 1.0 });
+        auto const line = aView.line_rect(at);
+        if (!line) return {};
+        return { static_cast<std::size_t>(at), std::round((line->top() - area.top()) / aView.dpi_scale_factor() * 100.0) / 100.0 };
+    }
+
+    void scroll_view_to(ng::text_edit& aView, scroll_place const& aPlace)
+    {
+        auto& bar = aView.vertical_scrollbar();
+        if (aPlace == scroll_place{}) { if (bar.position() != 0.0) bar.set_position(0.0); return; }
+        // (the text may be shorter now)
+        if (auto const line = aView.line_rect(static_cast<ng::text_edit::position_type>(std::min(aPlace.top, static_cast<std::size_t>(aView.document_length())))))
+            if (auto const move = line->top() - aView.client_rect(false).top() - aPlace.offset * aView.dpi_scale_factor(); std::abs(move) >= 1.0)
+                bar.set_position(bar.position() + move);
+    }
+
+    std::size_t editor::caret() const { return iLoading ? iLoading->goTo.value_or(std::pair<std::size_t, std::size_t>{}).first : static_cast<std::size_t>(cursor().position()); }
+
+    scroll_place editor::scrolled() const { return iScroll ? *iScroll : iLoading ? scroll_place{} : scrolled_to(*this); }
+
+    void editor::set_place(std::size_t aCaret, scroll_place const& aScrolled)
+    {
+        if (aCaret != 0) go_to(aCaret, 0, false);
+        iScroll = aScrolled;
+    }
+
+    void editor::go_to(std::size_t aPosition, std::size_t aLength, bool aFocus)
+    {
+        if (aFocus) iScroll.reset(); // (this is what's to be seen)
+        auto const scroll = iScroll; // (moving the caret forgets it)
         if (iLoading)
         {
             iLoading->goTo.emplace(aPosition, aLength);
-            set_focus();
+            iLoading->focus = aFocus;
+            if (aFocus) set_focus();
             return;
         }
         auto const first = std::min(aPosition, iText.size());
         cursor().set_position(static_cast<position_type>(first));
         if (aLength != 0) cursor().set_position(static_cast<position_type>(std::min(first + aLength, iText.size())), false);
-        set_focus();
+        if (aFocus) set_focus();
+        iScroll = scroll;
     }
 
     fizznib::selection editor::selected() const
@@ -764,6 +799,7 @@ namespace fizznib
 
     void editor::mouse_button_clicked(ng::mouse_button aButton, ng::point const& aPosition, ng::key_modifier aKeyModifier)
     {
+        iScroll.reset();
         if (auto const places = tools(); aButton == ng::mouse_button::Left && !places.empty() && tools_area().contains(aPosition))
         {
             iToolPressed = true; // (even between them and its edge: what's selected stays so)
@@ -988,6 +1024,7 @@ namespace fizznib
 
     bool editor::key_pressed(ng::scan_code_e aScanCode, ng::key_code_e aKeyCode, ng::key_modifier aKeyModifier)
     {
+        iScroll.reset();
         finish_loading();
         auto const modifiers = aKeyModifier & (ng::key_modifier::CTRL | ng::key_modifier::SHIFT | ng::key_modifier::ALT);
         if (iOptions.keys != 0)
@@ -1248,9 +1285,10 @@ namespace fizznib
         l.characters += static_cast<std::size_t>(std::count_if(piece.to_std_string_view().begin(), piece.to_std_string_view().end(), [](char c) { return (static_cast<unsigned char>(c) & 0xC0) != 0x80; }));
         if (l.done < l.utf8.size()) return;
         auto const goTo = l.goTo;
+        auto const focus = l.focus;
         iLoading.reset();
         set_read_only(false);
-        if (goTo) go_to(goTo->first, goTo->second);
+        if (goTo) go_to(goTo->first, goTo->second, focus);
     }
 
     void editor::finish_loading()
@@ -1261,6 +1299,7 @@ namespace fizznib
     void editor::set_all_text(std::u32string const& aText)
     {
         auto const goTo = iLoading ? iLoading->goTo : std::nullopt;
+        auto const focus = iLoading && iLoading->focus;
         if (iLoading) set_read_only(false);
         iLoading.reset();
         iBusy = true;
@@ -1286,7 +1325,7 @@ namespace fizznib
         iStylePending = false;
         iPreviews = fizznib::previews(aText, iAnalysis);
         show_previews();
-        if (goTo) go_to(goTo->first, goTo->second);
+        if (goTo) go_to(goTo->first, goTo->second, focus);
     }
 
     void editor::restyle()

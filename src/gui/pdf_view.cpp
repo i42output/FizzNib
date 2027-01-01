@@ -25,7 +25,7 @@ namespace fizznib
         iPath{ aPath },
         iDocument{ std::make_shared<pdf_document>(aPath, aPassword) },
         iTexts(iDocument->pages().size()),
-        iTimer{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); draw(); }, std::chrono::milliseconds{ 20 } }
+        iTimer{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); if (iScroll && !effectively_hidden() && !client_rect(false).empty()) vertical_scrollbar().set_position(*std::exchange(iScroll, std::nullopt) * vertical_scrollbar().maximum()); draw(); }, std::chrono::milliseconds{ 20 } }
     {
         double y = 0.0;
         for (auto const& p : iDocument->pages())
@@ -113,6 +113,10 @@ namespace fizznib
     {
         if (aPage < iDocument->pages().size()) vertical_scrollbar().set_position(top(aPage) - dpi_scale(Gap) / 2.0);
     }
+
+    double pdf_view::scrolled() const { return iScroll ? *iScroll : std::round(vertical_scrollbar().position() / std::max(vertical_scrollbar().maximum(), 1.0) * 1e6) / 1e6; }
+
+    void pdf_view::set_scrolled(double aPlace) { iScroll = aPlace; }
 
     void pdf_view::change_zoom(std::optional<double> aZoom)
     {

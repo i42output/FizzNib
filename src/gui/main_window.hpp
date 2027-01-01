@@ -71,6 +71,8 @@ namespace fizznib
         std::unique_ptr<tray> icon; // while the program's kept running
         bool exiting = false;
         std::vector<std::string> layoutSaved;
+        std::vector<std::pair<std::string, reading_place>> places, placesSaved; // in each document, the most recent first
+        std::chrono::steady_clock::time_point saved{};
         bool preferencesChanged = false;
         ng::sink events;
         int busy = 0; // using windows, so none can be destroyed
@@ -89,6 +91,10 @@ namespace fizznib
         main_window& new_window(std::vector<std::string> const& aContents = {});
         void remember(main_window const* aClosing = nullptr); // (without that one)
         void remember_changes(); // if there are any
+        void note_place(fs::path const& aDocument, reading_place const& aPlace);
+        void note_places(); // of what's open
+        reading_place place(fs::path const& aDocument) const; // (its start if it isn't known)
+        void moved(fs::path const& aFrom, fs::path const& aTo); // a document: what's remembered of it goes with it
         void apply_preferences(); // if they've changed
         void open_requests(); // the files that other programs have asked for
         void exit();
@@ -145,6 +151,9 @@ namespace fizznib
             double zoom = 0.0; // that its text is shown at (0: its font has changed): that of a document that can't be seen waits until it can
             bool colorsPending = false; // likewise
             bool titleDirty = false;
+            std::optional<scroll_place> renderedScroll; // likewise
+            std::array<double, 3> renderedAt{}; // its scrollbar's position, maximum and page when last looked at
+            reading_place place() const { return { view.caret(), view.scrolled(), renderedScroll ? *renderedScroll : scrolled_to(rendered) }; }
             std::optional<writing_target> short_of; // the target it hadn't reached when last looked at
             bool conflict = false; // the file changed on disk while there were changes here: not saved unless asked
             ng::sink tabEvents;

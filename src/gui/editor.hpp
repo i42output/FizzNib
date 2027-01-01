@@ -42,6 +42,23 @@ namespace fizznib
     // how a rich text or the editor is to be told where an image is (none: there's no such file)
     std::optional<std::string> image_address(fs::path const& aFolder, std::string const& aTarget);
 
+    struct scroll_place // where a view has been scrolled to, whatever its width and its font: the line at its top
+    {
+        std::size_t top = 0; // (a character of it)
+        double offset = 0.0; // how far it is from the top, before the DPI's scaling
+        bool operator==(scroll_place const&) const = default;
+    };
+    scroll_place scrolled_to(ng::text_edit const& aView);
+    void scroll_view_to(ng::text_edit& aView, scroll_place const& aPlace);
+
+    struct reading_place // what's remembered of a document that has been closed
+    {
+        std::size_t caret = 0;
+        scroll_place text, rendered;
+        double pdf = 0.0; // a PDF's: how much of it is above, of 1
+        bool operator==(reading_place const&) const = default;
+    };
+
     class editor : public ng::text_edit
     {
     public:
@@ -63,7 +80,10 @@ namespace fizznib
         void set_text_font(neogfx::font_info const& aFont); // empty: the app's
         void set_line_numbers(bool aShow);
         void set_focus_mode(bool aFocus); // all but the caret's paragraph muted
-        void go_to(std::size_t aPosition, std::size_t aLength = 0);
+        void go_to(std::size_t aPosition, std::size_t aLength = 0, bool aFocus = true);
+        std::size_t caret() const; // (or where it will be, once the text has been loaded)
+        scroll_place scrolled() const; // likewise, once it has been seen
+        void set_place(std::size_t aCaret, scroll_place const& aScrolled);
         std::optional<double> progress() const { return iLoading ? std::optional<double>{ static_cast<double>(iLoading->done) / static_cast<double>(iLoading->utf8.size()) } : std::nullopt; } // of loading (none: it's loaded)
         fizznib::selection selected() const;
         void fold(bool aFold); // the section that the caret is in
@@ -175,6 +195,7 @@ namespace fizznib
             std::size_t piece = 32768;
             std::chrono::steady_clock::time_point last = std::chrono::steady_clock::now(); // when some was shown
             std::optional<std::pair<std::size_t, std::size_t>> goTo; // when it's all there
+            bool focus = true; // likewise
         };
         std::optional<loading> iLoading;
         std::vector<std::pair<std::ptrdiff_t, look>> styled_runs(std::u32string const& aText, std::string& aUtf8) const;
@@ -207,6 +228,7 @@ namespace fizznib
         std::optional<find_query> iMarked;
         std::optional<std::pair<std::size_t, std::size_t>> iFoundHere; // the one that was gone to last
         bool iCentrePending = false;
+        std::optional<scroll_place> iScroll; // where it was when it was last open: it's kept there, as images are loaded and the window is laid out, until anything is done here
         bool iPreviewsPending = false; // the caret has moved (it can while the text is being changed, when what iPreviews has is out of date)
         std::optional<std::pair<ng::point, std::chrono::steady_clock::time_point>> iRests; // the mouse, here since then
         std::unique_ptr<ng::tooltip> iTooltip;

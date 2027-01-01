@@ -307,6 +307,18 @@ namespace fizznib
             if (!d->in->tabs->is_tab_selected() || &d->in->tabs->selected_tab() != &d->page->tab()) continue;
             if (std::exchange(d->colorsPending, false)) d->view.set_colors(iPreferences.colors(iDark));
             if (d->zoom != iSession.zoom) set_text_size(*d);
+            if (iRendered && !d->renderPending && d->renderedScroll)
+            {
+                auto const& bar = d->rendered.vertical_scrollbar();
+                auto const& was = d->renderedAt;
+                // (if that's all that's different then it's been scrolled by hand)
+                if (was[1] != 0.0 && bar.position() != was[0] && bar.maximum() == was[1] && bar.page() == was[2]) d->renderedScroll.reset();
+                else
+                {
+                    scroll_view_to(d->rendered, *d->renderedScroll);
+                    d->renderedAt = { bar.position(), bar.maximum(), bar.page() };
+                }
+            }
             if (iRendered && d->renderPending && d->view.settled()) { render(*d); break; }
         }
         auto const now = std::chrono::steady_clock::now();
@@ -736,6 +748,7 @@ namespace fizznib
         if (iCommands.contains("&Insert Table"))
             add("&Insert Table", drawn("table", R"(<rect x="3" y="3" width="16.5" height="16.5" rx="1.5"/><line x1="3" y1="9" x2="19.5" y2="9"/><line x1="10.5" y1="3" x2="10.5" y2="19.5"/>)"));
         iToolbar.add_separator();
+        add("Writing Tar&get...", drawn("target", R"(<circle cx="11.25" cy="11.25" r="9"/><circle cx="11.25" cy="11.25" r="5"/><circle cx="11.25" cy="11.25" r="1"/>)"));
         add("Search &Workspace", own("search"));
         if (iCommands.contains("&Rendered View")) add("&Rendered View", own("eye-outline"));
         if (iCommands.contains("Pre&ferences...")) add("Pre&ferences...", own("settings"));
@@ -769,7 +782,8 @@ namespace fizznib
                 return w->open(path, aPosition, aLength);
             }
         auto d = find(path);
-        if (d == nullptr)
+        bool const opened = d == nullptr;
+        if (opened)
         {
             auto& page = iActive->tabs->add_tab_page(ng::string{ path_to_utf8(path.filename()) });
             iDocuments.push_back(std::make_unique<document>(*iActive, page, path, iPreferences.colors(iDark)));
@@ -817,6 +831,13 @@ namespace fizznib
         iActive = d->in;
         d->page->tab().select();
         if (aPosition != 0 || aLength != 0) d->view.go_to(aPosition, aLength);
+        else if (opened)
+        {
+            // (as it was when it was last open)
+            auto const place = iSession.place(path);
+            d->view.set_place(place.caret, place.text);
+            d->renderedScroll = place.rendered;
+        }
         return d;
     }
 
@@ -837,6 +858,7 @@ namespace fizznib
                 ng::scoped_mouse_cursor const waiting{ *this, ng::mouse_system_cursor::Wait };
                 iPdfs.push_back(std::make_unique<pdf_tab>(*iActive, page, aPath, password));
                 p = iPdfs.back().get();
+                p->panel.view.set_scrolled(iSession.place(aPath).pdf);
             }
             catch (pdf_needs_password const& e)
             {
@@ -916,7 +938,7 @@ namespace fizznib
     {
         if (iClosing) return; // (the window is going, and the documents have been saved; they may have gone already)
         auto const i = std::find_if(iDocuments.begin(), iDocuments.end(), [&](auto const& d) { return d->page == &aPage; });
-        if (i == iDocuments.end()) { std::erase_if(iPdfs, [&](auto const& p) { return p->page == &aPage; }); return; }
+        if (i == iDocuments.end()) { for (auto const& p : iPdfs) if (p->page == &aPage) iSession.note_place(p->panel.view.path(), { .pdf = p->panel.view.scrolled() }); std::erase_if(iPdfs, [&](auto const& p) { return p->page == &aPage; }); return; }
         // the tab has gone already, so its text must go somewhere: its file or, if it can't, a file beside it
         if ((**i).view.dirty())
         {
@@ -945,6 +967,7 @@ namespace fizznib
             }
         }
         // the document's widgets are the page's, which goes as soon as this returns: so they must go now, before it
+        iSession.note_place((**i).view.path(), (**i).place());
         auto gone = std::move(*i);
         iDocuments.erase(i);
         gone.reset();
@@ -1357,6 +1380,7 @@ namespace fizznib
     void main_window::render(document& aDocument)
     {
         aDocument.renderPending = false;
+        aDocument.renderedAt = {};
         auto text = aDocument.view.contents();
         // (its front matter isn't to be read)
         for (auto const& s : aDocument.view.content().spans)
@@ -1659,6 +1683,7 @@ namespace fizznib
         try { move_file(iWorkspace, from, to); }
         catch (std::exception const& e) { error(e.what()); return; }
         if (auto const x = find(from)) close_tab(*x);
+        iSession.moved(from, to);
         check_disk();
         open(to);
     }
@@ -1676,6 +1701,7 @@ namespace fizznib
         try { move_file(iWorkspace, from, to); }
         catch (std::exception const& e) { error(e.what()); return; }
         if (auto const x = find(from)) close_tab(*x);
+        iSession.moved(from, to);
         check_disk();
         open(to);
     }
@@ -1765,6 +1791,7 @@ namespace fizznib
                 auto const d = current();
                 if (!d) return;
                 iLog.set_target(d->view.path(), aTarget);
+                try { iLog.save(); } catch (std::exception const&) {} // (it'll be tried again)
                 show_status();
                 refresh_statistics();
             };

@@ -31,6 +31,15 @@ namespace fizznib
                 if (auto const at = s.find(old); at != std::string::npos) s.replace(at, old.size(), now);
         options.set_all("shortcut", shortcuts);
         try { zoom = std::clamp(std::stod(options.get("zoom", "1")), 0.5, 4.0); } catch (std::exception const&) {}
+        for (auto const& line : options.get_all("place"))
+            if (auto const sep = line.find('|'); sep != std::string::npos)
+            {
+                std::istringstream in{ line.substr(0, sep) };
+                in.imbue(std::locale::classic());
+                reading_place p;
+                if (in >> p.caret >> p.text.top >> p.text.offset >> p.rendered.top >> p.rendered.offset >> p.pdf) places.emplace_back(line.substr(sep + 1), p);
+            }
+        placesSaved = places;
         stylesheet = read_file(path_from_utf8(aApp.info().settings_folder().to_std_string()) / "custom.css").value_or("");
         events += chosen.settings_changed([this](ng::i_string const&) { preferencesChanged = true; });
         for (auto const& folder : options.get_all("folder"))
@@ -158,6 +167,18 @@ namespace fizznib
             lines.insert(lines.end(), l.lines.begin(), l.lines.end());
         }
         layoutSaved = now.lines;
+        note_places();
+        std::vector<std::string> kept;
+        for (auto const& [path, p] : places)
+        {
+            std::ostringstream line;
+            line.imbue(std::locale::classic());
+            line << p.caret << ' ' << p.text.top << ' ' << p.text.offset << ' ' << p.rendered.top << ' ' << p.rendered.offset << ' ' << p.pdf << '|' << path;
+            kept.push_back(line.str());
+        }
+        options.set_all("place", kept);
+        placesSaved = places;
+        saved = std::chrono::steady_clock::now();
         options.set_all("folder", opened);
         options.set_all("document", {});
         options.set_all("layout", lines);
@@ -174,7 +195,51 @@ namespace fizznib
                 lines.push_back("window");
                 w->describe(*w->iRootPane, lines);
             }
-        if (lines != layoutSaved) try { remember(); } catch (std::exception const&) { layoutSaved = lines; }
+        note_places();
+        // (the caret moves all the time, so only every so often)
+        bool const moved = places != placesSaved && std::chrono::steady_clock::now() - saved >= std::chrono::seconds{ 10 };
+        if (lines != layoutSaved || moved) try { remember(); } catch (std::exception const&) { layoutSaved = lines; }
+    }
+
+    void session::note_places()
+    {
+        for (auto const& w : windows)
+            if (!w->iClosing)
+            {
+                for (auto const& d : w->iDocuments) note_place(d->view.path(), d->place());
+                for (auto const& p : w->iPdfs) note_place(p->panel.view.path(), { .pdf = p->panel.view.scrolled() });
+            }
+    }
+
+    void session::note_place(fs::path const& aDocument, reading_place const& aPlace)
+    {
+        constexpr std::size_t MaxPlaces = 500;
+        auto const name = path_to_utf8(aDocument);
+        auto const known = std::find_if(places.begin(), places.end(), [&](auto const& p) { return p.first == name; });
+        if (known != places.end())
+        {
+            if (known->second == aPlace) return;
+            places.erase(known);
+        }
+        places.emplace(places.begin(), name, aPlace);
+        if (places.size() > MaxPlaces) places.resize(MaxPlaces);
+    }
+
+    reading_place session::place(fs::path const& aDocument) const
+    {
+        auto const name = path_to_utf8(aDocument);
+        auto const known = std::find_if(places.begin(), places.end(), [&](auto const& p) { return p.first == name; });
+        return known == places.end() ? reading_place{} : known->second;
+    }
+
+    void session::moved(fs::path const& aFrom, fs::path const& aTo)
+    {
+        note_place(aTo, place(aFrom));
+        if (auto const target = log.target(aFrom))
+        {
+            log.set_target(aTo, *target);
+            log.set_target(aFrom, {});
+        }
     }
 
     void session::apply_preferences()
@@ -535,8 +600,8 @@ namespace fizznib
         line.imbue(std::locale::classic());
         if (aPane.parent == nullptr)
         {
-            // the panels either side of the panes, and the panes
-            line << "panels " << width(iLeft) << ' ' << width(iCentre) << ' ' << width(iRight);
+            // the panels either side of the panes, and the panes; and whether the rendered view is shown
+            line << "panels " << width(iLeft) << ' ' << width(iCentre) << ' ' << width(iRight) << ' ' << iRendered;
             aContents.push_back(line.str());
             line.str({});
         }
@@ -581,6 +646,7 @@ namespace fizznib
         if (kind == "panels")
         {
             set_widths(line, { &iLeft, &iCentre, &iRight });
+            if (bool rendered; line >> rendered) iRendered = rendered; // (before the documents are opened)
             restore(aPane, aContents, aLine);
             return;
         }
