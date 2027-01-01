@@ -207,6 +207,7 @@ namespace fizznib
         std::optional<find_query> iMarked;
         std::optional<std::pair<std::size_t, std::size_t>> iFoundHere; // the one that was gone to last
         bool iCentrePending = false;
+        bool iPreviewsPending = false; // the caret has moved (it can while the text is being changed, when what iPreviews has is out of date)
         std::optional<std::pair<ng::point, std::chrono::steady_clock::time_point>> iRests; // the mouse, here since then
         std::unique_ptr<ng::tooltip> iTooltip;
         bool iFolding = false;

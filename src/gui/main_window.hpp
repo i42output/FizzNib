@@ -6,6 +6,8 @@
 #include "list_panel.hpp"
 #include "pdf_view.hpp"
 #include "preferences.hpp"
+#include "sounds.hpp"
+#include "statistics_window.hpp"
 #include "tray.hpp"
 
 #include <fizznib/core/files.hpp>
@@ -143,6 +145,7 @@ namespace fizznib
             double zoom = 0.0; // that its text is shown at (0: its font has changed): that of a document that can't be seen waits until it can
             bool colorsPending = false; // likewise
             bool titleDirty = false;
+            std::optional<writing_target> short_of; // the target it hadn't reached when last looked at
             bool conflict = false; // the file changed on disk while there were changes here: not saved unless asked
             ng::sink tabEvents;
             document(pane& aPane, ng::i_tab_page& aPage, fs::path const& aPath, editor_colors const& aPalette) :
@@ -175,7 +178,7 @@ namespace fizznib
         };
         void make_menus();
         void make_toolbar();
-        ng::i_action& command(ng::i_menu& aMenu, std::string const& aText, std::string const& aShortcut, std::function<void()> aFunction);
+        ng::i_action& command(ng::i_menu& aMenu, std::string const& aText, std::string const& aShortcut, std::function<void()> aFunction, std::function<bool()> aOn = {});
         void later(std::function<void()> aFunction); // once the current event has been handled
         void tick();
         // documents
@@ -265,8 +268,14 @@ namespace fizznib
         void export_project();
         std::vector<std::string> export_options() const;
         void start_export(std::function<std::vector<std::string>()> aArguments, fs::path const& aTarget, fs::path const& aFolder);
-        void set_target();
-        void show_statistics();
+        void show_timer();
+        void play_sound(std::string const& aSetting, std::string const& aStandard, double aLeastSeconds = 0.0);
+        void check_target(); // whether it has just been reached
+        bool fizzing(); // whether there should be bubbles
+        void show_fizz(ng::widget_timer& aTimer);
+        void toggle_timer();
+        void show_statistics(bool aEditTarget);
+        void refresh_statistics();
         void open_dictionary();
         void import_document();
         void print_document();
@@ -378,10 +387,10 @@ namespace fizznib
         fs::path iGrammarPath; // what was checked
         std::u32string iGrammarText; // likewise, as it was
         fs::path iSearchIn; // empty: the whole workspace
-        std::chrono::steady_clock::time_point iNextSave{}, iNextCheck{};
+        std::chrono::steady_clock::time_point iNextSave{}, iNextCheck{}, iNextSecond{};
         ng::sink iEvents;
         // widgets
-        struct menu_command { ng::ref_ptr<ng::i_action> action; std::function<void()> function; std::string standard; /* shortcut */ needs what = needs::Nothing; };
+        struct menu_command { ng::ref_ptr<ng::i_action> action; std::function<void()> function; std::string standard; /* shortcut */ needs what = needs::Nothing; std::function<bool()> on; /* if it turns something on and off */ };
         std::map<std::string, menu_command> iCommands; // by name
         needs iNeeds = needs::Nothing; // of the commands being added
         std::optional<std::array<bool, static_cast<std::size_t>(needs::Count)>> iAvailable; // which needs are met
@@ -392,7 +401,14 @@ namespace fizznib
         ng::horizontal_layout iStatusLayout; // (the status bar's own keeps the place of what's hidden)
         ng::progress_bar iLoading; // of the document that's being loaded
         std::optional<ng::scoped_mouse_cursor> iWaiting; // while there is one
-        ng::label iCounts;
+        ng::label iTimerText; // while it runs
+        meter iTargetBar; // likewise, while the document has one
+        ng::widget<> iCountsArea; // (takes the mouse, which the counts, being disabled, don't)
+        ng::horizontal_layout iCountsLayout;
+        text_line iCounts;
+        fizz iFizz;
+        sounds iSounds;
+        std::unique_ptr<statistics_window> iStatistics;
         ng::splitter iPanes;
         ng::tab_page_container<> iLeft;
         ng::vertical_layout iFilesLayout;
@@ -423,5 +439,7 @@ namespace fizznib
         std::vector<std::unique_ptr<document>> iDocuments;
         std::vector<std::unique_ptr<pdf_tab>> iPdfs;
         ng::widget_timer iTimer;
+        bool iFizzTimerRuns = false; // (only while there are bubbles)
+        ng::widget_timer iFizzTimer;
     };
 }

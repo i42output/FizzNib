@@ -299,7 +299,8 @@ namespace fizznib
                     try { f(v.substr(sep + 1), std::stoll(v.substr(0, sep))); } catch (std::exception const&) {}
         };
         each("day", [&](std::string const& k, long long n) { iDays[k] = n; });
-        each("target", [&](std::string const& k, long long n) { if (n > 0) iTargets[k] = static_cast<std::size_t>(n); });
+        each("target", [&](std::string const& k, long long n) { if (n > 0) iTargets[k] = { static_cast<std::size_t>(n) }; });
+        each("target-characters", [&](std::string const& k, long long n) { if (n > 0) iTargets[k] = { static_cast<std::size_t>(n), true }; });
     }
 
     void writing_log::count(fs::path const& aDocument, std::size_t aWords)
@@ -319,26 +320,27 @@ namespace fizznib
         return n == 0 ? 0.0 : sum / static_cast<double>(n);
     }
 
-    std::optional<std::size_t> writing_log::target(fs::path const& aDocument) const
+    std::optional<writing_target> writing_log::target(fs::path const& aDocument) const
     {
         auto const t = iTargets.find(path_to_utf8(aDocument));
         return t == iTargets.end() ? std::nullopt : std::optional{ t->second };
     }
 
-    void writing_log::set_target(fs::path const& aDocument, std::optional<std::size_t> aWords)
+    void writing_log::set_target(fs::path const& aDocument, writing_target aTarget)
     {
-        if (aWords && *aWords > 0) iTargets[path_to_utf8(aDocument)] = *aWords;
+        if (aTarget.count > 0) iTargets[path_to_utf8(aDocument)] = aTarget;
         else iTargets.erase(path_to_utf8(aDocument));
     }
 
     void writing_log::save() const
     {
         settings s{ iFile };
-        std::vector<std::string> days, targets;
+        std::vector<std::string> days, targets, characters;
         for (auto const& [k, n] : iDays) days.push_back(std::to_string(n) + "|" + k);
-        for (auto const& [k, n] : iTargets) targets.push_back(std::to_string(n) + "|" + k);
+        for (auto const& [k, n] : iTargets) (n.characters ? characters : targets).push_back(std::to_string(n.count) + "|" + k);
         s.set_all("day", days);
         s.set_all("target", targets);
+        s.set_all("target-characters", characters);
         s.save();
     }
 
@@ -347,6 +349,7 @@ namespace fizznib
         if (iPhase == phase::Stopped || aNow < iEnds) return false;
         if (iPhase == phase::Work) iPhase = ++iDone % 4 == 0 ? phase::LongBreak : phase::ShortBreak;
         else iPhase = phase::Work;
+        iBegan = aNow;
         iEnds = aNow + (iPhase == phase::Work ? iLengths.work : iPhase == phase::LongBreak ? iLengths.longBreak : iLengths.shortBreak);
         return true;
     }

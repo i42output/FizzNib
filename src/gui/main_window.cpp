@@ -75,7 +75,11 @@ namespace fizznib
         iStatus{ *this, ng::status_bar::style::DisplayMessage | ng::status_bar::style::DisplaySizeGrip },
         iStatusLayout{ iStatus.permanent_layout() },
         iLoading{ iStatusLayout },
-        iCounts{ iStatusLayout },
+        iTimerText{ iStatusLayout },
+        iTargetBar{ iStatusLayout, ng::size{ 64.0_dip, 8.0_dip } },
+        iCountsArea{ iStatusLayout },
+        iCountsLayout{ iCountsArea },
+        iCounts{ iCountsLayout },
         iPanes{ client_layout() },
         iLeft{ iPanes.layout() },
         iFilesLayout{ iLeft.add_tab_page(tr("Files")).as_widget() },
@@ -95,15 +99,31 @@ namespace fizznib
         iRelated{ iRelatedLayout },
         iReferencesLayout{ iRight.add_tab_page(tr("References")).as_widget() },
         iReferences{ iReferencesLayout },
-        iTimer{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); tick(); }, std::chrono::milliseconds{ 50 } }
+        iTimer{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); tick(); }, std::chrono::milliseconds{ 50 } },
+        iFizzTimer{ *this, [this](ng::widget_timer& aTimer) { show_fizz(aTimer); }, std::chrono::milliseconds{ 33 } }
     {
         // (a horizontal splitter is only as tall as it must be unless it's told otherwise)
         iLoading.set_size_policy(ng::size_constraint::Minimum);
         iLoading.text_label().set_font_role(ng::font_role::StatusBar);
+        iTimerText.set_font_role(ng::font_role::StatusBar);
+        iTimerText.set_ignore_mouse_events(false);
         iCounts.set_font_role(ng::font_role::StatusBar);
+        iEvents += title_bar().painting()([this](ng::i_graphics_context& aGc) { iFizz.paint(aGc, title_bar().client_rect()); });
+        iStatusLayout.set_spacing(ng::size{ 12.0_dip, 0.0 });
+        for (auto* w : std::initializer_list<ng::i_widget*>{ &iTimerText, &iTargetBar, &iCountsArea })
+            iEvents += w->mouse_event()([this](ng::mouse_event const& aEvent)
+                {
+                    if (aEvent.type() == ng::mouse_event_type::ButtonDoubleClicked && aEvent.is_left_button()) later([this] { show_statistics(false); });
+                });
+        iCountsArea.set_size_policy(ng::size_constraint::Minimum);
+        iCountsArea.set_padding(ng::padding{});
+        iCountsLayout.set_padding(ng::padding{});
+        for (auto* w : std::initializer_list<ng::i_widget*>{ &iTimerText, &iTargetBar }) w->hide();
         iLoading.set_padding(ng::padding{});
         iLoading.layout().set_padding(ng::padding{});
         iStatusLayout.set_padding(ng::padding{});
+        iTimerText.set_padding(ng::padding{});
+        iTimerText.text_widget().set_font(iTimerText.text_widget().font().with_style(ng::font_style::Bold).with_outline({ target_outline() }));
         iLoading.hide();
         iPanes.set_size_policy(ng::size_constraint::Expanding);
         iLeft.set_size_policy(ng::size_constraint::Expanding);
@@ -191,6 +211,7 @@ namespace fizznib
     {
         iClosing = true;
         iTimer.cancel();
+        iFizzTimer.cancel();
         // (or their shortcuts would still be found; what shows them has them until it goes too)
         for (auto const& c : iCommands) iApp.remove_action(*c.second.action);
     }
@@ -206,10 +227,11 @@ namespace fizznib
             for (auto const& d : iDocuments)
                 if (d->view.dirty() && !save(*d, true))
                     return; // (still open, with its text)
-            if (last && !iSession.exiting && iSession.icon && !hidden()) { hide(); return; } // (until it's wanted again: see come_back)
+            if (last && !iSession.exiting && iSession.icon && !hidden()) { hide(); if (iStatistics) iStatistics->hide(); return; } // (until it's wanted again: see come_back)
             iClosing = true;
         }
         iWaiting.reset();
+        iStatistics.reset();
         ng::window::close();
     }
 
@@ -253,6 +275,7 @@ namespace fizznib
             update();
         }
         show_progress();
+        if (!iFizzTimerRuns && fizzing()) { iFizzTimerRuns = true; iFizzTimer.again(); }
         check_panes();
         iSession.apply_preferences();
         iSession.open_requests();
@@ -296,8 +319,21 @@ namespace fizznib
             if (iClosing) return;
             check_update();
             if (iClosing) return;
-            if (iPomodoro.update(now)) ng::message_box::information(top(), tr("Pomodoro"), tr(iPomodoro.current() == pomodoro::phase::Work ? "Back to work." : "Time for a break."));
-            if (iPomodoro.current() != pomodoro::phase::Stopped) show_status();
+        }
+        if (now >= iNextSecond)
+        {
+            iNextSecond = now + std::chrono::milliseconds{ 500 };
+            bool const next = iPomodoro.update(now);
+            show_timer();
+            check_target();
+            refresh_statistics();
+            iSounds.rest();
+            if (next)
+            {
+                if (iPreferences.flag("editor.timer.sound")) play_sound("editor.timer.sound_file", timer_sound, 2.0);
+                ng::message_box::information(top(), tr("Timer"), tr(iPomodoro.current() == pomodoro::phase::Work ? "Back to work." : "Time for a break."));
+                if (iClosing) return;
+            }
         }
         if (iAutoSave && now >= iNextSave)
         {
@@ -308,7 +344,7 @@ namespace fizznib
         }
     }
 
-    ng::i_action& main_window::command(ng::i_menu& aMenu, std::string const& aText, std::string const& aShortcut, std::function<void()> aFunction)
+    ng::i_action& main_window::command(ng::i_menu& aMenu, std::string const& aText, std::string const& aShortcut, std::function<void()> aFunction, std::function<bool()> aOn)
     {
         ng::ref_ptr<ng::i_action> const action = ng::make_ref<ng::action>(tr(aText));
         iApp.add_action(action);
@@ -326,7 +362,7 @@ namespace fizznib
                 if (window->iCommands.at(aText).action->is_enabled()) window->later(window->iCommands.at(aText).function);
             });
         aMenu.add_action(*action);
-        iCommands[aText] = { action, aFunction, aShortcut, iNeeds };
+        iCommands[aText] = { action, aFunction, aShortcut, iNeeds, aOn };
         return *action;
     }
 
@@ -530,12 +566,12 @@ namespace fizznib
         tools.add_separator();
         need(needs::Nothing);
         command(tools, "Open &Dictionary...", "", [this] { open_dictionary(); });
-        command(tools, "Check &Spelling On/Off", "F7", [this]
+        command(tools, "Check &Spelling", "F7", [this]
             {
                 if (iDictionary.empty()) { open_dictionary(); return; }
                 iSpelling = !iSpelling;
                 each([this](document& d) { d.view.check_spelling(iSpelling ? &iDictionary : nullptr); });
-            });
+            }, [this] { return iSpelling; });
         need(needs::Dictionary);
         command(tools, "&Add Word to Dictionary", "", [this]
             {
@@ -559,26 +595,21 @@ namespace fizznib
         command(tools, "&Look for Problems...", "F8", [this] { show_problems(); });
         command(tools, "Check Gramma&r...", "Shift+F7", [this] { check_grammar_here(); });
         need(needs::Nothing);
-        command(tools, "Show &Problems On/Off", "", [this] { toggle("editor.writing.problems", "Problems"); });
-        command(tools, "Readabilit&y On/Off", "", [this] { toggle("editor.writing.readability", "Readability"); });
-        command(tools, "Auto&correct On/Off", "", [this]
+        command(tools, "Show &Problems", "", [this] { toggle("editor.writing.problems", "Problems"); }, [this] { return iPreferences.flag("editor.writing.problems"); });
+        command(tools, "Readabilit&y", "", [this] { toggle("editor.writing.readability", "Readability"); }, [this] { return iPreferences.flag("editor.writing.readability"); });
+        command(tools, "Auto&correct", "", [this]
             {
                 iAutocorrect = !iAutocorrect;
                 iPreferences.change("editor.writing.autocorrect", iAutocorrect);
                 each([this](document& d) { d.view.set_autocorrect(iAutocorrect ? std::optional{ correction_options(iPreferences) } : std::nullopt); });
                 tell(say(iAutocorrect ? "{1}: on" : "{1}: off", { say("Autocorrect") }));
-            });
+            }, [this] { return iAutocorrect; });
         tools.add_separator();
         need(needs::Document);
-        command(tools, "Writing Tar&get...", "", [this] { set_target(); });
+        command(tools, "Writing Tar&get...", "", [this] { show_statistics(true); });
         need(needs::Nothing);
-        command(tools, "S&tatistics", "", [this] { show_statistics(); });
-        command(tools, "&Pomodoro Start/Stop", "", [this]
-            {
-                if (iPomodoro.current() == pomodoro::phase::Stopped) iPomodoro.start({}, pomodoro::clock::now());
-                else iPomodoro.stop();
-                show_status();
-            });
+        command(tools, "S&tatistics", "", [this] { show_statistics(false); });
+        command(tools, "&Pomodoro Timer", "", [this] { toggle_timer(); }, [this] { return iPomodoro.current() != pomodoro::phase::Stopped; });
 
         auto& view = iMenus.add_sub_menu(tr("&View"));
         need(needs::Document);
@@ -586,7 +617,7 @@ namespace fizznib
             {
                 iRendered = !iRendered;
                 for (auto const& d : iDocuments) { d->rendered.show(iRendered); d->renderPending = true; }
-            });
+            }, [this] { return iRendered; });
         need(needs::Nothing);
         command(view, "Rendered View St&yle...", "", [this] { edit_stylesheet(); });
         auto& splits = view.add_sub_menu(tr("&Split"));
@@ -607,29 +638,29 @@ namespace fizznib
         command(view, "Zoom &Out", "Ctrl+-", [this] { zoom(-1); });
         command(view, "Act&ual Size", "", [this] { zoom(0); });
         need(needs::Nothing);
-        command(view, "&Dark Mode", "Ctrl+Alt+L", [this] { set_dark(!iDark); });
+        command(view, "&Dark Mode", "Ctrl+Alt+L", [this] { set_dark(!iDark); }, [this] { return iDark; });
         need(needs::Nothing);
         command(view, "&Line Numbers", "", [this]
             {
                 iLineNumbers = !iLineNumbers;
                 iPreferences.change("general.appearance.line_numbers", iLineNumbers);
                 each([this](document& d) { d.view.set_line_numbers(iLineNumbers); });
-            });
-        command(view, "Fo&cus on Paragraph", "", [this] { iFocusMode = !iFocusMode; for (auto const& d : iDocuments) d->view.set_focus_mode(iFocusMode); });
-        command(view, "T&ypewriter Mode", "", [this] { toggle("editor.text.typewriter", "Typewriter mode"); });
-        command(view, "Spaces and Ta&bs", "", [this] { toggle("editor.text.whitespace", "Spaces and tabs"); });
-        command(view, "Previe&ws in the Text", "", [this] { toggle("editor.text.previews", "Previews in the text"); });
-        command(view, "Formatting Toolbar for Selections", "", [this] { toggle("editor.text.tools", "Formatting toolbar"); });
-        command(view, "Tool&bar", "", [this] { toggle("general.appearance.toolbar", "Toolbar"); });
-        command(view, "Distraction-&Free", "F11", [this] { set_quiet(!iQuiet); });
-        command(view, "&Files Panel", "Ctrl+Alt+1", [this] { show_panel(iLeft, iLeft.hidden()); });
-        command(view, "&Document Panel", "Ctrl+Alt+2", [this] { show_panel(iRight, iRight.hidden()); });
-        command(view, "&Autosave On/Off", "", [this]
+            }, [this] { return iLineNumbers; });
+        command(view, "Fo&cus on Paragraph", "", [this] { iFocusMode = !iFocusMode; for (auto const& d : iDocuments) d->view.set_focus_mode(iFocusMode); }, [this] { return iFocusMode; });
+        command(view, "T&ypewriter Mode", "", [this] { toggle("editor.text.typewriter", "Typewriter mode"); }, [this] { return iPreferences.flag("editor.text.typewriter"); });
+        command(view, "Spaces and Ta&bs", "", [this] { toggle("editor.text.whitespace", "Spaces and tabs"); }, [this] { return iPreferences.flag("editor.text.whitespace"); });
+        command(view, "Previe&ws in the Text", "", [this] { toggle("editor.text.previews", "Previews in the text"); }, [this] { return iPreferences.flag("editor.text.previews"); });
+        command(view, "Formatting Toolbar for Selections", "", [this] { toggle("editor.text.tools", "Formatting toolbar"); }, [this] { return iPreferences.flag("editor.text.tools"); });
+        command(view, "Tool&bar", "", [this] { toggle("general.appearance.toolbar", "Toolbar"); }, [this] { return iPreferences.flag("general.appearance.toolbar"); });
+        command(view, "Distraction-&Free", "F11", [this] { set_quiet(!iQuiet); }, [this] { return iQuiet; });
+        command(view, "&Files Panel", "Ctrl+Alt+1", [this] { show_panel(iLeft, iLeft.hidden()); }, [this] { return !iLeft.hidden(); });
+        command(view, "&Document Panel", "Ctrl+Alt+2", [this] { show_panel(iRight, iRight.hidden()); }, [this] { return !iRight.hidden(); });
+        command(view, "&Autosave", "", [this]
             {
                 iAutoSave = !iAutoSave;
                 iPreferences.change("general.files.autosave", iAutoSave);
                 tell(say(iAutoSave ? "{1}: on" : "{1}: off", { say("Autosave") }));
-            });
+            }, [this] { return iAutoSave; });
 
         auto& help = iMenus.add_sub_menu(tr("&Help"));
         command(help, "&Welcome...", "", [this] { welcome(); });
@@ -1192,6 +1223,8 @@ namespace fizznib
     void main_window::show_status()
     {
         std::string text;
+        std::vector<text_line::part> parts; // of it, but for its end
+        auto const strong = iCounts.font().with_style(ng::font_style::Bold).with_outline({ target_outline() });
         for (auto const& d : iDocuments)
             if (d->titleDirty != d->view.dirty())
             {
@@ -1209,20 +1242,97 @@ namespace fizznib
             auto const& stats = d->view.content().stats;
             text = tr("Ln").to_std_string() + " " + std::to_string(line) + ", " + tr("Col").to_std_string() + " " + std::to_string(column) + "    ";
             if (s.first != s.last) text += std::to_string(analyse(std::u32string_view{ t }.substr(s.first, s.last - s.first)).stats.words) + " " + tr("selected of").to_std_string() + " ";
-            text += std::to_string(stats.words) + " " + tr("words").to_std_string() + "    " + std::to_string(stats.characters) + " " + tr("characters").to_std_string();
-            if (auto const target = iLog.target(d->view.path())) text += "    " + say("{1}% of {2}", { std::to_string(stats.words * 100 / *target), std::to_string(*target) });
+            auto const target = iLog.target(d->view.path());
+            auto const add = [&](std::size_t aCount, bool aCharacters)
+                {
+                    auto const unit = " " + tr(aCharacters ? "characters" : "words").to_std_string();
+                    if (!target || target->characters != aCharacters) { text += std::to_string(aCount) + unit; return; }
+                    // (this one has a colour of its own)
+                    parts.push_back({ std::exchange(text, {}) });
+                    parts.push_back({ std::to_string(aCount), target_color(target_progress(*target, stats)), strong });
+                    parts.push_back({ "/" + std::to_string(target->count) + unit, ng::color::White, strong });
+                };
+            add(stats.words, false);
+            text += "    ";
+            add(stats.characters, true);
             set_title_text(ng::string{ path_to_utf8(d->view.path().filename()) + " - FizzNib" });
         }
         else if (auto const p = current_pdf()) set_title_text(ng::string{ path_to_utf8(p->panel.view.path().filename()) + " - FizzNib" });
         else
             set_title_text(ng::string{ "FizzNib" });
-        if (auto const d = current(); d && !d->view.keys_status().empty()) text = d->view.keys_status() + "    " + text;
-        if (iPomodoro.current() != pomodoro::phase::Stopped)
+        if (auto const d = current(); d && !d->view.keys_status().empty())
         {
-            auto const left = iPomodoro.left(pomodoro::clock::now()).count();
-            text = say(iPomodoro.current() == pomodoro::phase::Work ? "Work" : "Break") + " " + std::to_string(left / 60) + ":" + (left % 60 < 10 ? "0" : "") + std::to_string(left % 60) + "    " + text;
+            auto& first = parts.empty() ? text : parts.front().text;
+            first = d->view.keys_status() + "    " + first;
         }
-        if (iCounts.text().to_std_string() != text) iCounts.set_text(ng::string{ text });
+        if (!text.empty()) parts.push_back({ text });
+        iCounts.show_parts(parts, strong);
+        // the writing target
+        auto const d = current();
+        auto const target = d ? iLog.target(d->view.path()) : std::nullopt;
+        if (target)
+        {
+            auto const progress = target_progress(*target, d->view.content().stats);
+            iTargetBar.set_value(progress);
+            iTargetBar.set_color(target_color(progress));
+        }
+        if (iTargetBar.visible() != target.has_value()) iTargetBar.show(target.has_value());
+    }
+
+    void main_window::show_timer()
+    {
+        bool const running = iPomodoro.current() != pomodoro::phase::Stopped;
+        if (running) show_count(iTimerText, timer_text(iPomodoro), ng::color::White);
+        if (iTimerText.visible() != running) iTimerText.show(running);
+    }
+
+    void main_window::play_sound(std::string const& aSetting, std::string const& aStandard, double aLeastSeconds)
+    {
+        auto const wanted = iPreferences.path(aSetting);
+        if (!wanted.empty() && iSounds.play(wanted, aLeastSeconds)) return;
+        if (!wanted.empty()) note(say("Could not play {1}", { path_to_utf8(wanted) }));
+        iSounds.play(aStandard, aLeastSeconds);
+    }
+
+    void main_window::check_target()
+    {
+        auto const d = current();
+        if (!d) return;
+        auto const target = iLog.target(d->view.path());
+        bool const reached = target && target_progress(*target, d->view.content().stats) >= 100.0;
+        // (by typing rather than by changing the target, and once for each)
+        if (reached && d->short_of == target && d->view.idle() < std::chrono::seconds{ 3 })
+        {
+            iFizz.pop();
+            if (iPreferences.flag("editor.timer.pop")) play_sound("editor.timer.pop_file", target_sound);
+        }
+        d->short_of = reached ? std::nullopt : target;
+    }
+
+    bool main_window::fizzing()
+    {
+        auto const d = current();
+        return d && (d->view.idle() < std::chrono::seconds{ 2 } || iFizz.popping()) && (iPomodoro.current() != pomodoro::phase::Stopped || iLog.target(d->view.path())) && iPreferences.flag("editor.timer.fizz");
+    }
+
+    void main_window::show_fizz(ng::widget_timer& aTimer)
+    {
+        if (iClosing) return;
+        iFizz.step(fizzing(), iPreferences.choice<ng::color>("editor.timer.fizz_color"));
+        // (only these are drawn again, and once more when it has gone)
+        title_bar().update();
+        if (iStatistics && !iStatistics->hidden()) iStatistics->update();
+        iFizzTimerRuns = !iFizz.flat();
+        if (iFizzTimerRuns) aTimer.again();
+    }
+
+    void main_window::toggle_timer()
+    {
+        auto const minutes = [this](char const* aSetting) { return std::chrono::minutes{ iPreferences.number(aSetting) }; };
+        if (iPomodoro.current() != pomodoro::phase::Stopped) iPomodoro.stop();
+        else iPomodoro.start({ minutes("editor.timer.work"), minutes("editor.timer.short_break"), minutes("editor.timer.long_break") }, pomodoro::clock::now());
+        show_timer();
+        refresh_statistics();
     }
 
     void main_window::set_dark(bool aDark)
@@ -1232,6 +1342,7 @@ namespace fizznib
         auto const name = aDark ? "Dark" : "Light";
         auto const colors = theme_colors(iPreferences.choice<theme>("general.appearance.theme"));
         iApp.change_style(name);
+        iPreferences.setting(ng::string{ "editor.timer.fizz_color" }).set_default_value(accent_color());
         static std::map<std::string, ng::color> own; // neoGFX's, before any theme's
         own.try_emplace(name, iApp.current_style().palette().color(ng::color_role::Theme));
         auto const wanted = (aDark ? colors.darkWindow : colors.lightWindow).value_or(own.at(name));
@@ -1644,27 +1755,47 @@ namespace fizznib
         start_export([folder, p = *p, target, f, options = export_options()] { auto a = project_arguments(folder, p, target, f); a.insert(a.begin(), options.begin(), options.end()); return a; }, target, folder);
     }
 
-    void main_window::set_target()
+    void main_window::show_statistics(bool aEditTarget)
     {
-        auto const d = current();
-        if (!d) return;
-        auto const old = iLog.target(d->view.path());
-        auto const words = ask("Writing Target", "Words (0: none)", old ? std::to_string(*old) : "1000");
-        if (!words) return;
-        if (words->find_first_not_of("0123456789") != std::string::npos || words->size() > 9) { error("That isn't a number of words."); return; }
-        iLog.set_target(d->view.path(), std::stoull(*words));
-        show_status();
+        if (!iStatistics)
+        {
+            iStatistics = std::make_unique<statistics_window>(*this, iFizz);
+            iStatistics->on_target = [this](writing_target aTarget)
+            {
+                auto const d = current();
+                if (!d) return;
+                iLog.set_target(d->view.path(), aTarget);
+                show_status();
+                refresh_statistics();
+            };
+            iStatistics->on_timer = [this] { later([this] { toggle_timer(); }); };
+            iStatistics->set_ready_to_render(true);
+        }
+        bool const first = iStatistics->hidden();
+        iStatistics->show();
+        refresh_statistics();
+        // above the status bar, on the right
+        if (first && iStatistics->is_surface() && is_surface())
+        {
+            auto const& main = surface();
+            auto& own = iStatistics->surface();
+            own.move_surface(main.surface_position() + ng::point{ main.surface_extents() } - ng::point{ own.surface_extents() } - ng::point{ 24.0_dip, 48.0_dip });
+        }
+        iStatistics->activate();
+        if (aEditTarget) iStatistics->edit_target();
     }
 
-    void main_window::show_statistics()
+    void main_window::refresh_statistics()
     {
-        std::size_t words = 0, characters = 0;
-        for (auto const& [path, d] : iWorkspace.documents()) { words += d.content.stats.words; characters += d.content.stats.characters; }
-        auto const number = [](auto aNumber) { return std::to_string(aNumber); };
-        auto const text = say("Words written today: {1}", { number(iLog.today()) }) + "\n" + say("Words on an average day: {1}", { number(static_cast<long long>(iLog.average())) }) + "\n\n" +
-            say("Documents: {1}", { number(iWorkspace.documents().size()) }) + "\n" + say("Words: {1}", { number(words) }) + "\n" + say("Characters: {1}", { number(characters) }) + "\n" +
-            say("Tags: {1}", { number(iWorkspace.tags().size()) });
-        ng::message_box::information(top(), tr("Statistics"), tr("Statistics"), ng::string{ text });
+        if (!iStatistics || iStatistics->hidden()) return;
+        statistics_window::contents now;
+        if (auto const d = current()) now.current = { path_to_utf8(d->view.path().filename()), d->view.content().stats, iLog.target(d->view.path()) };
+        for (auto const& [path, d] : iWorkspace.documents()) { now.words += d.content.stats.words; now.characters += d.content.stats.characters; }
+        now.documents = iWorkspace.documents().size();
+        now.tags = iWorkspace.tags().size();
+        now.today = iLog.today();
+        now.average = static_cast<long long>(iLog.average());
+        iStatistics->show_contents(now, iPomodoro);
     }
 
     void main_window::open_dictionary()

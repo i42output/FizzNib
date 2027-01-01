@@ -425,14 +425,16 @@ int main(int argc, char* argv[]) // (a folder: some of the files made are copied
     }
     {
         writing_log l{ base / "log" };
-        l.count("x", 100); l.count("x", 130); l.count("x", 120); l.set_target("x", 500); l.save();
+        l.count("x", 100); l.count("x", 130); l.count("x", 120); l.set_target("x", { 500 }); l.set_target("y", { 3000, true }); l.set_target("z", { 9 }); l.set_target("z", { 0 }); l.save();
         writing_log const again{ base / "log" };
-        CHECK(again.today() == 20 && again.target("x") == std::size_t{ 500 } && again.average() == 20.0);
+        CHECK(again.today() == 20 && again.target("x") == writing_target{ 500 } && again.average() == 20.0);
+        CHECK(again.target("y") == (writing_target{ 3000, true }) && !again.target("z"));
     }
     pomodoro pm;
     pomodoro::clock::time_point const t0{};
     pm.start({}, t0);
     CHECK(!pm.update(t0 + std::chrono::minutes{ 24 }) && pm.update(t0 + std::chrono::minutes{ 25 }) && pm.current() == pomodoro::phase::ShortBreak && pm.done() == 1);
+    CHECK(pm.progress(t0 + std::chrono::minutes{ 25 }) == 0.0 && pm.progress(t0 + std::chrono::minutes{ 30 }) == 1.0);
     fs::remove_all(root);
     std::cout << checks - failures << " of " << checks << " checks passed\n";
     return failures != 0;

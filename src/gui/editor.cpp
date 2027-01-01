@@ -57,7 +57,7 @@ namespace fizznib
         ng::text_edit{ aLayout, ng::text_edit_caps::MultiLine | ng::text_edit_caps::AllowExternalResources /* images */, ng::frame_style::NoFrame },
         iPath{ aPath },
         iColors{ aPalette },
-        iStyler{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); if (std::exchange(iCentrePending, false)) centre_caret(); check_hover(); if (iStylePending && !iLoading && !effectively_hidden() /* (it can wait until it's seen) */ && std::chrono::steady_clock::now() - iChanged >= iPause) restyle(); }, std::chrono::milliseconds{ 30 } },
+        iStyler{ *this, [this](ng::widget_timer& aTimer) { aTimer.again(); if (std::exchange(iPreviewsPending, false) && !iStylePending) show_previews(); if (std::exchange(iCentrePending, false)) centre_caret(); check_hover(); if (iStylePending && !iLoading && !effectively_hidden() /* (it can wait until it's seen) */ && std::chrono::steady_clock::now() - iChanged >= iPause) restyle(); }, std::chrono::milliseconds{ 30 } },
         iLoader{ *this, [this](ng::widget_timer& aTimer)
             {
                 aTimer.again();
@@ -79,7 +79,7 @@ namespace fizznib
         set_undo_limit(0); // (the editor has its own, which leaves styling out)
         set_padding(ng::padding{ 24.0_dip, 16.0_dip });
         iEvents += TextChanged([this]() { if (!iBusy) text_changed(); });
-        iEvents += cursor().PositionChanged([this]() { if (iBusy) return; iCentrePending = iOptions.typewriter; reveal_caret(); if (iFocusMode && focused() != iFocused) iStylePending = true; if (!iStylePending) show_previews(); if (on_moved) on_moved(); });
+        iEvents += cursor().PositionChanged([this]() { if (iBusy) return; iCentrePending = iOptions.typewriter; reveal_caret(); if (iFocusMode && focused() != iFocused) iStylePending = true; iPreviewsPending = true; if (on_moved) on_moved(); });
     }
 
     editor::~editor()
@@ -804,11 +804,15 @@ namespace fizznib
         auto now = normalized(text().to_std_string_view(), ignored);
         if (now == iText) return;
         iFoundHere.reset();
-        // what changed: all but the common start and end
+        // what changed: all but the common start and end. What's after the caret comes first, as text that's the same as what it was put
+        // beside (a copy of it, say) could otherwise be taken for it
         auto const limit = std::min(now.size(), iText.size());
+        auto const after = now.size() - std::min(now.size(), static_cast<std::size_t>(cursor().position()));
         std::size_t head = 0, tail = 0;
-        while (head < limit && now[head] == iText[head]) ++head;
-        while (tail < limit - head && now[now.size() - 1 - tail] == iText[iText.size() - 1 - tail]) ++tail;
+        auto const grow_tail = [&](std::size_t aMost) { while (tail < aMost && now[now.size() - 1 - tail] == iText[iText.size() - 1 - tail]) ++tail; };
+        grow_tail(std::min(limit, after));
+        while (head < limit - tail && now[head] == iText[head]) ++head;
+        grow_tail(limit - head);
         change c{ head, iText.substr(head, iText.size() - tail - head), now.substr(head, now.size() - tail - head), std::chrono::steady_clock::now() };
         iLooks.erase(iLooks.begin() + static_cast<std::ptrdiff_t>(head), iLooks.begin() + static_cast<std::ptrdiff_t>(head + c.removed.size()));
         iLooks.insert(iLooks.begin() + static_cast<std::ptrdiff_t>(head), c.inserted.size(), Unknown);

@@ -14,6 +14,9 @@ namespace fizznib
     enum class key_style : std::uint32_t { Standard, Vim, Emacs };
     enum class sort_order : std::uint32_t { Name, Title, Newest, Oldest };
     enum class reading_formula : std::uint32_t { Fog, ColemanLiau, Automated, Flesch }; // as readability_formula
+    inline constexpr char const* timer_sound = ":/fizznib/timer.wav"; // (resources)
+    inline constexpr char const* target_sound = ":/fizznib/target.wav";
+
     class preferences : public neogfx::settings
     {
     public:

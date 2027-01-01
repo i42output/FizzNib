@@ -422,8 +422,8 @@
 		<target>&amp;Åpne ordliste...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>&amp;Stavekontroll på/av</target>
+		<source>Check &amp;Spelling</source>
+		<target>&amp;Stavekontroll</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>&amp;Kontroller grammatikk...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>&amp;Vis problemer på/av</target>
+		<source>Show &amp;Problems</source>
+		<target>&amp;Vis problemer</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>Les&amp;barhet på/av</target>
+		<source>Readabilit&amp;y</source>
+		<target>Les&amp;barhet</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>&amp;Autokorrektur på/av</target>
+		<source>Auto&amp;correct</source>
+		<target>&amp;Autokorrektur</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>S&amp;tatistikk</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>&amp;Pomodoro start/stopp</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>&amp;Dokumentpanel</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>&amp;Automatisk lagring på/av</target>
+		<source>&amp;Autosave</source>
+		<target>&amp;Automatisk lagring</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>Et prosjekt kan ikke eksporteres over et av dokumentene sine.</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>Skrivemål</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>Ord (0: ingen)</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>Det er ikke et antall ord.</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>Sett inn en henvisning</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{1} % av {2}</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>Arbeid</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>Funnet: {1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>Tidtaker</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>Mål (0: ingen)</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>Start</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>Stopp</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>Går ikke</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>Ingen dokumenter er åpne</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>Fullførte arbeidsperioder: {1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>Hver fjerde pause varer i %?% minutter</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>La det bruse mens jeg skriver, hvis tidtakeren går eller det finnes et mål: %?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>&amp;Pomodoro-tidtaker</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>Arbeid i %?% minutter</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>Ta så en pause på %?% minutter</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>Farge på boblene: %?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>Pip som en vekkerklokke når tidtakeren når null: %?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>Smell som en flaske som åpnes når et mål er nådd: %?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Tidtakerens lyd (en .wav-, .mp3- eller .flac-fil):</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Målets lyd (en .wav-, .mp3- eller .flac-fil):</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>Kunne ikke spille av {1}</target>
 	</text>
 </xneol>

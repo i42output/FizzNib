@@ -422,8 +422,8 @@
 		<target>В&amp;ідкрити словник...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>Перевірка орфографії &amp;увімк./вимк.</target>
+		<source>Check &amp;Spelling</source>
+		<target>&amp;Перевірка орфографії</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>Перевірити &amp;граматику...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>Пока&amp;з проблем увімк./вимк.</target>
+		<source>Show &amp;Problems</source>
+		<target>Пока&amp;з проблем</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>&amp;Читабельність увімк./вимк.</target>
+		<source>Readabilit&amp;y</source>
+		<target>&amp;Читабельність</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>Автов&amp;иправлення увімк./вимк.</target>
+		<source>Auto&amp;correct</source>
+		<target>Автов&amp;иправлення</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>&amp;Статистика</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>&amp;Pomodoro старт/стоп</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>&amp;Панель документа</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>Автозбереженн&amp;я увімк./вимк.</target>
+		<source>&amp;Autosave</source>
+		<target>Автозбереженн&amp;я</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>Проєкт не можна експортувати поверх одного з його документів.</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>Мета письма</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>Слова (0: немає)</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>Це не кількість слів.</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>Вставити цитування</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{1}% з {2}</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>Робота</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>Знайдено: {1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>Таймер</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>Мета (0: немає)</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>Запустити</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>Зупинити</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>Не працює</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>Жоден документ не відкрито</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>Завершено періодів роботи: {1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>Кожна четверта перерва триває %?% хв</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>Пускати бульбашки, поки я пишу, якщо таймер працює або є мета: %?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>Таймер &amp;Pomodoro</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>Працювати %?% хв</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>Потім зробити перерву на %?% хв</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>Колір бульбашок: %?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>Пищати, як будильник, коли таймер доходить до нуля: %?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>Хлопати, як відкрита пляшка, коли досягнуто мети: %?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Звук таймера (файл .wav, .mp3 або .flac):</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Звук мети (файл .wav, .mp3 або .flac):</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>Не вдалося відтворити {1}</target>
 	</text>
 </xneol>

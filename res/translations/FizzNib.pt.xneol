@@ -422,8 +422,8 @@
 		<target>Abrir &amp;dicionário...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>Ativar/desativar &amp;verificação ortográfica</target>
+		<source>Check &amp;Spelling</source>
+		<target>&amp;Verificar ortografia</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>Verificar &amp;gramática...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>Mo&amp;strar/ocultar problemas</target>
+		<source>Show &amp;Problems</source>
+		<target>Mo&amp;strar problemas</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>Ativar/desativar &amp;legibilidade</target>
+		<source>Readabilit&amp;y</source>
+		<target>&amp;Legibilidade</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>Ativar/desativar a&amp;utocorreção</target>
+		<source>Auto&amp;correct</source>
+		<target>A&amp;utocorreção</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>Estat&amp;ísticas</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>&amp;Iniciar/parar Pomodoro</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>Painel do do&amp;cumento</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>&amp;Ativar/desativar salvamento automático</target>
+		<source>&amp;Autosave</source>
+		<target>Salvamento &amp;automático</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>Não é possível exportar um projeto sobre um dos seus documentos.</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>Meta de escrita</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>Palavras (0: nenhuma)</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>Isso não é um número de palavras.</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>Inserir uma citação</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{1}% de {2}</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>Trabalho</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>Encontrado: {1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>Temporizador</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>Meta (0: nenhuma)</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>Iniciar</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>Parar</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>Parado</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>Nenhum documento está aberto</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>Períodos de trabalho concluídos: {1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>A cada quatro pausas, uma dura %?% minutos</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>Borbulhar enquanto escrevo, se o temporizador estiver ativo ou houver uma meta: %?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>Temporizador &amp;Pomodoro</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>Trabalhar por %?% minutos</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>Depois fazer uma pausa de %?% minutos</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>Cor das bolhas: %?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>Apitar como um despertador quando o temporizador chegar a zero: %?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>Estourar como uma garrafa sendo aberta quando uma meta for atingida: %?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Som do temporizador (um arquivo .wav, .mp3 ou .flac):</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Som da meta (um arquivo .wav, .mp3 ou .flac):</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>Não foi possível reproduzir {1}</target>
 	</text>
 </xneol>

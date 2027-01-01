@@ -1,5 +1,6 @@
 // FizzNib - the preferences
 // SPDX-License-Identifier: GPL-3.0-or-later
+#include "fizz.hpp"
 #include "i18n.hpp"
 #include "preferences.hpp"
 
@@ -77,6 +78,17 @@ namespace fizznib
         register_setting<fs::path>("editor.writing.dictionary"_s, fs::path{}, long_text("Dictionary (a Hunspell .dic file):"));
         register_setting<ng::string>("editor.writing.grammar_server"_s, ""_s, long_text("LanguageTool server, which is sent what you check the grammar of:"));
         register_setting<ng::string>("editor.writing.grammar_language"_s, "auto"_s, tr("Its language (auto, en-GB, de-DE...): %?nnnnnnnn%"));
+
+        register_group("editor.timer"_s, tr("Timer"));
+        register_setting<std::uint32_t>("editor.timer.work"_s, 25u, ng::setting_constraints<std::uint32_t>{ false, false, 1u, 600u, 1u }, tr("Work for %?% minutes"));
+        register_setting<std::uint32_t>("editor.timer.short_break"_s, 5u, ng::setting_constraints<std::uint32_t>{ false, false, 1u, 600u, 1u }, tr("Then take a break of %?% minutes"));
+        register_setting<std::uint32_t>("editor.timer.long_break"_s, 20u, ng::setting_constraints<std::uint32_t>{ false, false, 1u, 600u, 1u }, tr("Every fourth break lasts %?% minutes"));
+        register_setting<bool>("editor.timer.sound"_s, false, tr("Beep like an alarm clock when the timer reaches zero: %?%"));
+        register_setting<fs::path>("editor.timer.sound_file"_s, fs::path{ timer_sound }, long_text("The timer's sound (a .wav, .mp3 or .flac file):"));
+        register_setting<bool>("editor.timer.pop"_s, false, tr("Pop like a bottle being opened when a target is reached: %?%"));
+        register_setting<fs::path>("editor.timer.pop_file"_s, fs::path{ target_sound }, long_text("The target's sound (a .wav, .mp3 or .flac file):"));
+        register_setting<bool>("editor.timer.fizz"_s, true, tr("Fizz while I'm typing, if the timer is running or there's a target: %?%"));
+        register_setting<ng::color>("editor.timer.fizz_color"_s, accent_color(), tr("Colour of the bubbles: %?%"));
 
         register_category("colors"_s, tr("Colours"));
         register_group("colors.dark"_s, tr("Dark Mode"));

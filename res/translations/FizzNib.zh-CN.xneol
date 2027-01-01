@@ -422,8 +422,8 @@
 		<target>打开词典(&amp;D)...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>开启/关闭拼写检查(&amp;S)</target>
+		<source>Check &amp;Spelling</source>
+		<target>拼写检查(&amp;S)</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>检查语法(&amp;R)...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>显示/隐藏问题(&amp;P)</target>
+		<source>Show &amp;Problems</source>
+		<target>显示问题(&amp;P)</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>开启/关闭可读性(&amp;Y)</target>
+		<source>Readabilit&amp;y</source>
+		<target>可读性(&amp;Y)</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>开启/关闭自动更正(&amp;C)</target>
+		<source>Auto&amp;correct</source>
+		<target>自动更正(&amp;C)</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>统计(&amp;T)</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>番茄钟 开始/停止(&amp;P)</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>文档面板(&amp;D)</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>开启/关闭自动保存(&amp;A)</target>
+		<source>&amp;Autosave</source>
+		<target>自动保存(&amp;A)</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>项目不能导出覆盖其中的文档。</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>写作目标</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>字数（0：无）</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>这不是有效的字数。</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>插入引文</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{2} 的 {1}%</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>工作</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>已找到：{1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>计时器</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>目标（0：无）</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>开始</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>停止</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>未运行</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>没有打开的文档</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>已完成的工作时段：{1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>每第四次休息持续 %?% 分钟</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>计时器运行或设有目标时，在我输入时冒泡：%?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>番茄钟(&amp;P)</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>工作 %?% 分钟</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>然后休息 %?% 分钟</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>气泡颜色：%?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>计时器归零时像闹钟一样响：%?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>达到目标时发出开瓶声：%?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>计时器的声音（.wav、.mp3 或 .flac 文件）：</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>目标的声音（.wav、.mp3 或 .flac 文件）：</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>无法播放 {1}</target>
 	</text>
 </xneol>

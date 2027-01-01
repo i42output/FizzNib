@@ -24,6 +24,12 @@ namespace fizznib
         lineNumbers{ chosen.flag("general.appearance.line_numbers") },
         programs{ aPrograms }
     {
+        // (toggles were called something else before they had ticks)
+        auto shortcuts = options.get_all("shortcut");
+        for (auto& s : shortcuts)
+            for (auto const& [old, now] : { std::pair<std::string, std::string>{ " On/Off|", "|" }, { "Pomodoro Start/Stop|", "Pomodoro Timer|" } })
+                if (auto const at = s.find(old); at != std::string::npos) s.replace(at, old.size(), now);
+        options.set_all("shortcut", shortcuts);
         try { zoom = std::clamp(std::stod(options.get("zoom", "1")), 0.5, 4.0); } catch (std::exception const&) {}
         stylesheet = read_file(path_from_utf8(aApp.info().settings_folder().to_std_string()) / "custom.css").value_or("");
         events += chosen.settings_changed([this](ng::i_string const&) { preferencesChanged = true; });
@@ -434,6 +440,9 @@ namespace fizznib
 
     void main_window::enable_commands()
     {
+        // (those with an icon are shown with that instead of a tick)
+        for (auto& c : iCommands)
+            if (c.second.on && c.second.action->image().is_empty()) c.second.action->set_checked(c.second.on());
         std::array<bool, static_cast<std::size_t>(needs::Count)> now;
         for (std::size_t i = 0; i < now.size(); ++i) now[i] = available(static_cast<needs>(i));
         if (iAvailable == now) return;

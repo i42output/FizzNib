@@ -422,8 +422,8 @@
 		<target>辞書を開く(&amp;D)...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>スペルチェックのオン/オフ(&amp;S)</target>
+		<source>Check &amp;Spelling</source>
+		<target>スペルチェック(&amp;S)</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>文法をチェック(&amp;R)...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>問題の表示のオン/オフ(&amp;P)</target>
+		<source>Show &amp;Problems</source>
+		<target>問題の表示(&amp;P)</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>読みやすさのオン/オフ(&amp;Y)</target>
+		<source>Readabilit&amp;y</source>
+		<target>読みやすさ(&amp;Y)</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>自動修正のオン/オフ(&amp;C)</target>
+		<source>Auto&amp;correct</source>
+		<target>自動修正(&amp;C)</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>統計(&amp;T)</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>ポモドーロの開始/停止(&amp;P)</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>文書パネル(&amp;D)</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>自動保存のオン/オフ(&amp;A)</target>
+		<source>&amp;Autosave</source>
+		<target>自動保存(&amp;A)</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>プロジェクトをその文書に上書きしてエクスポートすることはできません。</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>執筆目標</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>単語数（0：なし）</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>単語数として正しくありません。</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>引用を挿入</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{2} の {1}%</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>作業</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>見つかりました：{1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>タイマー</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>目標（0：なし）</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>開始</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>停止</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>停止中</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>文書が開かれていません</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>完了した作業時間：{1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>4回に1回の休憩は %?% 分</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>タイマーの作動中または目標があるとき、入力中に泡を出す：%?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>ポモドーロタイマー(&amp;P)</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>%?% 分作業する</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>その後 %?% 分休憩する</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>泡の色：%?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>タイマーがゼロになったら目覚まし時計のように鳴らす：%?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>目標に達したら瓶を開けるような音を鳴らす：%?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>タイマーの音（.wav、.mp3、.flacファイル）：</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>目標の音（.wav、.mp3、.flacファイル）：</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>{1} を再生できませんでした</target>
 	</text>
 </xneol>

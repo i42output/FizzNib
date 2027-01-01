@@ -422,8 +422,8 @@
 		<target>Avaa sanast&amp;o...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>O&amp;ikoluku päälle/pois</target>
+		<source>Check &amp;Spelling</source>
+		<target>O&amp;ikoluku</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>Tarkista &amp;kielioppi...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>Nä&amp;ytä ongelmat päälle/pois</target>
+		<source>Show &amp;Problems</source>
+		<target>Nä&amp;ytä ongelmat</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>L&amp;uettavuus päälle/pois</target>
+		<source>Readabilit&amp;y</source>
+		<target>L&amp;uettavuus</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>Automaattinen ko&amp;rjaus päälle/pois</target>
+		<source>Auto&amp;correct</source>
+		<target>Automaattinen ko&amp;rjaus</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>&amp;Tilastot</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>Pomo&amp;doro käynnistä/pysäytä</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>&amp;Asiakirjapaneeli</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>&amp;Automaattinen tallennus päälle/pois</target>
+		<source>&amp;Autosave</source>
+		<target>&amp;Automaattinen tallennus</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>Projektia ei voi viedä oman asiakirjansa päälle.</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>Kirjoitustavoite</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>Sanoja (0: ei tavoitetta)</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>Se ei ole sanamäärä.</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>Lisää viittaus</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{1} % / {2}</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>Työ</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>Löytyi: {1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>Ajastin</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>Tavoite (0: ei tavoitetta)</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>Käynnistä</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>Pysäytä</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>Ei käynnissä</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>Yhtään asiakirjaa ei ole auki</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>Valmiita työjaksoja: {1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>Joka neljäs tauko kestää %?% minuuttia</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>Kuplita kirjoittaessani, jos ajastin on käynnissä tai tavoite on asetettu: %?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>&amp;Pomodoro-ajastin</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>Työskentele %?% minuuttia</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>Pidä sitten %?% minuutin tauko</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>Kuplien väri: %?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>Piippaa kuin herätyskello, kun ajastin menee nollaan: %?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>Poksahda kuin avattu pullo, kun tavoite saavutetaan: %?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Ajastimen ääni (.wav-, .mp3- tai .flac-tiedosto):</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Tavoitteen ääni (.wav-, .mp3- tai .flac-tiedosto):</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>Ei voitu toistaa: {1}</target>
 	</text>
 </xneol>

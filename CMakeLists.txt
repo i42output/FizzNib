@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.24)
 cmake_policy(VERSION 3.24)
 
-project(FizzNib VERSION 1.0.2 LANGUAGES CXX)
+project(FizzNib VERSION 1.0.3 LANGUAGES CXX)
 
 option(FIZZNIB_BUILD_APP "Build the app (needs neoGFX; without it only the core library and its tests are built)" ON)
 option(FIZZNIB_BUILD_TESTS "Build the tests of the core library" ON)
@@ -72,6 +72,7 @@ if(FIZZNIB_BUILD_APP)
         src/gui/editor.cpp
         src/gui/extras.cpp
         src/gui/find_bar.cpp
+        src/gui/fizz.cpp
         src/gui/graph_view.cpp
         src/gui/helpers.cpp
         src/gui/list_panel.cpp
@@ -80,6 +81,8 @@ if(FIZZNIB_BUILD_APP)
         src/gui/panes.cpp
         src/gui/pdf_view.cpp
         src/gui/preferences.cpp
+        src/gui/sounds.cpp
+        src/gui/statistics_window.cpp
         src/gui/tray.cpp)
     target_compile_definitions(FizzNib PRIVATE FIZZNIB_VERSION="${PROJECT_VERSION}")
     neogfx_add_resources(FizzNib res/fizznib.nrc)

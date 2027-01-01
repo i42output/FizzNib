@@ -10,6 +10,8 @@ A Markdown workbench for notes and academic writing, written in C++23 with [neoG
 FizzNib sets out to do what [Zettlr](https://github.com/Zettlr/Zettlr) does, without *Electron*.
 FizzNib is new code with its own design being a separate project, not made or endorsed by Zettlr's authors.
 
+![screen1](screenshots/screen1.png)
+
 ## Building
 
 Needs CMake 3.24 or later, a C++23 compiler, and neoGFX and neolib installed (to `/usr/local`, their default prefix, or on `CMAKE_PREFIX_PATH`).
@@ -34,7 +36,7 @@ With [NSIS](https://nsis.sourceforge.io) installed, on Windows:
     cd ../fizznib-build
     cpack -C Release
 
-makes `FizzNib-1.0.2-setup.exe`, with the program, `emoji.zip`, and the DLLs from the Vulkan SDK that it needs (`shaderc_shared.dll` and
+makes `FizzNib-1.0.3-setup.exe`, with the program, `emoji.zip`, and the DLLs from the Vulkan SDK that it needs (`shaderc_shared.dll` and
 `spirv-cross-c-shared.dll`).
 
 ## Layout

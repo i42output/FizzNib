@@ -422,8 +422,8 @@
 		<target>Ouvrir un &amp;dictionnaire...</target>
 	</text>
 	<text>
-		<source>Check &amp;Spelling On/Off</source>
-		<target>Vérifier l'&amp;orthographe oui/non</target>
+		<source>Check &amp;Spelling</source>
+		<target>Vérifier l'&amp;orthographe</target>
 	</text>
 	<text>
 		<source>&amp;Add Word to Dictionary</source>
@@ -438,16 +438,16 @@
 		<target>Vérifier la &amp;grammaire...</target>
 	</text>
 	<text>
-		<source>Show &amp;Problems On/Off</source>
-		<target>Afficher les &amp;problèmes oui/non</target>
+		<source>Show &amp;Problems</source>
+		<target>Afficher les &amp;problèmes</target>
 	</text>
 	<text>
-		<source>Readabilit&amp;y On/Off</source>
-		<target>L&amp;isibilité oui/non</target>
+		<source>Readabilit&amp;y</source>
+		<target>L&amp;isibilité</target>
 	</text>
 	<text>
-		<source>Auto&amp;correct On/Off</source>
-		<target>Correction automati&amp;que oui/non</target>
+		<source>Auto&amp;correct</source>
+		<target>Correction automati&amp;que</target>
 	</text>
 	<text>
 		<source>Writing Tar&amp;get...</source>
@@ -456,10 +456,6 @@
 	<text>
 		<source>S&amp;tatistics</source>
 		<target>S&amp;tatistiques</target>
-	</text>
-	<text>
-		<source>&amp;Pomodoro Start/Stop</source>
-		<target>Pomo&amp;doro démarrer/arrêter</target>
 	</text>
 	<text>
 		<source>&amp;View</source>
@@ -566,8 +562,8 @@
 		<target>Panneau du &amp;document</target>
 	</text>
 	<text>
-		<source>&amp;Autosave On/Off</source>
-		<target>&amp;Enregistrement automatique oui/non</target>
+		<source>&amp;Autosave</source>
+		<target>&amp;Enregistrement automatique</target>
 	</text>
 	<text>
 		<source>&amp;Help</source>
@@ -684,18 +680,6 @@
 	<text>
 		<source>A project can't be exported over one of its documents.</source>
 		<target>Un projet ne peut pas être exporté sur l'un de ses documents.</target>
-	</text>
-	<text>
-		<source>Writing Target</source>
-		<target>Objectif d'écriture</target>
-	</text>
-	<text>
-		<source>Words (0: none)</source>
-		<target>Mots (0 : aucun)</target>
-	</text>
-	<text>
-		<source>That isn't a number of words.</source>
-		<target>Ce n'est pas un nombre de mots.</target>
 	</text>
 	<text>
 		<source>Statistics</source>
@@ -1778,10 +1762,6 @@
 		<target>Insérer une citation</target>
 	</text>
 	<text>
-		<source>{1}% of {2}</source>
-		<target>{1} % de {2}</target>
-	</text>
-	<text>
 		<source>Work</source>
 		<target>Travail</target>
 	</text>
@@ -2072,5 +2052,77 @@
 	<text>
 		<source>Found: {1}</source>
 		<target>Trouvé : {1}</target>
+	</text>
+	<text>
+		<source>Timer</source>
+		<target>Minuteur</target>
+	</text>
+	<text>
+		<source>Target (0: none)</source>
+		<target>Objectif (0 : aucun)</target>
+	</text>
+	<text>
+		<source>Start</source>
+		<target>Démarrer</target>
+	</text>
+	<text>
+		<source>Stop</source>
+		<target>Arrêter</target>
+	</text>
+	<text>
+		<source>Not running</source>
+		<target>À l’arrêt</target>
+	</text>
+	<text>
+		<source>No document is open</source>
+		<target>Aucun document n’est ouvert</target>
+	</text>
+	<text>
+		<source>Periods of work finished: {1}</source>
+		<target>Périodes de travail terminées : {1}</target>
+	</text>
+	<text>
+		<source>Every fourth break lasts %?% minutes</source>
+		<target>Une pause sur quatre dure %?% minutes</target>
+	</text>
+	<text>
+		<source>Fizz while I'm typing, if the timer is running or there's a target: %?%</source>
+		<target>Faire pétiller pendant que j’écris, si le minuteur est en marche ou s’il y a un objectif : %?%</target>
+	</text>
+	<text>
+		<source>&amp;Pomodoro Timer</source>
+		<target>Minuteur &amp;Pomodoro</target>
+	</text>
+	<text>
+		<source>Work for %?% minutes</source>
+		<target>Travailler %?% minutes</target>
+	</text>
+	<text>
+		<source>Then take a break of %?% minutes</source>
+		<target>Puis faire une pause de %?% minutes</target>
+	</text>
+	<text>
+		<source>Colour of the bubbles: %?%</source>
+		<target>Couleur des bulles : %?%</target>
+	</text>
+	<text>
+		<source>Beep like an alarm clock when the timer reaches zero: %?%</source>
+		<target>Biper comme un réveil quand le minuteur arrive à zéro : %?%</target>
+	</text>
+	<text>
+		<source>Pop like a bottle being opened when a target is reached: %?%</source>
+		<target>Faire le bruit d’une bouteille qu’on débouche quand un objectif est atteint : %?%</target>
+	</text>
+	<text>
+		<source>The timer's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Son du minuteur (un fichier .wav, .mp3 ou .flac) :</target>
+	</text>
+	<text>
+		<source>The target's sound (a .wav, .mp3 or .flac file):</source>
+		<target>Son de l’objectif (un fichier .wav, .mp3 ou .flac) :</target>
+	</text>
+	<text>
+		<source>Could not play {1}</source>
+		<target>Impossible de lire {1}</target>
 	</text>
 </xneol>
